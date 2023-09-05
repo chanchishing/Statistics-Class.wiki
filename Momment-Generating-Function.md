@@ -14,10 +14,10 @@ $$
 Let\space Y= \sum_{i=1}^n X_i 
 $$
 
-The mgf for Y is
+The mgf for $Y$ in terms of mgf of $X$ is
 
 $$
-M_Y(t)=(M_X(t))^n
+M_Y(t)=E[e^{tY}]=(M_X(t))^n
 $$
 
-The above property is useful in handling algebras related  $\chi^2$ distribution.  
+The above property is useful in handling algebras related to $\chi^2$ distribution.  
