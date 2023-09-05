@@ -7,5 +7,4 @@ plan to:
 * write about various confidence interval estimation
 * write about MLE
 * write about MME
-* write about estimation sigma using sample variance
 * write about distribution transformation formula
