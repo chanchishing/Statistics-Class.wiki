@@ -1,4 +1,4 @@
-Moment generating function (mgf) of random variable $X$ is defined as below, for $t$ in some neighborhood of $0$. With the PDF of $X$ is $f_X(x)$, the expectation definition can be also written in integral form.
+Moment generating function (mgf) of random variable $X$ is defined as below, for $t$ in some neighborhood of $0$. With the PDF of $X$ is $f_X(x)$, the mgf expectation definition can be also written in integral form.
 
 $$
 M_X=E[e^{tX}]
