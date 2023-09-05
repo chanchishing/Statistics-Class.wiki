@@ -1,8 +1,11 @@
 Moment generating function (mgf) of random variable $X$ is defined as below, for $t$ in some neighborhood of $0$. With the PDF of $X$ is $f_X(x)$, the mgf expectation definition can be also written in integral form.
 
 $$
-M_X=E[e^{tX}]
-= \int_{-\infty}^{\infty} e^{tX} \cdot f_X(x) dx 
+M_X=E[e^{tX}] 
+$$
+
+$$
+\qquad\qquad\qquad\quad= \int_{-\infty}^{\infty} e^{tX} \cdot f_X(x) dx 
 $$
 
 It can be show that random sample  $X_1,X_2,...X_n$ from some distribution with mgf $M_X=E[e^{tX}]$. Sum of these random sample distributions can be expressed in terms of the mgf of the original distribution.
@@ -10,3 +13,4 @@ It can be show that random sample  $X_1,X_2,...X_n$ from some distribution with 
 $$
 Let\space M_Y= \sum_{i=1}^n X_i 
 $$
+
