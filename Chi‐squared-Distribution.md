@@ -9,6 +9,10 @@ $$
 \quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
 $$
 
+&nbsp;
+
+&nbsp;
+
 ## Property of sum of independent $\chi^2$ distribution
 It can be shown (by using moment generation function of Chi-squared distribution and Gama distribution) that if $X_1,X_2,...X_k$ are independent random variables with $X_i \sim \chi^2(n_i)$ (note the degree of freedom $n_i$ can be of different values for each $i$)
 
@@ -21,7 +25,9 @@ Y \sim \chi^2(n_1+n_2+...n_k)
 $$
 
 **Which means the sum of chi-squareds is chi-squared.**
+&nbsp;
 
+&nbsp;
 
 ## Chi-Squared Distribution and (Standard) Normal Distribution Relationship
 It can be shown that (by using Distribution _Transformation formula_) the below relationship of $\chi^2$ of degree of 1 related to Standard Normal Distribution
@@ -40,6 +46,9 @@ $$
 Then\space Y \sim \chi^2(1)
 $$
 
+&nbsp;
+
+&nbsp;
 
 ## Relationship between Sample/Population Variance of Normal Distribution and Chi-Squared Distribution 
 Let $X_1,X_2,...X_n$ are $n$ independent samples from a Normal Distribution of mean and variance $\mu$ and $\sigma^2$. And $S_1,S_2,...,S_n$ are sample variance of $X_1,X_2,...X_n$.   
@@ -53,3 +62,8 @@ It can be shown that the distribution $\frac {(n-1)S^2} {\sigma^2}$ is a $\chi^2
 $$
 \frac {(n-1)S^2} {\sigma^2}\sim \chi^2(n-1)
 $$
+
+&nbsp;
+
+&nbsp;
+
