@@ -1,2 +1,5 @@
-Welcome to the notes wiki!
-x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+Moment generating function of random variable $X$ with PDF $f_X(x)$ for $t$ in some neighborthood of $0$.
+
+$$
+M_x=E[e^{tX}]= \int_{-\infty}^{\infty} e^{tX} \cdot f_X(x) dx 
+$$
