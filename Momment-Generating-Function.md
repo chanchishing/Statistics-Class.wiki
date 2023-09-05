@@ -20,4 +20,4 @@ $$
 M_Y(t)=E[e^{tY}]=(M_X(t))^n
 $$
 
-The above property is useful in handling algebras related to $\chi^2$ distribution.  
+The above property is useful in handling algebras related to Chi-squared ($\chi^2$) distribution, which is a sum of the squares of k independent standard normal $N(0,1)$ random variables.  
