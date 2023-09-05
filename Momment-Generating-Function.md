@@ -14,3 +14,10 @@ $$
 Let\space M_Y= \sum_{i=1}^n X_i 
 $$
 
+The mgf for Y is
+
+$$
+M_Y(t)=(M_X(t))^n
+$$
+
+The above property is useful in handling algebras related  $\chi^2$ distribution.  
