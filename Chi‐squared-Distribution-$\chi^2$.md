@@ -1,0 +1,1 @@
+The chi-squared distribution with k degrees of freedom is the distribution of a sum of the squares of k independent standard normal $N(0,1)$ random variables.
