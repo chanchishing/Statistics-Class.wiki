@@ -41,3 +41,9 @@ Then\space Y \sim \chi^2(1)
 $$
 
 
+## Relationship between Sample/Population Variance of Normal Distribution and Chi-Squared Distribution 
+Let $X_1,X_2,...X_n$ are independent samples from a Normal Distribution of mean and variance $\mu$ and $\sigma^2$. And $S_1,S_2,...,S_n$ are sample variance of $X_1,X_2,...X_n$.   
+
+$$
+Let\space X_1,X_2,...X_n\stackrel{iid}{\sim} N(\mu,\sigma^2)
+$$ 
