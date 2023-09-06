@@ -31,5 +31,9 @@ S^2 =\frac  {\sum_{i=1}^{n} (x_i-\bar{X})^2}  {(n-1)}
 $$
 
 $$
-\sum_{i=1}^{n} (x_i-\bar{X})^2
+\frac {\sum_{i=1}^{n}x_i} {(n-1)}
+$$
+
+$$
+\frac {\sum_{k=1}^{n}x_k = x_1 + x_2 + \cdots + x_{n-1} + x_n} {1}
 $$
