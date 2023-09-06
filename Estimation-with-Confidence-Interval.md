@@ -29,5 +29,5 @@ $$
 The sample variance $S^2$ (i.e. sample standard deviation) is defined as below and it can be shown that it converge to $\sigma^2$ as $n$ approaches $\infty$.
 
 $$
-S^2 =\frac  {\sum\limits_{i=1}^{n}  (x_i-\bar{X})^2}  {(n-1)}
+S^2 =\frac  {\sum\limits_{i=1}^{n}  (x_i-\bar{X})^2}  {(n-1)} \xrightarrow{P} \sigma^2
 $$
