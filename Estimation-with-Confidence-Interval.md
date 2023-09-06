@@ -23,3 +23,13 @@ The confidence interval is as below.  Z (standard normal) distribution can still
 $$
 \bar{X} \pm z\frac {S}{\sqrt{n}}
 $$
+
+$S^2$ is defined as below and it can be shown that it converge to $\sigma^2$ as $n$ approaches $\infty$.
+
+$$
+S^2 =\frac  {\sum_{i=1}^{n} (x_i-\bar{X})^2}  {(n-1)}
+$$
+
+$$
+\sum_{i=1}^{n} (x_i-\bar{X})^2
+$$
