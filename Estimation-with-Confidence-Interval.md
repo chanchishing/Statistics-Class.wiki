@@ -18,22 +18,16 @@ $$
 &nbsp;
 
 ## Estimating  $\mu$ from $n$ samples from any underlying distribution when population $\mu$ and $\sigma$ is unknown and $n$ is large
-The confidence interval is as below.  Z (standard normal) distribution can still be used due to $n$ is large, with $z$ is determined by required confidence interval from standard normal table.  We use sample variance $S$ in place of population variance $\sigma$ due to $\sigma$ is unknown.
+Z (standard normal) distribution can still be used due to $n$ is large, with $z$ is determined by required confidence interval from standard normal table.  We use sample standard deviation $S$ in place of population standard deviation $\sigma$ due to $\sigma$ is unknown.
+
+The confidence interval is as below.
 
 $$
 \bar{X} \pm z\frac {S}{\sqrt{n}}
 $$
 
-$S^2$ is defined as below and it can be shown that it converge to $\sigma^2$ as $n$ approaches $\infty$.
+The sample variance $S^2$ (i.e. sample standard deviation) is defined as below and it can be shown that it converge to $\sigma^2$ as $n$ approaches $\infty$.
 
 $$
-S^2 =\frac  {\sum_{i=1}^{n} (x_i-\bar{X})^2}  {(n-1)}
-$$
-
-$$
-\frac {\sum_{i=1}^{n}x_i} {(n-1)}
-$$
-
-$$
-\frac {\sum_{k=1}^{n}x_k = x_1 + x_2 + \cdots + x_{n-1} + x_n} {1}
+S^2 =\frac  {\sum\limits_{i=1}^{n}  (x_i-\bar{X})^2}  {(n-1)}
 $$
