@@ -31,13 +31,15 @@ $$
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
 By assuming $\sigma_1^2 =\sigma_2^2$, we can calculate a Pooled Variance $S_p^2$ based on sample variance $S_1$ and $S_2$ and sample sizes as weight. Then use the Pooled Variance to calculate the confidence interval using the t-distribution.
 
-Under this scenario and assumption, it can be shown that the below distribution follows a t-distribution with degree of freedom $(n_1+n_2-2)$ as below
+Under this scenario and assumption, it can be shown that the below distribution follows a t-distribution with degree of freedom $(n_1+n_2-2)$
 
 $$
 \frac {\bar{X_1}-\bar{X_2} -(\mu_1-\mu_2)} {\sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}}
 \sim t(n_1+n_2-2)
 $$
 
+Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions is satisfied)
+
 $$
-(\frac {1}{n_1} + \frac {1}{n_2})
+\bar{X_1}-\bar{X_2} \pm t \sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}
 $$
