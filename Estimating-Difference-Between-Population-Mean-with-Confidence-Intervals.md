@@ -18,3 +18,15 @@ Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions i
 $$
 \bar{X_1}-\bar{X_2} \pm \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
 $$
+
+&nbsp;
+
+## Scenario 2
+* Suppose that $𝖷_{𝟣,𝟣}, 𝖷_{𝟣,𝟤}, ..., 𝖷_{𝟣,𝗇𝟣}$ is a random sample of size $𝗇_𝟣$ from the normal distribution with mean $\mu_1$ and variance $σ_1^2$.
+* Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
+* Suppose that $\sigma_1^2$ and $\sigma_2^2$ are unknown and that the samples are independent.
+* Suppose that one or both sample sizes are small $n_1 \le 30$ and/or $n_2 \le 30$.
+* Assume true variances are equal (common) i.e. $\sigma_1^2 =\sigma_2^2$
+
+The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
+By assuming $\sigma_1^2 =\sigma_2^2$, we can calculate a Pooled Variance $S_p^2$ based on sample variance $S_1$ and $S_2$ and sample sizes as weight. Then use the Pooled Variance to calculate the confidence interval.
