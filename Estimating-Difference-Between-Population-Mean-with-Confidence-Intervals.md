@@ -13,7 +13,7 @@ $$
 \bar{X_1}-\bar{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
 $$
 
-Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied)
+Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied), with $z$ is determined by required confidence interval from standard normal table
 
 $$
 \bar{X_1}-\bar{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
@@ -38,7 +38,7 @@ $$
 \sim t(n_1+n_2-2)
 $$
 
-Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied)
+Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied), with $t$ is determined by required confidence interval from t-distribution table with degree of freedom $(n_1+n_2-2)$
 
 $$
 \bar{X_1}-\bar{X_2} \pm t \sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}
