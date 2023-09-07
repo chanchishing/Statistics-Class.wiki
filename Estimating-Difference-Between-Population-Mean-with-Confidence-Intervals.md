@@ -7,7 +7,7 @@
 
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
 
-It can also be shown that the distribution of difference of sample mean $\bar{X_1}-\bar{X_2}$ follows a Normal Distribution with parameters as below
+It can be shown that the distribution of difference of sample mean $\bar{X_1}-\bar{X_2}$ follows a Normal Distribution with parameters as below
 
 $$
 \bar{X_1}-\bar{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
@@ -30,3 +30,5 @@ $$
 
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
 By assuming $\sigma_1^2 =\sigma_2^2$, we can calculate a Pooled Variance $S_p^2$ based on sample variance $S_1$ and $S_2$ and sample sizes as weight. Then use the Pooled Variance to calculate the confidence interval using the t-distribution.
+
+Under this scenario and assumpion, tt can be shown that the below distribution in terms of difference $\bar{\mu_1}-\bar{\mu_2}$, $\bar{X_1}-\bar{X_2}$, $S_p^2$, follows a t-distribution with degree of freedom $(n_1+n_2-2)$ as below
