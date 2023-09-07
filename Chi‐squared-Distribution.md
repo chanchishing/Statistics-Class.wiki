@@ -30,7 +30,7 @@ $$
 &nbsp;
 
 ## Chi-Squared Distribution and (Standard) Normal Distribution Relationship
-It can be shown that (by using Distribution _Transformation formula_) the below relationship of $\chi^2$ of degree of 1 related to Standard Normal Distribution
+It can be shown that (by using Distribution _Transformation formula_) the below relationship of $\chi^2$ distribution of degree of freedom 1 related to Standard Normal Distribution
 
 Let $X$ be Standard Normal and $Y$ is square of $X$
 
