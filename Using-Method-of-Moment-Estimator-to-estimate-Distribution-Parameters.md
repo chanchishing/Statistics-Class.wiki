@@ -18,10 +18,10 @@ $$
 E[X]=\frac{1}{\lambda}
 $$
 
-The first sample moment $M_1$ is 
+The first i.e. $(k=1)$ sample moment $M_1$ is 
 
 $$
-M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k=\bar X
+M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\bar X
 $$
 
 Equating $E[X]$ and $M_1$, and let the estimated value of $\lambda$ be $\hat{\lambda}$, we have
