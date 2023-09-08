@@ -36,7 +36,7 @@ By assuming $\sigma_1^2 =\sigma_2^2$, we can calculate a Pooled Variance $S_p^2$
 Pooled Variance $S_p^2$ is defined by
 
 $$
-S_p^2=\frac {a} {b}
+S_p^2=\frac {(n_1-1)S_1^2+(n_2-1)S_2^2} {n_1+n_2-2}
 $$
 
 Under this scenario and assumption, it can be shown that the below distribution follows a t-distribution with degree of freedom $(n_1+n_2-2)$
