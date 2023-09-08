@@ -6,10 +6,13 @@ Given “sample data” $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ , a random sample
 
 * For samples $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ from continuous distribution, it analogue to estimate $\theta$ by maximizing the joint PDF of the observed samples with respect to $\theta$
 
-Lets denote the PMF/PDF, with common parameter $\theta$ of the distribution, for any one of $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ is denoted by $f(x;\theta)$
+&nbsp;
+
+---
+Lets denote the PMF/PDF with the distribution parameter $\theta$ that we want to estimate as $f(x;\theta)$, for any one of the $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ samples
 
 The joint PMF/PDF for all $n$ samples is (by Product Rule due to the samples are iid)
 
 $$
-f(x_𝟣, x_𝟤, ..., x_𝗇;\theta) = \prod f(X_i;\theta)
+f(x_𝟣, x_𝟤, ..., x_𝗇;\theta) = \prod\limits_{i=1}^{n} f(x_i;\theta)
 $$
