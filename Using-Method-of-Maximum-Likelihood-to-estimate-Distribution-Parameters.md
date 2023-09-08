@@ -1,0 +1,2 @@
+Idea of Method of Maximum Likelihood (MLE)
+Given “sample data” $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ , a random sample (iid) from a distribution with unknown parameter $\theta$, we want to find the value of $\theta$ in the distribution parameter space that maximizes our “probability” of observing that observed "sample data". (The value of $\theta$, which is our result of MLE estimation,that maximise the chance of getting the observed data.)
