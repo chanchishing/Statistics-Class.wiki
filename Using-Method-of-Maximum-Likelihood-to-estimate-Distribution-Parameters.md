@@ -19,3 +19,6 @@ $$
 
 Take a closer look of the above equation, the sample data (the x’s) are fixed.  As the x’s are fixed, we can view the joint PMF/PDF is a function of $\theta$; And it is called the Likelihood Function $L(\theta)$.  To estimate $\theta$, we want to find a $\theta$ that maximise the value of $L(\theta)$.
 
+To find the $\theta$ that gives the maximum value of of $L(\theta)$, we can take the (partial) derivative of $L(\theta)$ with respect to $\theta$ and set it to zero then solve for $\theta$. (Note, a simplification is made here, it is not always true that a derivative of 0 is a function maxima, other check shall be make to verify the estimated $\theta$ give the maxima.
+
+There is a trick to
