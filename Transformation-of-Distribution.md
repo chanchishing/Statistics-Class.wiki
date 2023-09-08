@@ -1,0 +1,12 @@
+
+Suppose that $X$ is continuous distribution with PDF $f_X(x)$ and CDF $F_X(x)$.  Therefore $\int_{\infty}^{-\infty} f_X(x) dx = F_X(x)$ and $f_X(X)= \frac {d}{dx} F_X(x)$
+
+Let $g(x)$ be a continuous, differential, and invertible function and $g$ is either strictly increasing or strictly decreasing.  
+
+Let $Y=X(g(x))$, what is PDF of $Y$, $f_Y(y)$ ?
+
+It can be shown that
+
+$$
+f_Y(y)=
+$$
