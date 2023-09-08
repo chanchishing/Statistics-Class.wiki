@@ -7,3 +7,10 @@
 $$
 M_k= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k
 $$
+
+Example.
+
+For an exponential distribution $X$, $X \sim exp(\lambda)$, population mean $\mu$ is $\frac{1}{\lambda}$
+
+$$
+$$
