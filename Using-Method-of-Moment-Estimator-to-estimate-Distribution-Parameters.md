@@ -10,7 +10,26 @@ $$
 
 Example.
 
-For an exponential distribution $X$, $X \sim exp(\lambda)$, population mean $\mu$ is $\frac{1}{\lambda}$
+For an exponential distribution $X$, $X \sim exp(\lambda)$, and we want to estimate $\lambda$, from $ n$samples $X_1,X_2,...,X_n$  taken from $X$.
+
+The population mean $\mu$ is $\frac{1}{\lambda}$, so The first population moment $E[X]$ is 
 
 $$
+E[X]=\frac{1}{\lambda}
+$$
+
+The first sample moment $M_1$ is 
+
+$$
+M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k=\bar X
+$$
+
+Equating $E[X]$ and $M_1$, and let the estimated value of $\lambda$ be $\hat{\lambda}$, we have
+
+$$
+\frac{1}{\hat{\lambda}}=\bar X
+$$
+
+$$
+{\hat{\lambda}}=\frac {1}{\bar X}
 $$
