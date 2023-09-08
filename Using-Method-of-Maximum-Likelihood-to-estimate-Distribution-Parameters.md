@@ -21,4 +21,16 @@ Take a closer look of the above equation, the sample data (the x’s) are fixed.
 
 To find the $\theta$ that gives the maximum value of of $L(\theta)$, we can take the (partial) derivative of $L(\theta)$ with respect to $\theta$ and set it to zero then solve for $\theta$. (Note, a simplification is made here, it is not always true that a derivative of 0 is a function maxima, other check shall be make to verify the estimated $\theta$ give the maxima.
 
-There is a trick to
+Note the maxima position of a function does not change after taking log on the function or multiply it by a constant.  A trick to find the maxima of $L(\theta)$, is take the derivative of the logged $L(\theta)$ function then find the maxima of the logged function.  It is often easier to take derivative of a logged function for function with product terms and involving exponents, which is often the case of Likelihood functions.
+
+The logged likelihood function is often denoted by $\ell(\theta)$
+
+$$
+\ell(\theta)= ln (L(\theta))
+$$ 
+
+The estimated $\theta$, denoted $\hat\theta$ can be found by solving $\theta$ of the below
+
+$$
+\frac {\partial}{\partial \theta} ln(L(\theta))=0
+$$
