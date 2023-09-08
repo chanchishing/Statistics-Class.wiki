@@ -8,9 +8,9 @@ $$
 M_k= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k
 $$
 
-Example.
+Example A
 
-For an exponential distribution $X$, $X \sim exp(\lambda)$, and we want to estimate $\lambda$, from $ n$samples $X_1,X_2,...,X_n$  taken from $X$.
+For an exponential distribution $X$, $X \sim exp(\lambda)$, and we want to estimate $\lambda$, from $n$ samples $X_1,X_2,...,X_n$  taken from $X$.
 
 The population mean $\mu$ is $\frac{1}{\lambda}$, so The first population moment $E[X]$ is 
 
@@ -33,3 +33,26 @@ $$
 $$
 {\hat{\lambda}}=\frac {1}{\bar X}
 $$
+
+Example B
+
+For a Gamma distribution $X$, $X \sim \Gamma(\alpha,\beta)$, and we want to estimate $\alpha$ and $\beta$, from $n$ samples $X_1,X_2,...,X_n$ taken from $X$.
+
+The population mean $\mu$ is $\frac{\alpha}{\beta}$, so The first population moment $E[X]$ is 
+
+$$
+E[X]=\frac{\alpha}{\beta}
+$$
+
+The first i.e. $(k=1)$ sample moment $M_1$ is 
+
+$$
+M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\bar X
+$$
+
+Equating $E[X]$ and $M_1$, and let the estimated value of $\alpha$ and $\beta$ be $\hat{\alpha}$ and $\hat{\beta}$, we have
+
+$$
+\frac {\hat\alpha} {\hat\beta} =\bar X
+$$
+
