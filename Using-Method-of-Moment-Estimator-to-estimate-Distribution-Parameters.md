@@ -56,3 +56,10 @@ $$
 \frac {\hat\alpha} {\hat\beta} =\bar X
 $$
 
+We have two unknowns and only 1 equation, so look into 2nd population and sample moment.
+
+The 2nd population moment $E[X^2]$ can be express in terms of population variance $Var(X)$ and square of $X$'s population mean.  The population variance of a Gamma is $\frac{\alpha}{\beta}$, so 
+
+$$
+E[X^2]= Var[X]+ E[X]^2 = \frac{\alpha}{\beta} + (\frac{\alpha}{\beta})^2
+$$
