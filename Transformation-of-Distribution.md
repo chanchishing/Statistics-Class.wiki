@@ -8,5 +8,5 @@ Let $Y=X(g(x))$, what is PDF of $Y$, $f_Y(y)$ ?
 It can be shown that
 
 $$
-f_Y(y)=
+f_Y(y)=f_X(g^{-1}(y)) \cdot \bigg|\frac {d} {dx} g^{-1}(y)\bigg|
 $$
