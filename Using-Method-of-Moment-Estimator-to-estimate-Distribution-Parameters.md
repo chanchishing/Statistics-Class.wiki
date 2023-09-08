@@ -5,5 +5,5 @@
 * The kth sample moments:
 
 $$
-M_k= \sum X_i^k
+M_k= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k
 $$
