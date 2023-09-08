@@ -1,8 +1,8 @@
-**Idea:** Equate population and sample moments and solve for the unknown parameters.
+**Idea:** Estimate distribution parameters by equating population and sample moments and solve for the unknown parameters.
 
 * The “n-th moments” of a distribution are defined as $𝖤[𝖷]$, $𝖤[𝖷^𝟤]$, $𝖤[𝖷^3]$, ... , $𝖤[𝖷^n]$. These are distribution or “population” moments.
 
-* The kth sample moments:
+* The "k-th moments" of sample is as below where $n$ is the sample size:
 
 $$
 M_k= \frac {1} {n} \sum\limits_{i=1}^{n} X_i^k
@@ -38,7 +38,7 @@ Example B
 
 For a Gamma distribution $X$, $X \sim \Gamma(\alpha,\beta)$, and we want to estimate $\alpha$ and $\beta$, from $n$ samples $X_1,X_2,...,X_n$ taken from $X$.
 
-The population mean $\mu$ is $\frac{\alpha}{\beta}$, so The first population moment $E[X]$ is 
+The population mean of a Gamma $\mu$ is $\frac{\alpha}{\beta}$, so The first population moment $E[X]$ is 
 
 $$
 E[X]=\frac{\alpha}{\beta}
