@@ -24,12 +24,25 @@ $$
 
 There are a few computation simplification properities of Fisher Information, which can make finding the CRLB easier.
 
+
+* Property 1:
+
 $$
-\text{Property 1:} \quad\quad\quad E[\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta)]=0
+E[\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta)]=0
 $$
 
 &nbsp;
 
+* Property 2:
+
 $$
-\text{Property 2:} \quad\quad\quad\quad I_n(\theta)=-E[\frac{\partial^2}{\partial \theta^2} ln \space f(\overrightarrow{x};\theta)]
+I_n(\theta)=-E[\frac{\partial^2}{\partial \theta^2} ln \space f(\overrightarrow{x};\theta)]
+$$
+
+&nbsp;
+
+* Property 3: (when $X_1,X_2,...X_n$ are iid)
+
+$$
+I_n(\theta)=I_1(\theta)=E[\frac{\partial}{\partial \theta} ln \space f(x;\theta)]
 $$
