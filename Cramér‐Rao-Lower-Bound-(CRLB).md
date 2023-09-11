@@ -13,5 +13,5 @@ $$
 $I_n(\theta)$ is called the Fisher Information which is
 
 $$
-I_n(\theta)=E[(\frac{\partial}{\partial \theta} ln(f(\overrightarrow{x};\theta)) )^2]
+I_n(\theta)=E[\big{(}\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta) \big{)}^2]
 $$
