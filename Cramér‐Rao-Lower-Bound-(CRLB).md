@@ -19,5 +19,5 @@ $$
 where $f(\overrightarrow{x};\theta)$ is the joint pdf of $X_𝟣, 𝖷_𝟤,... 𝖷_𝗇$, product of $n$ pdf 
 
 $$
- f(\overrightarrow{x};\theta) = \prod f(x_i;\theta)
+ f(\overrightarrow{x};\theta) = \prod\limits_{i=1}^{n} f(x_i;\theta)
 $$
