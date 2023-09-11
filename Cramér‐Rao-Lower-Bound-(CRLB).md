@@ -21,3 +21,15 @@ where $f(\overrightarrow{x};\theta)$ is the joint pdf of $X_𝟣, X_2,..., X_n$,
 $$
  f(\overrightarrow{x};\theta) = \prod\limits_{i=1}^{n} f(x_i;\theta)
 $$
+
+There are a few computation simplification properities of Fisher Information, which can make finding the CRLB easier.
+
+$$
+\text{Property 1:} \quad\quad\quad E[\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta)]=0
+$$
+
+&nbsp;
+
+$$
+\text{Property 2:} \quad\quad\quad\quad I_n(\theta)=-E[\frac{\partial^2}{\partial \theta^2} ln \space f(\overrightarrow{x};\theta)]
+$$
