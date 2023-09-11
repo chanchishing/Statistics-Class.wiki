@@ -1,4 +1,4 @@
-Let $X_𝟣, 𝖷_𝟤,... 𝖷_𝗇$  be a random sample from some distribution with pdf $f(x;\theta)$
+Let $X_𝟣, 𝖷_𝟤,... 𝖷_𝗇$  be random samples from some distribution with pdf $f(x;\theta)$
 Consider estimating some $\tau (\theta))$
 
 Suppose that $\widehat {\tau(\theta)}$ is any unbiased estimator of $\tau (\theta)$
@@ -14,4 +14,10 @@ $I_n(\theta)$ is called the Fisher Information which is
 
 $$
 I_n(\theta)=E[\big{(}\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta) \big{)}^2]
+$$
+
+where $f(\overrightarrow{x};\theta)$ is the joint pdf of $X_𝟣, 𝖷_𝟤,... 𝖷_𝗇$, product of $n$ pdf 
+
+$$
+ f(\overrightarrow{x};\theta) = \prod f(x_i;\theta)
 $$
