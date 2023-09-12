@@ -32,3 +32,14 @@ $$
 
 &nbsp;
 ## Estimating Difference of Proportion
+Let $p_1$ and $p_2$ be the true proportions for two groups and we would like to estimate the difference between these two groups (i.e. $p_1-p_2$) with confidence interval
+
+We can estimate $p_1-p_2$ by using the difference of sample porportion form the groups (i.e. $\hat{p_1}-\hat{p_2}$).  
+
+First check both $\hat{p_1}$ and $\hat{p_2}$ satisfy the below respectively.
+
+$$
+\big{(}\hat{p}-3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}},\space \hat{p}+3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}}\big{)} \subseteq [0,1]
+$$ 
+
+
