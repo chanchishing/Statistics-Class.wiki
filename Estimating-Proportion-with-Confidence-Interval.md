@@ -19,11 +19,11 @@ $$
 To verify if $n$ is plausibly "large" enough for the approximation, we can check whether 0 and 1 is contained within 3 sigmas intervals in both tails of the distribution (99.7% of a normal distribution).  .i.e. check [0,1] is contained within the below range.
 
 $$
-\big{(}\bar{p}-3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}},\space \bar{p}+3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}}\big{)}
+\big{(}\hat{p}-3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}},\space \hat{p}+3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}}\big{)}
 $$ 
 
 
-Therefore the Confidence Interval of $\bar{p}$ is (if n is verified large enough), with $z$ is determined by required confidence interval from standard normal table
+Therefore the Confidence Interval of $\hat{p}$ is (if n is verified large enough), with $z$ is determined by required confidence interval from standard normal table
 
 $$
 \hat{p} \pm z \sqrt{\frac {\hat{p}(1-\hat{p})}{n}}
