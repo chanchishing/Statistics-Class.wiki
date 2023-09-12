@@ -21,3 +21,10 @@ To verify if $n$ is plausibly "large" enough for the approximation, we can check
 $$
 \big{(}\bar{p}-3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}},\space \bar{p}+3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}}\big{)}
 $$ 
+
+
+Therefore the Confidence Interval of $\bar{p}$ is (if n is verified large enough), with $z$ is determined by required confidence interval from standard normal table
+
+$$
+\hat{p} \pm z \sqrt{\frac {\hat{p}(1-\hat{p})}{n}}
+$$
