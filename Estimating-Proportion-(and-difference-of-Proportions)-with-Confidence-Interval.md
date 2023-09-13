@@ -24,7 +24,7 @@ $$
 $$ 
 
 
-Therefore the Confidence Interval of $\hat{p}$ is (if n is verified large enough), with $z$ is determined by required confidence interval from standard normal table
+Therefore the Confidence Interval of $\hat{p}$, (if n is verified large enough) is as below, with $z$ is determined by required confidence interval from standard normal table
 
 $$
 \hat{p} \pm z \sqrt{\frac {\hat{p}(1-\hat{p})}{n}}
@@ -58,4 +58,10 @@ So distribution of $\hat{p_1}-\hat{p_2}$ is
 
 $$
 \hat{p_1}-\hat{p_2} \stackrel{approx}\sim N(\hat{p_1}-\hat{p_2},\frac {\hat{p_1}(1-\hat{p_1})}{n_1} + \frac {\hat{p_2}(1-\hat{p_2})}{n_2})
+$$
+
+The Confidence Interval of $\hat{p_1}-\hat{p_1}$ is as below, with $z$ is determined by required confidence interval from standard normal table
+
+$$
+\hat{p_1} - \hat{p_1} \pm z \sqrt{\frac {\hat{p_1}(1-\hat{p_1})}{n_1} + \frac {\hat{p_2}(1-\hat{p_2})}{n_2}}
 $$
