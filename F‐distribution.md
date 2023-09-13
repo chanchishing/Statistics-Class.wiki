@@ -13,6 +13,23 @@ $$
 The mean of $F$ is 
 
 $$
+E[F]={n_2} \cdot E[\frac{1} {X_2}]=\frac{n_2}{n_2-2}, \quad if\space n_2>2
+$$
+
+The variance of $F$ is 
+
+$$
+Var[F]=\frac{2n_2^2(n_1+n_2-2)} {n_1(n_2-2)^2(n_2-4)} , \quad if\space n_2>4
+$$
+
+&nbsp;
+
+&nbsp;
+
+
+By the definition of $F$, the exception of $F$ is , 
+
+$$
 E[F]=E[\frac {\frac {X_1} {n_1}} {\frac {X_2} {n_2}}]
 $$
 
@@ -36,8 +53,14 @@ $$
 ={n_2} \cdot E[\frac{1} {X_2}]
 $$
 
-It can be shown that (by using "Law of Lazy Statistician" and a $\chi^2(n)$ is special case of $\Gamma(,)$)
+It can be shown that (by using "Law of Lazy Statistician" and a $\chi^2(n)$ is special case of $\Gamma(\frac{n}{2},\frac{1}{2})$ )
 
 $$
-E[\frac{1} {X_2}]$ = \frac {1} {n_2-2}
+E[\frac{1} {X_2}] = \frac {1} {n_2-2} 
 $$ 
+
+That is the mean of $F$ is 
+
+$$
+E[F]={n_2} \cdot E[\frac{1} {X_2}]=\frac{n_2}{n_2-2}
+$$
