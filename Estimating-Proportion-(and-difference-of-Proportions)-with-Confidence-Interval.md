@@ -42,4 +42,20 @@ $$
 \big{(}\hat{p}-3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}},\space \hat{p}+3\sqrt{\frac {\hat{p}(1-\hat{p})}{n}}\big{)} \subseteq [0,1]
 $$ 
 
+As variance of respective $\hat{p}$ is
 
+$$
+Var(\hat{p_i}) = \frac {\hat{p_i}(1-\hat{p_i})}{n_i} \text{, }i=1,2
+$$
+
+therefore, the variance of $\hat{p_1}-hat{p_1}$ is the sum of them
+
+$$
+Var(\hat{p_1}-\hat{p_2}) = \frac {\hat{p_1}(1-\hat{p_1})}{n_1} + \frac {\hat{p_2}(1-\hat{p_2})}{n_2}
+$$
+
+So distribution of $\hat{p_1}-\hat{p_2}$ is
+
+$$
+\hat{p_1}-\hat{p_2} \stackrel{approx}\sim N(\hat{p_1}-\hat{p_2},\frac {\hat{p_1}(1-\hat{p_1})}{n_1} + \frac {\hat{p_2}(1-\hat{p_2})}{n_2})
+$$
