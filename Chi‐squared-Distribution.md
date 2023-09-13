@@ -9,6 +9,7 @@ $$
 \quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
 $$
 
+which the mean and variance of $\chi^2(n)$ is $n$ and $2n$ respectively
 &nbsp;
 
 &nbsp;
