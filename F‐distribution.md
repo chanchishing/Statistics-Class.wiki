@@ -36,7 +36,8 @@ $$
 ={n_2} \cdot E[\frac{1} {X_2}]
 $$
 
-It can be shown that (by using "Law of Statistician" and a Chi-Squared is special case of Gamma distribution)
+It can be shown that (by using "Law of Lazy Statistician" and a $\chi^2(n)$ is special case of $\Gamma(,)$)
+
 $$
 E[\frac{1} {X_2}]$ = \frac {1} {n_2-2}
 $$ 
