@@ -37,7 +37,7 @@ $$
 \qquad =\frac {n_2} {n_1}E[\frac{X_1} {X_2}]
 $$
 
-Since $X_1,X_2$ are independent we can write the above as
+Since $X_1,X_2$ are independent, $X_1$ and $\frac {1} {X_2}$ are also independent, we can write the above as
 
 $$
 =\frac {n_2} {n_1}E[X_1] \cdot E[\frac{1} {X_2}]
