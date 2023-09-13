@@ -9,5 +9,5 @@ $$
 We could then find the confidence interval of $\sigma^2$ of the required confidence.
 
 $$
-\chi^2_{,(n-1)} \ge \frac {(n-1)S^2} {\sigma^2} \le \chi^2_{,(n-1)} 
+\chi^2_{,(n-1)} \le \frac {(n-1)S^2} {\sigma^2} \le \chi^2_{,(n-1)} 
 $$
