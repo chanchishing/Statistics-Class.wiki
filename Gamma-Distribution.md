@@ -48,6 +48,10 @@ $$
 $$
 
 ## Properties of Gamma Distribution $\Gamma(\alpha,\beta)$
+**$\chi^2$ Distribution is a special case of Gamma Distribution**
+
+**Multiple of Gamma Distribution**
+
 For a Gamma Distribution of $X \sim \Gamma(\alpha,\beta)$, and $c$ is a constant greater than $0$
 
 Let's define a new random variable is multiple of $X$,
