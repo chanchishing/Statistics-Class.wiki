@@ -22,7 +22,7 @@ $$
 $$
 
 ## Properties of Gamma Function $\Gamma(\alpha)$
-With the above definition of Gamma Function, tt can be shown that
+With the above definition of Gamma Function, it can be shown that
 
 Property 1
 
@@ -36,7 +36,7 @@ $$
 \Gamma(\alpha)=(\alpha-1)\Gamma(\alpha-1)
 $$
 
-Property 3, when$n$ is a positive integer
+Property 3, if $n$ is a positive integer
 
 $$
 \begin{gathered}
@@ -45,4 +45,19 @@ $$
 \space=\vdots\qquad\qquad\\
 =(n-1)!\text {  }
 \end{gathered}
+$$
+
+## Properties of Gamma Distribution $\Gamma(\alpha,\beta)$
+For a Gamma Distribution of $X \sim \Gamma(\alpha,\beta)$, and $c$ is a constant greater than $0$
+
+Let's define a new random variable is multiple of $X$,
+
+$$
+Y=cX
+$$
+
+It can be shown that
+
+$$
+Y\sim\Gamma(\alpha,\frac {\beta} {c})
 $$
