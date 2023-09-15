@@ -42,6 +42,7 @@ $$
 \begin{gathered}
 \Gamma(n)=(n-1)\Gamma(n-1)\\
 \qquad\qquad\qquad=(n-1)(n-2)\Gamma(n-2)\\
-=n!\text {   }
+\space=\vdots\qquad\qquad\\
+=(n-1)!\text {  }
 \end{gathered}
 $$
