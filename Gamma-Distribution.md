@@ -75,9 +75,10 @@ Y\sim\Gamma(\alpha,\frac {\beta} {c})
 $$
 
 **Transfrom Gamma Distribution to $\chi^2$ distribution**
+
 We can make use of the above two properties to transform a Gamma Distribution to $\chi^2$ distribution
 
-For Example, let $X$ be a Gamma distribution with first parameter ($\alpha) is $n$ and second parameter is $\beta$, we can transform $X$ to $\chi^2$ as below 
+For Example, let $X$ be a Gamma distribution with first parameter ($\alpha$) is $n$ and second parameter is $\beta$, we can transform $X$ to $\chi^2$ as below 
 
 $$
 \begin{gathered}
