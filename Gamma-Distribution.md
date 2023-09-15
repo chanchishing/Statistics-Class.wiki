@@ -50,6 +50,14 @@ $$
 ## Properties of Gamma Distribution $\Gamma(\alpha,\beta)$
 **$\chi^2$ Distribution is a special case of Gamma Distribution**
 
+$$
+X \sim \chi^2(n)
+$$
+
+$$
+\quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
+$$
+
 **Multiple of Gamma Distribution**
 
 For a Gamma Distribution of $X \sim \Gamma(\alpha,\beta)$, and $c$ is a constant greater than $0$
@@ -64,4 +72,12 @@ It can be shown that
 
 $$
 Y\sim\Gamma(\alpha,\frac {\beta} {c})
+$$
+
+**Transfrom Gamma Distribution to $\chi^2$ distribution**
+We can make use of the above two properties to transform a Gamma Distribution to $\chi^2$ distribution
+
+For Example
+$$
+X ~ \Gamma(n,\beta)
 $$
