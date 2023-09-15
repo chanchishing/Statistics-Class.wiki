@@ -77,7 +77,16 @@ $$
 **Transfrom Gamma Distribution to $\chi^2$ distribution**
 We can make use of the above two properties to transform a Gamma Distribution to $\chi^2$ distribution
 
-For Example
+For Example, let $X$ be a Gamma distribution with first parameter ($\alpha) is $n$ and second parameter is $\beta$, we can transform $X$ to $\chi^2$ as below 
+
 $$
-X ~ \Gamma(n,\beta)
+\begin{gathered}
+X \sim \Gamma(n,\beta)\\
+\\
+2\beta X \sim \Gamma(n,\frac {\beta} {2\beta})\\
+\qquad \sim \Gamma(n,\frac {1} {2})\\
+\qquad \space \sim \Gamma(\frac{2}{2} n,\frac {1} {2})\\
+\qquad \space \sim \Gamma(\frac{2n}{2},\frac {1} {2})\\
+2\beta X \sim \chi^2(2n)
+\end{gathered}
 $$
