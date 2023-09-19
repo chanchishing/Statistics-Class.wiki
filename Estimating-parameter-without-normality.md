@@ -18,8 +18,16 @@ $$
 \bar{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i
 $$
 
-We know that sum of exponential is a gamma distribution (Sorry, I don't know the proof of it, [Wikipedia](https://en.wikipedia.org/wiki/Relationships_among_probability_distributions#:~:text=The%20sum%20of%20n%20exponential,with%20N%20degrees%20of%20freedom.))
+We know that sum of exponential is a gamma distribution (Refer to [Wikipedia](https://en.wikipedia.org/wiki/Relationships_among_probability_distributions#:~:text=The%20sum%20of%20n%20exponential,with%20N%20degrees%20of%20freedom.))
 
 $$
-a
+\sum\limits_{i=1}^{n} X_i \sim \Gamma(n,\lambda)
 $$
+
+We also know multiple of Gamma distribution has the below property
+
+$$
+X \sim \Gamma(\alpha,\beta) ,\text {if c is }\gt 0\\
+cX \sim \Gamma(\alpha,frac {\beta} {c})
+$$
+ 
