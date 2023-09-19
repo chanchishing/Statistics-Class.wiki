@@ -24,12 +24,13 @@ $$
 \sum\limits_{i=1}^{n} X_i \sim \Gamma(n,\lambda)
 $$
 
-We also know multiple of Gamma distribution has the below property
+We also know multiples of Gamma distribution has the below property
 
 $$
 \begin{gathered}
-X \sim \Gamma(\alpha,\beta) ,\text {if c is }\gt 0\\
-cX \sim \Gamma(\alpha,frac {\beta} {c})
+\quad\quad X \sim \Gamma(\alpha,\beta) \text {, if c is }\gt 0\\
+\\
+cX \sim \Gamma(\alpha,\frac {\beta} {c})
 \end{gathered}
 $$
  
