@@ -10,7 +10,8 @@ Step 3: Find appropriate critical values.
 ## Example
 Suppose that $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ are random samples from the exponential distribution with rate $\lambda \gt 0$, estimate  $\lambda$ with a confidence level of 95%
 
-* Step 1.
+> ### Step 1.
+
 It is natural to start from $\bar(X}, but how to express %\bar{X}% as a known distribution that depends on the unknown parameter \$lambda$?
 
 $$
