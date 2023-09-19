@@ -27,7 +27,9 @@ $$
 We also know multiple of Gamma distribution has the below property
 
 $$
+\begin{gathered}
 X \sim \Gamma(\alpha,\beta) ,\text {if c is }\gt 0\\
 cX \sim \Gamma(\alpha,frac {\beta} {c})
+\end{gathered}
 $$
  
