@@ -17,3 +17,9 @@ It is natural to start from $\bar(X}, but how to express %\bar{X}% as a known di
 $$
 \bar{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i
 $$
+
+We know that sum of exponential is a gamma distribution (Sorry, I don't know the proof of it, [Wikipedia](https://en.wikipedia.org/wiki/Relationships_among_probability_distributions#:~:text=The%20sum%20of%20n%20exponential,with%20N%20degrees%20of%20freedom.))
+
+$$
+a
+$$
