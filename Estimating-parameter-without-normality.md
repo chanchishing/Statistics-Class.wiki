@@ -1,0 +1,11 @@
+## Method
+Step 1. Choose one statistics, whose distribution you know and is one that depends on the unknown parameter.
+
+Step 2: Find a function of the statistic and the parameter you are trying to estimate whose distribution is known and parameter free.
+
+Step 3: Find appropriate critical values.
+
+&nbsp;
+
+## Example
+Suppose that $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ are random samples from the exponential distribution with rate $\lambda \gt 0$, estimate  $\lambda$ with a confidence level of 95%
