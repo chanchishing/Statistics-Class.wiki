@@ -18,7 +18,7 @@ $$
 \bar{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i
 $$
 
-We know that sum of exponential is a gamma distribution (Refer to [Wikipedia](https://en.wikipedia.org/wiki/Relationships_among_probability_distributions#:~:text=The%20sum%20of%20n%20exponential,with%20N%20degrees%20of%20freedom.))
+We know that sum of exponential is a gamma distribution (This property can be shown by using Moment Generating Function)
 
 $$
 \sum\limits_{i=1}^{n} X_i \sim \Gamma(n,\lambda)
