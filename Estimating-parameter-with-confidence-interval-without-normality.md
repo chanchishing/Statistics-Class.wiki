@@ -65,3 +65,27 @@ We can look up the critical values of $\Gamma(n,n)$ from gamma-table or software
 **OR** (say, we don't have a gamma-table on hand with parameter $\alpha=\beta = n$)
 
 We could further transform the $\Gamma(n,n)$ distribution to $\chi^2$ distribution and look up the critical values from $\chi^2$ table.
+
+Recall a $\chi^2$ distribution is a special case of Gamma distribution
+
+$$
+X \sim \chi^2(n)
+$$
+
+$$
+\quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
+$$
+
+So we can write $\bar{X}$ as
+
+$$
+\begin{gathered}
+\lambda\bar{X} \sim \Gamma(n,n)\\
+2n\lambda\bar{X} \sim \Gamma(n,\frac{n} {2n})\\
+2n\lambda\bar{X} \sim \Gamma(n,\frac{1} {2})\\
+2n\lambda\bar{X} \sim \Gamma(\frac{2n}{2},\frac{1} {2})\\
+2n\lambda\bar{X} \sim \chi^2(2n)\\
+\end{gathered}
+$$
+
+We can then look up the critical values of $\chi^2(2n)$ from $\chi^2$-table or software with required confidence interval and find out the confidence interval.
