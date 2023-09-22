@@ -21,7 +21,7 @@ $$
 \end{gathered}
 $$
 
-## Properties of Gamma Function $\Gamma(\alpha)$
+## Properties of Gamma Function Γ(α)
 With the above definition of Gamma Function, it can be shown that
 
 Property 1
@@ -47,7 +47,7 @@ $$
 \end{gathered}
 $$
 
-## Properties of Gamma Distribution $\Gamma(\alpha,\beta)$
+## Properties of Gamma Distribution Γ(α,β)
 **$\chi^2$ Distribution is a special case of Gamma Distribution**
 
 $$
