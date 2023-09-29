@@ -48,7 +48,7 @@ $$
 $$
 
 ## Properties of Gamma Distribution Γ(α,β)
-**$\chi^2$ Distribution is a special case of Gamma Distribution**
+* **$\chi^2$ Distribution is a special case of Gamma Distribution**
 
 $$
 X \sim \chi^2(n)
@@ -58,7 +58,7 @@ $$
 \quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
 $$
 
-**Multiple of Gamma Distribution**
+* **Multiple of Gamma Distribution**
 
 For a Gamma Distribution of $X \sim \Gamma(\alpha,\beta)$, and $c$ is a constant greater than $0$
 
@@ -74,7 +74,7 @@ $$
 Y\sim\Gamma(\alpha,\frac {\beta} {c})
 $$
 
-**Transfrom Gamma Distribution to $\chi^2$ distribution**
+* **Transfrom Gamma Distribution to $\chi^2$ distribution**
 
 We can make use of the above two properties to transform a Gamma Distribution to $\chi^2$ distribution
 
@@ -89,5 +89,29 @@ X \sim \Gamma(n,\beta)\\
 \qquad \space \sim \Gamma(\frac{2}{2} n,\frac {1} {2})\\
 \qquad \space \sim \Gamma(\frac{2n}{2},\frac {1} {2})\\
 2\beta X \sim \chi^2(2n)
+\end{gathered}
+$$
+
+* **An exponential Distribution $exp(\lambda)$ is a special case of is a Gamma Distribution where $\alpha=1$ and $\beta=\lambda$**
+
+$$
+\begin{gathered}
+X\sim\Gamma(1,\lambda)\\
+\\
+f_X(x)=\frac {1}{\Gamma(1)} \lambda^1 e^{-\lambda x}\\
+=\frac {1}{1!} \lambda e^{-\lambda x}\\
+\qquad\qquad\qquad\qquad=\lambda e^{-\lambda x}, \space is\space the\space pdf\space of\space exp(\lambda)
+\end{gathered}
+$$
+
+* **Sum of identical Exponential Distribution is a Gamma Distribution**
+
+The sum of $n$ exponential disribution $exp(\lambda)$ is a $\Gamma(n, \lambda)$ distribution.
+
+$$
+\begin{gathered}
+if\space X_i \sim exp(\lambda)\\
+\\
+\sum\limits_{i=1}^{n} X_i \sim \Gamma(n,\lambda)
 \end{gathered}
 $$
