@@ -10,7 +10,7 @@ In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alt
 &nbsp;
 
 ## _Level of Significance_ or _Size_ of a hypotheses test
-For a simple null hypothesis, the level of significance or size of a test is defined to be the probability of making a Type I error. It is denoted by an $\alpha$. 
+For a simple null hypothesis, the _level of significance_ or _size_ of a test is defined to be the probability of making a Type I error. It is denoted by an $\alpha$. 
 
 $$
 \begin{gathered}
