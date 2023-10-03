@@ -1,3 +1,4 @@
+The null hypothesis
 
 
 || Fail to reject $H_0$  | Reject $H_0$ |
