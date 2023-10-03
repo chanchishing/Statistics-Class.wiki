@@ -13,8 +13,10 @@ In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alt
 For a simple null hypothesis, the level of significance or size of a test is defined to be the probability of making a Type I error. It is denoted by an $\alpha$. 
 
 $$
+\begin{gathered}
 \alpha = P(Type\space I\space Error)\\
-= P(Reject\space H_0\space when\space H_0\space is\space true)
+\qquad\qquad\qquad\space= P(Reject\space H_0\space when\space H_0\space is\space true)
+\end{gathered}
 $$
 
 Given an acceptable level of Type I error probability, we can construct a test.
