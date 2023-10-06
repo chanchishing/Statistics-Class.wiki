@@ -41,8 +41,8 @@ $$
 \begin{gathered}
 P(Type\space II\space Error)\\
 \qquad\qquad\qquad\space= P(Fail\space to\space reject\space H_0\space when\space H_0\space is\space false)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}\space when\space \mu=\mu_1)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}\space when\space \mu=\mu_1)\\
+\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
 \end{gathered}
 $$
 
