@@ -7,7 +7,7 @@
 
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
 
-It can be shown that the distribution of difference of sample mean $\overline{X_1}-\bar{X_2}$ follows a Normal Distribution with parameters as below
+It can be shown that the distribution of difference of sample mean $\overline{X_1}-\overline{X_2}$ follows a Normal Distribution with parameters as below
 
 $$
 \overline{X_1}-\overline{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
@@ -30,7 +30,7 @@ The above is also a good approximation of $\mu_1-\mu_2$ when both $n_1 \ge 30$ a
 * Suppose that one or both sample sizes are small $n_1 \le 30$ and/or $n_2 \le 30$.
 * Assume true variances are equal (common) i.e. $\sigma_1^2 =\sigma_2^2$
 
-The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
+The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
 By assuming $\sigma_1^2 =\sigma_2^2$, we can calculate a Pooled Variance $S_p^2$ based on sample variance $S_1$ and $S_2$ and sample sizes as weight. Then use the Pooled Variance to calculate the confidence interval using the t-distribution.
 
 Pooled Variance $S_p^2$ is defined by
@@ -42,14 +42,14 @@ $$
 Under this scenario and assumption, it can be shown that the below distribution follows a t-distribution with degree of freedom $(n_1+n_2-2)$
 
 $$
-\frac {\bar{X_1}-\bar{X_2} -(\mu_1-\mu_2)} {\sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}}
+\frac {\overline{X_1}-\overline{X_2} -(\mu_1-\mu_2)} {\sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}}
 \sim t(n_1+n_2-2)
 $$
 
 Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied), with $t$ is determined by required confidence interval from t-distribution table with degree of freedom $(n_1+n_2-2)$
 
 $$
-\bar{X_1}-\bar{X_2} \pm t \sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}
+\overline{X_1}-\overline{X_2} \pm t \sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}
 $$
 
 ## Scenario 3
