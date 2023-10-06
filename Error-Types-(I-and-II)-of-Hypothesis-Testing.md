@@ -24,7 +24,7 @@ Given an acceptable level of Type I error probability, we can construct a test.
 &nbsp;
 
 ## Probability of Type II Error is locked in when we defined our test
-For a simple null hypothesis:
+Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$, testing the simple hypothesis with level of significance $\alpha$:
 
 $$
 \begin{gathered}
@@ -35,11 +35,13 @@ and\space suppose\space\mu_0\lt\mu_1\\
 \end{gathered}
 $$
 
+The probability of making a Type II error is 
+
 $$
 \begin{gathered}
 P(Type\space II\space Error)\\
 \qquad\qquad\qquad\space= P(Fail\space to\space reject\space H_0\space when\space H_0\space is\space false)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}} when\space \mu=\mu_1)\\
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}\space when\space \mu=\mu_1)\\
 \qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
 \end{gathered}
 $$
