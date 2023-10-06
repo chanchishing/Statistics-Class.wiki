@@ -30,7 +30,7 @@ $$
 \begin{gathered}
 H_0:\mu=\mu_0\\
 H_1:\mu=\mu_1\\
-\mu_0\lt\mu_1\\
+and\space suppose\space\mu_0\lt\mu_1\\
 \space
 \end{gathered}
 $$
@@ -39,6 +39,14 @@ $$
 \begin{gathered}
 P(Type\space II\space Error)\\
 \qquad\qquad\qquad\space= P(Fail\space to\space reject\space H_0\space when\space H_0\space is\space false)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}} when\space \mu=\mu_1)
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}} when\space \mu=\mu_1)\\
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1) ,\text{just notation of change of when }\mu=\mu_1\\
+\overline{X}\sim N(\mu_1,\frac{\sigma^2}{n})\text {since we are commiting Type II error, meaning}\mu=\mu_1
 \end{gathered}
+$$
+
+Note since we are committing Type II error, meaning $\mu=\mu_1$, therefore $\overline{X}$ is a normal of mean $\mu_1$ and variance $\frac{\sigma^2}{\sqrt{n}}$
+
+$$
+\overline{X}\sim N(\mu_1,\frac{\sigma^2}{n}) 
 $$
