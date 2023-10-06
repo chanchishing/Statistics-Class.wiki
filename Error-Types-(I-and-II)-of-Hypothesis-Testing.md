@@ -9,7 +9,7 @@ In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alt
 
 &nbsp;
 
-## _Level of Significance_ or _Size_ of a hypotheses test
+## α, _Level of Significance_ or _Size_ of a hypotheses test and Type I Error
 For a simple null hypothesis, the _level of significance_ or _size_ of a test is defined to be the probability of making a Type I error. It is denoted by an $\alpha$. 
 
 $$
@@ -20,3 +20,25 @@ $$
 $$
 
 Given an acceptable level of Type I error probability, we can construct a test.
+
+&nbsp;
+
+## Probability of Type II Error is locked in when we defined our test
+For a simple null hypothesis:
+
+$$
+\begin{gathered}
+H_0:\mu=\mu_0\\
+H_1:\mu=\mu_1\\
+\mu_0\lt\mu_1\\
+\space
+\end{gathered}
+$$
+
+$$
+\begin{gathered}
+P(Type\space II\space Error)\\
+\qquad\qquad\qquad\space= P(Fail\space to\space reject\space H_0\space when\space H_0\space is\space false)\\
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}} when\space \mu=\mu_1)
+\end{gathered}
+$$
