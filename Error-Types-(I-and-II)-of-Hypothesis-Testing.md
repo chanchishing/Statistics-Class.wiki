@@ -53,3 +53,14 @@ Note since we are committing Type II error, meaning $\mu=\mu_1$, therefore $\ove
 $$
 \overline{X}\sim N(\mu_1,\frac{\sigma^2}{n}) 
 $$
+
+Transforming $\overline{X}$ in $P(Type\space II\space Error)$ to standard normal
+
+$$
+\begin{gathered}
+P(Type\space II\space Error)\\
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+=P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+=P(\frac{\overline{X}-\mu_1}{\frac{\sigma}{\sqrt{n}}}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+\end{gathered}
+$$
