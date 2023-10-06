@@ -1,6 +1,7 @@
 Welcome to the Statistics-Class wiki!
 
 plan to:
+* [Chi Square Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Chi%E2%80%90squared-Distribution)
 * write about cramer rao lower bound
 * write about t-distribution
 * write about F-distribution
