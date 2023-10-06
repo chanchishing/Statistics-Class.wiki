@@ -61,6 +61,6 @@ $$
 P(Type\space II\space Error)\\
 \qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
 =P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
-=P(\frac{\overline{X}-\mu_1}{\frac{\sigma}{\sqrt{n}}}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+=P(\frac{\overline{X}-\mu_1}{\frac{\sigma}{\sqrt{n}}} \le \frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}};\mu_1)\\
 \end{gathered}
 $$
