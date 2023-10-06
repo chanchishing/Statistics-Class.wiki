@@ -66,4 +66,4 @@ P(Type\space II\space Error)\\
 \end{gathered}
 $$
 
-$\mu_0,z_\alpha, \sigma, n, \mu_1$ in $\frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}}$ are all fixed number when we define our test, therefore $P(Type\space II\space Error)$ is locked-in (fixed) when we define our test
+$\mu_0,z_\alpha, \sigma, n, \mu_1$ in $\frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}}$ are all fixed when we define our test, therefore $P(Type\space II\space Error)$ is locked-in (fixed) when we define our test.
