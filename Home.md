@@ -4,6 +4,7 @@ plan to:
 * [Chi Square Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Chi%E2%80%90squared-Distribution)
 * [Cramér‐Rao Lower Bound (CRLB)](https://github.com/chanchishing/Statistics-Class/wiki/Cram%C3%A9r%E2%80%90Rao-Lower-Bound-(CRLB))
 * [Error-Types-(I-and-II)-of-Hypothesis-Testing](https://github.com/chanchishing/Statistics-Class/wiki/Error-Types-(I-and-II)-of-Hypothesis-Testing)
+* [Estimating Confidence Interval of Population Variance From Sample Variance](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Confidence-Interval-of-Population-Variance-From-Sample-Variance)
 * write about t-distribution
 * write about F-distribution
 * write about various confidence interval estimation
