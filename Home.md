@@ -6,6 +6,7 @@ plan to:
 * [Error-Types-(I-and-II)-of-Hypothesis-Testing](https://github.com/chanchishing/Statistics-Class/wiki/Error-Types-(I-and-II)-of-Hypothesis-Testing)
 * [Estimating Confidence Interval of Population Variance From Sample Variance](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Confidence-Interval-of-Population-Variance-From-Sample-Variance)
 * [Estimating Confidence Interval of Ratio of Population Variance From Sample Variance](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Confidence-Interval-of-Ratio-of-Population-Variance-From-Sample-Variance)
+* [Estimating Difference Between Population Mean with Confidence Intervals](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Difference-Between-Population-Mean-with-Confidence-Intervals)
 * write about t-distribution
 * write about F-distribution
 * write about various confidence interval estimation
