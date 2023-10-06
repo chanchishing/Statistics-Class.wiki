@@ -40,8 +40,8 @@ $$
 P(Type\space II\space Error)\\
 \qquad\qquad\qquad\space= P(Fail\space to\space reject\space H_0\space when\space H_0\space is\space false)\\
 \qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}} when\space \mu=\mu_1)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1) ,\text{just notation of change of when }\mu=\mu_1\\
-\overline{X}\sim N(\mu_1,\frac{\sigma^2}{n})\text {since we are commiting Type II error, meaning}\mu=\mu_1
+\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+\text{the above line is just notation of change of writing "when }\mu=\mu_1\text{" as "};\mu_1\text{"}\\
 \end{gathered}
 $$
 
