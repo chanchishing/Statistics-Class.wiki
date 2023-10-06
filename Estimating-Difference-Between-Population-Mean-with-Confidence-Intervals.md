@@ -5,18 +5,18 @@
 
 * Suppose that $\sigma_1^2$ and $\sigma_2^2$ are known and that the samples are independent.
 
-The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\bar{X_1}-\bar{X_2}$.
+The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
 
-It can be shown that the distribution of difference of sample mean $\bar{X_1}-\bar{X_2}$ follows a Normal Distribution with parameters as below
+It can be shown that the distribution of difference of sample mean $\overline{X_1}-\bar{X_2}$ follows a Normal Distribution with parameters as below
 
 $$
-\bar{X_1}-\bar{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
+\overline{X_1}-\overline{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
 $$
 
 Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied), with $z$ is determined by required confidence interval from standard normal table
 
 $$
-\bar{X_1}-\bar{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
+\overline{X_1}-\overline{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
 $$
 
 The above is also a good approximation of $\mu_1-\mu_2$ when both $n_1 \ge 30$ and $n_2 \ge 30$ when the underlying distribution is unknown and other scenario conditions are met.
