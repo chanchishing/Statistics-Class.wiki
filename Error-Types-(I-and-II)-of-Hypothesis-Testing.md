@@ -23,7 +23,7 @@ Given an acceptable level of Type I error probability, we can construct a test.
 
 &nbsp;
 
-## Probability of Type II Error is locked in when we defined our test
+## Probability of Type II Error is locked-in (fixed) when we defined our test
 Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$, testing the simple hypothesis with level of significance $\alpha$:
 
 $$
@@ -54,13 +54,16 @@ $$
 \overline{X}\sim N(\mu_1,\frac{\sigma^2}{n}) 
 $$
 
-Transforming $\overline{X}$ in $P(Type\space II\space Error)$ to standard normal
+Transforming $\overline{X}$ in above $P(Type\space II\space Error)$ expression to standard normal
 
 $$
 \begin{gathered}
 P(Type\space II\space Error)\\
-\qquad\qquad\qquad\space= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
+= P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
 =P(\overline{X}\le\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}};\mu_1)\\
-=P(\frac{\overline{X}-\mu_1}{\frac{\sigma}{\sqrt{n}}} \le \frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}};\mu_1)\\
+\qquad\qquad=P(\frac{\overline{X}-\mu_1}{\frac{\sigma}{\sqrt{n}}} \le \frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}};\mu_1)\\
+=P(Z \le \frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}})\\
 \end{gathered}
 $$
+
+$\mu_0,z_\alpha, \sigma, n, \mu_1$ in $\frac{\mu_0+z_\alpha\frac{\sigma}{\sqrt{n}}-\mu_1}{\frac{\sigma}{\sqrt{n}}}$ are all fixed number when we define our test, therefore $P(Type\space II\space Error)$ is locked-in (fixed) when we define our test
