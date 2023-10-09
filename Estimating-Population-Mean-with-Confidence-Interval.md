@@ -8,7 +8,7 @@ $$
 
 &nbsp;
 
-## Estimating  $\mu$ from $n$ samples from any underlying distribution when population $\sigma$ is known and $n$ is large
+## Estimating  _μ_ from _n_ samples from any underlying distribution when population _σ_ is known and _n_ is large
 The confidence interval is as  below, with $z$ is determined by required confidence interval from standard normal table
 
 $$
