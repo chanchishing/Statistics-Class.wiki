@@ -33,7 +33,7 @@ $$
 &nbsp;
 
 ## Estimating _μ_ from _n_ samples from underlying Normal Distribution when population _σ_ is unknown and _n_ is small (_n<=30_)
-Z distribution **cannot** be used when $n$ is mall, t-distribution with $(n-1)$ degree of freedom  is used instead.  $t$ is determined by required confidence interval from t-distribution table of degree of freedom $(n-1)$.  The sample standard deviation $S$ is also used due to $\sigma$ is unknown.  The confidence interval is as below.
+Z distribution **cannot** be used when $n$ is mall, t-distribution with $(n-1)$ degree of freedom  is used instead.  $t$ is determined by required confidence interval from [t-distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution) table of degree of freedom $(n-1)$.  The sample standard deviation $S$ is also used due to $\sigma$ is unknown.  The confidence interval is as below.
 
 $$
 \overline{X} \pm t\frac {S}{\sqrt{n}}
