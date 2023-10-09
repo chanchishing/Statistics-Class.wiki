@@ -1,7 +1,7 @@
 ## Method
 Step 1. Choose one statistics, whose distribution you know and is one that depends on the unknown parameter.
 
-Step 2: Find a function of the statistic and the parameter you are trying to estimate whose distribution is known and parameter free.
+Step 2: Find a function of the statistic and the parameter you are trying to estimate whose distribution is known and not dependent on the parameter being estimated (pivotal quantity).
 
 Step 3: Find appropriate critical values.
 
