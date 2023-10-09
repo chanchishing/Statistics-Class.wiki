@@ -1,4 +1,4 @@
-## Estimating  $\mu$ from $n$ samples from an underlying Normal Distribution when population $\sigma$ is known
+## Estimating _μ_ from _n_ samples from an underlying Normal Distribution when population _σ_ is known
 The confidence interval is as below, with $z$ is determined by required confidence interval from standard normal table
 
 $$
@@ -17,7 +17,7 @@ $$
 
 &nbsp;
 
-## Estimating  $\mu$ from $n$ samples from any underlying distribution when population $\mu$ and $\sigma$ is unknown and $n$ is large
+## Estimating μ from n samples from any underlying distribution when population $\mu$ and $\sigma$ is unknown and $n$ is large
 Z (standard normal) distribution can still be used due to $n$ is large, with $z$ is determined by required confidence interval from standard normal table.  We use sample standard deviation $S$ in place of population standard deviation $\sigma$ due to $\sigma$ is unknown.  The confidence interval is as below.
 
 $$
