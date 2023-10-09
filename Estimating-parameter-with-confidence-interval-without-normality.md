@@ -12,10 +12,10 @@ Suppose that $𝖷_𝟣, 𝖷_𝟤, ..., 𝖷_𝗇$ are random samples from the 
 
 > ### Step 1.
 
-It is natural to start from $\bar{X}$, but how to express $\bar{X}$ as a known distribution that depends on the unknown parameter $\lambda$?
+It is natural to start from $\overline{X}$, but how to express $\overline{X}$ as a known distribution that depends on the unknown parameter $\lambda$?
 
 $$
-\bar{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i
+\overline{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i
 $$
 
 We know that sum of exponential is a gamma distribution (This can be shown by using the property of sum of [Moment Generating Function](https://github.com/chanchishing/Statistics-Class/wiki/Momment-Generating-Function) of exponential distribution)
@@ -34,10 +34,10 @@ cX \sim \Gamma(\alpha,\frac {\beta} {c})
 \end{gathered}
 $$
  
-With the above we could wirhte $\bar{X}$ as below , which is a Gamma (known) distribution that depends on the unknown parameter $\lambda$
+With the above we could wirhte $\overline{X}$ as below , which is a Gamma (known) distribution that depends on the unknown parameter $\lambda$
 
 $$
-\bar{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i \sim \Gamma(n,n\lambda)
+\overline{X} = \frac{1} {n} \sum\limits_{i=1}^{n} X_i \sim \Gamma(n,n\lambda)
 $$
 
 > ### Step 2.
@@ -53,9 +53,9 @@ Multiply the result distribution of step 1 by $\lambda$
 
 $$
 \begin{gathered}
-\bar{X} \sim \Gamma(n,n\lambda)\\
+\overline{X} \sim \Gamma(n,n\lambda)\\
 \\
-\lambda\bar{X} \sim \Gamma(n,n)\\
+\lambda\overline{X} \sim \Gamma(n,n)\\
 \end{gathered}
 $$
 
@@ -76,15 +76,15 @@ $$
 \quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
 $$
 
-So we can write $\bar{X}$ as
+So we can write $\overline{X}$ as
 
 $$
 \begin{gathered}
-\lambda\bar{X} \sim \Gamma(n,n)\\
-2n\lambda\bar{X} \sim \Gamma(n,\frac{n} {2n})\\
-2n\lambda\bar{X} \sim \Gamma(n,\frac{1} {2})\\
-2n\lambda\bar{X} \sim \Gamma(\frac{2n}{2},\frac{1} {2})\\
-2n\lambda\bar{X} \sim \chi^2(2n)\\
+\lambda\overline{X} \sim \Gamma(n,n)\\
+2n\lambda\overline{X} \sim \Gamma(n,\frac{n} {2n})\\
+2n\lambda\overline{X} \sim \Gamma(n,\frac{1} {2})\\
+2n\lambda\overline{X} \sim \Gamma(\frac{2n}{2},\frac{1} {2})\\
+2n\lambda\overline{X} \sim \chi^2(2n)\\
 \end{gathered}
 $$
 
