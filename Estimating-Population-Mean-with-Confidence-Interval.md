@@ -8,7 +8,7 @@ $$
 
 &nbsp;
 
-## Estimating  _μ_ from _n_ samples from any underlying distribution when population _σ_ is known and _n_ is large
+## Estimating _μ_ from _n_ samples from any underlying distribution when population _σ_ is known and _n_ is large
 The confidence interval is as  below, with $z$ is determined by required confidence interval from standard normal table
 
 $$
@@ -17,7 +17,7 @@ $$
 
 &nbsp;
 
-## Estimating μ from n samples from any underlying distribution when population $\mu$ and $\sigma$ is unknown and $n$ is large
+## Estimating _μ_ from _n_ samples from any underlying distribution when population _σ_ is unknown and _n_ is large
 Z (standard normal) distribution can still be used due to $n$ is large, with $z$ is determined by required confidence interval from standard normal table.  We use sample standard deviation $S$ in place of population standard deviation $\sigma$ due to $\sigma$ is unknown.  The confidence interval is as below.
 
 $$
@@ -32,7 +32,7 @@ $$
 
 &nbsp;
 
-## Estimating $\mu$ from $n$ samples from underlying Normal Distribution when population $\mu$ and $\sigma$ is unknown and $n$ is small ($n<=30$)
+## Estimating _μ_ from _n_ samples from underlying Normal Distribution when population _σ_ is unknown and _n_ is small (_n<=30_)
 Z distribution **cannot** be used when $n$ is mall, t-distribution with $(n-1)$ degree of freedom  is used instead.  $t$ is determined by required confidence interval from t-distribution table of degree of freedom $(n-1)$.  The sample standard deviation $S$ is also used due to $\sigma$ is unknown.  The confidence interval is as below.
 
 $$
