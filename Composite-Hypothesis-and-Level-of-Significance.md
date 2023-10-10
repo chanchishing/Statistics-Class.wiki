@@ -40,6 +40,7 @@ Let\qquad \beta = max\space P(Type\space II\space Error)\qquad\qquad\qquad\qquad
 $$
 
 **Composite Hypothesis Test**
+
 Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$,  with level of significance $\alpha$:
 
 &nbsp;
@@ -50,5 +51,13 @@ H_0:\mu\ge\mu_0\\
 H_1:\mu\lt\mu_1\\
 and\space \mu_0 \text{ is fixed and known}\\
 \space
+\end{gathered}
+$$
+
+Choose $\overline{X}$ as the estimator of $\mu$, let the estimator by $\hat{\mu}$
+
+$$
+\begin{gathered}
+\hat{\mu}=\overline{X}
 \end{gathered}
 $$
