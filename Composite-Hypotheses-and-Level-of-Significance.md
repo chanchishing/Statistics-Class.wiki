@@ -1,2 +1,8 @@
-Some definition first
+**Definition of Types of Error**
 
+|| Experiment Fail to reject $H_0$,<br> conclude $H_1$ is negative  | Experiment Reject $H_0$,<br> conclude $H_1$ is postive |
+|--|----------------------|--------------|
+|$H_0$ is actually true|   No Error                   |  **Type I Error**<br>Conclusion is False Postive            |
+|$H_0$ is actually false|  **Type II Error**<br>Conclusion is False Negative                    |  No Error            |
+
+**Definition of Level of significance, α, in Composite Hypothesis Test**
