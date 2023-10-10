@@ -1,3 +1,9 @@
+**Definition of Simple and Composite Hypothesis test**
+
+Reference: [simple vs composite hypothesis](https://www.emathzone.com/tutorials/basic-statistics/simple-hypothesis-and-composite-hypothesis.html)
+
+&nbsp;
+
 **Definition of Types of Error**
 
 || Experiment Fail to reject $H_0$,<br> conclude $H_1$ is negative  | Experiment Reject $H_0$,<br> conclude $H_1$ is postive |
@@ -30,5 +36,19 @@ Let\qquad \beta = max\space P(Type\space II\space Error)\qquad\qquad\qquad\qquad
 1-\beta=1-\max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)\qquad\qquad\qquad\qquad\qquad\qquad\\
 =\min_{\mu\in H_1}(1-P(Fail\space to\space Reject\space H_0\space; \mu))\qquad\qquad\qquad\qquad\qquad\\
 =\min_{\mu\in H_1}P(Reject\space H_0\space; \mu)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
+\end{gathered}
+$$
+
+**Composite Hypothesis Test**
+Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$,  with level of significance $\alpha$:
+
+&nbsp;
+
+$$
+\begin{gathered}
+H_0:\mu\ge\mu_0\\
+H_1:\mu\lt\mu_1\\
+and\space \mu_0 \text{ is fixed and known}\\
+\space
 \end{gathered}
 $$
