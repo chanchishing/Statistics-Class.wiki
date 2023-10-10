@@ -13,3 +13,10 @@ $$
 \space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)
 \end{gathered}
 $$
+
+$$
+\begin{gathered}
+\beta = max\space P(Type\space II\space Error)\\
+\qquad\qquad = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)
+\end{gathered}
+$$
