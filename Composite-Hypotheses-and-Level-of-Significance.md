@@ -6,3 +6,10 @@
 |$H_0$ is actually false|  **Type II Error**<br>Conclusion is False Negative                    |  No Error            |
 
 **Definition of Level of significance, α, in Composite Hypothesis Test**
+
+$$
+\begin{gathered}
+\alpha = max\space P(Type\space I\space Error)\\
+\space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)
+\end{gathered}
+$$
