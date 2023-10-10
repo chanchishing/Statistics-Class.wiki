@@ -10,7 +10,7 @@ plan to:
 * [Estimating parameter with confidence interval without normality using pivotal quantity](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-parameter-with-confidence-interval-without-normality)
 * [Estimating Population Mean with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Population-Mean-with-Confidence-Interval)
 * [Estimating Proportion (and difference of Proportions) with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Proportion-(and-difference-of-Proportions)-with-Confidence-Interval)
-* write about F-distribution
+* [F-distribution](https://github.com/chanchishing/Statistics-Class/wiki/F%E2%80%90distribution)
 * write about various confidence interval estimation
 * write about MLE
 * write about MME
