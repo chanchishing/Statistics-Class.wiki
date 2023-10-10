@@ -48,7 +48,7 @@ Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\m
 $$
 \begin{gathered}
 H_0:\mu\ge\mu_0\\
-H_1:\mu\lt\mu_1\\
+H_1:\mu\lt\mu_0\\
 and\space \mu_0 \text{ is fixed and known}\\
 \space
 \end{gathered}
@@ -62,7 +62,7 @@ $$
 \end{gathered}
 $$
 
-If $\overline{X}$ is less than certain critical value $c$ (i.e. $\overline{X}\lt c$), then we reject $H_0:\mu\ge\mu_0$ in favor of $H_1:\mu\lt\mu_1$.
+If $\overline{X}$ is less than certain critical value of $c$ (i.e. $\overline{X}\lt c$), then we reject $H_0:\mu\ge\mu_0$ in favor of $H_1:\mu\lt\mu_1$.
 
 Let's find the value of $c$.
 
@@ -71,5 +71,6 @@ $$
 \alpha = \max_{\mu\in H_0}\space P(Type\space I\space Error)\\
 \space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\\
 \space = \max_{\mu\ge \mu_0} \space P(\overline{X}\lt c\space; \mu)\\
+\space = \max_{\mu\ge \mu_0} \space P(Z\lt \frac{c-\mu}{\sigma/\sqrt{n}}\space)\text{ ,transform the above to standard normal Z}\\
 \end{gathered}
 $$
