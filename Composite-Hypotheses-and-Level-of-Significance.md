@@ -5,7 +5,7 @@
 |$H_0$ is actually true|   No Error                   |  **Type I Error**<br>Conclusion is False Postive            |
 |$H_0$ is actually false|  **Type II Error**<br>Conclusion is False Negative                    |  No Error            |
 
-**Definition of Level of significance, α, in Composite Hypothesis Test**
+**Definition of Level of significance (α) and Power of Test (1-β) in Composite Hypothesis Test**
 
 $$
 \begin{gathered}
@@ -16,7 +16,7 @@ $$
 
 $$
 \begin{gathered}
-\beta = max\space P(Type\space II\space Error)\\
-\qquad\qquad = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)
+Let\qquad \beta = max\space P(Type\space II\space Error)\\
+\qquad\qquad\qquad\qquad = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)
 \end{gathered}
 $$
