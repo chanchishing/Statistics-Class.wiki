@@ -5,7 +5,9 @@
 |$H_0$ is actually true|   No Error                   |  **Type I Error**<br>Conclusion is False Postive            |
 |$H_0$ is actually false|  **Type II Error**<br>Conclusion is False Negative                    |  No Error            |
 
-**Definition of Level of significance (α) and Power of Test (1-β) in Composite Hypothesis Test**
+&nbsp;
+
+**Definition of Level of significance (α) in Composite Hypothesis Test**
 
 $$
 \begin{gathered}
@@ -15,6 +17,8 @@ $$
 $$
 
 &nbsp;
+
+**Definition of Power of Test (1-β) in Composite Hypothesis Test**
 
 $$
 \begin{gathered}
