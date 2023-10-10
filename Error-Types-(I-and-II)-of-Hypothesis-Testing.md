@@ -24,7 +24,7 @@ Given an acceptable level of Type I error probability, we can construct a test.
 &nbsp;
 
 ## Probability of Type II Error is locked-in (fixed) when we defined our test
-Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$, testing the simple hypothesis with level of significance $\alpha$:
+Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$, testing the **simple** hypothesis ([reference: simple vs composite hypothesis](https://www.emathzone.com/tutorials/basic-statistics/simple-hypothesis-and-composite-hypothesis.html)) with level of significance $\alpha$:
 
 $$
 \begin{gathered}
