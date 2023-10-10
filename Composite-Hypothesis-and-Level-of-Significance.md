@@ -23,9 +23,11 @@ $$
 $$
 \begin{gathered}
 Let\qquad \beta = max\space P(Type\space II\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
-\qquad\qquad\qquad \qquad  = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu))\text{ , since }H_1\text{ is ture when making Type II error}\\
+\qquad\qquad\qquad \qquad  = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)\text{ , since }H_1\text{ is ture when making Type II error}\\
 \\
-1-\beta=1-\max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu))\qquad\qquad\qquad\qquad\qquad\qquad\\
+\text{Power of Test is defined as 1-β,}\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
+\\
+1-\beta=1-\max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)\qquad\qquad\qquad\qquad\qquad\qquad\\
 =\min_{\mu\in H_1}(1-P(Fail\space to\space Reject\space H_0\space; \mu))\qquad\qquad\qquad\qquad\qquad\\
 =\min_{\mu\in H_1}P(Reject\space H_0\space; \mu)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
 \end{gathered}
