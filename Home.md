@@ -9,6 +9,7 @@ plan to:
 * [Estimating Difference Between Population Mean with Confidence Intervals](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Difference-Between-Population-Mean-with-Confidence-Intervals)
 * [Estimating parameter with confidence interval without normality using pivotal quantity](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-parameter-with-confidence-interval-without-normality)
 * [Estimating Population Mean with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Population-Mean-with-Confidence-Interval)
+* [Estimating Proportion (and difference of Proportions) with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Proportion-(and-difference-of-Proportions)-with-Confidence-Interval)
 * write about t-distribution
 * write about F-distribution
 * write about various confidence interval estimation
