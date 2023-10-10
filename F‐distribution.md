@@ -27,7 +27,7 @@ $$
 &nbsp;
 
 
-By the definition of $F$, the exception of $F$ is , 
+By the definition of $F$, the excpectation of $F$ is , 
 
 $$
 E[F]=E[\frac {\frac {X_1} {n_1}} {\frac {X_2} {n_2}}]
