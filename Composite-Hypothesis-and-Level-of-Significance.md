@@ -17,7 +17,7 @@ Reference: [simple vs composite hypothesis](https://www.emathzone.com/tutorials/
 
 $$
 \begin{gathered}
-\alpha = max\space P(Type\space I\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
+\alpha = \max\space P(Type\space I\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
 \space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\text{ , since }H_0\text{ is ture when making Type I error}
 \end{gathered}
 $$
@@ -28,7 +28,7 @@ $$
 
 $$
 \begin{gathered}
-Let\qquad \beta = max\space P(Type\space II\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
+Let\qquad \beta = \max\space P(Type\space II\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
 \qquad\qquad\qquad \qquad  = \max_{\mu\in H_1} \space P(Fail\space to\space Reject\space H_0\space; \mu)\text{ , since }H_1\text{ is ture when making Type II error}\\
 \\
 \text{Power of Test is defined as 1-β,}\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
@@ -59,5 +59,17 @@ Choose $\overline{X}$ as the estimator of $\mu$, let the estimator by $\hat{\mu}
 $$
 \begin{gathered}
 \hat{\mu}=\overline{X}
+\end{gathered}
+$$
+
+If $\overline{X}$ is less than certain critical value $c$ (i.e. $\overline{X}\lt c$), then we reject $H_0:\mu\ge\mu_0$ in favor of $H_1:\mu\lt\mu_1$.
+
+Let's find the value of $c$.
+
+$$
+\begin{gathered}
+\alpha = \max_{\mu\in H_0}\space P(Type\space I\space Error)\\
+\space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\\
+\space = \max_{\mu\ge \mu_0} \space P(\overline{X}\lt c\space; \mu)\\
 \end{gathered}
 $$
