@@ -70,7 +70,11 @@ $$
 \begin{gathered}
 \alpha = \max_{\mu\in H_0}\space P(Type\space I\space Error)\\
 \space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\\
-\space = \max_{\mu\ge \mu_0} \space P(\overline{X}\lt c\space; \mu)\\
-\space = \max_{\mu\ge \mu_0} \space P(Z\lt \frac{c-\mu}{\sigma/\sqrt{n}}\space)\text{ ,transform the above to standard normal Z}\\
+= \max_{\mu\ge \mu_0} \space P(\overline{X}\lt c\space; \mu)\qquad\\
+\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\space = \max_{\mu\ge \mu_0} \space P(Z\lt \frac{c-\mu}{\sigma/\sqrt{n}}\space)\text{ ,transform the above to standard normal Z}\\
+\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\space = \max_{\mu\ge \mu_0} \space \Phi(\frac{c-\mu}{\sigma/\sqrt{n}}\space)\text{ ,} \Phi \text{ denotes the CDF of standard normal distribution}\\
+\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\space\text{as }\Phi(x) \text{ is increasing with x increase, this }\alpha \text{ expression is decrease when } \mu \text{ increase}\\
+\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\text{the }\alpha \text{ expression is maximized when } \mu=\mu_0\\
+\space = \Phi(\frac{c-\mu_0}{\sigma/\sqrt{n}}\space)\qquad\qquad
 \end{gathered}
 $$
