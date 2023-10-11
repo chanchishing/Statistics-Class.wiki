@@ -1,4 +1,4 @@
-It can be shown (using Moment Generation property) that if X is a Normal Distribution
+It can be shown (using [Moment Generation Function](https://github.com/chanchishing/Statistics-Class/wiki/Momment-Generating-Function) property) that if X is a Normal Distribution
 
 $$
 X \sim N(\mu,\sigma^2)
