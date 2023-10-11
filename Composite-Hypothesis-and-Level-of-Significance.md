@@ -78,3 +78,12 @@ $$
 \space = \Phi(\frac{c-\mu_0}{\sigma/\sqrt{n}}\space)\qquad\qquad
 \end{gathered}
 $$
+
+Let $Z_{1-\alpha}$ be the lower quantile of $\Phi$ of the required $\alpha$.
+
+$$
+\begin{gathered}
+Z_{1-\alpha}=\frac{c-\mu_0}{\sigma/\sqrt{n}}\\
+c=\mu_0+z_{1-\alpha}\frac{\sigma}{\sqrt{n}}
+\end{gathered}
+$$
