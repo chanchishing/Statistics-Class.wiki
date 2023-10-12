@@ -10,7 +10,7 @@ $$
 \gamma(\theta)=P(\text{Reject }H_0;\theta)
 $$
 
-We can express $\alpha$ significance of test in terms of Power Function
+We can express [Level of Significance](https://github.com/chanchishing/Statistics-Class/wiki/Composite-Hypothesis-Test-and-Level-of-Significance), $\alpha$, of a test in terms of Power Function
 
 $$
 \begin{gathered}
