@@ -50,3 +50,12 @@ It can be shown that we will Reject $H_0$ in favor of $H_1$ if
 $$
 \overline{X} \lt \mu_0 - z_{1-\alpha}\frac{\sigma} {\sqrt{n}}
 $$
+
+
+Find the power function of this test set-up
+
+$$
+\begin{gathered}
+\gamma(\mu)=P(\text{Reject }H_0;\mu)
+\end{gathered}
+$$
