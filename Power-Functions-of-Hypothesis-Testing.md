@@ -39,7 +39,7 @@ $H_1: \mu  \lt \mu_0$
 
 Derive a test with level of significance $\alpha$
 
-If we use sammple mean $\overline{X} as estimator of $\mu$, 
+If we use sample mean $\overline{X}$ as estimator of $\mu$, 
 
 $$
 \overline{X}=\mu
