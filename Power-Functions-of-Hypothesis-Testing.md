@@ -15,6 +15,6 @@ We can express [Level of Significance](https://github.com/chanchishing/Statistic
 $$
 \begin{gathered}
 \alpha = \max\space P(Type\space I\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
-\space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\text{ , since }H_0\text{ is ture when making Type I error}
+\space = \max_{\theta\in \Theta_0} \space P(Reject\space H_0\space; \theta)\text{ , since }H_0\text{ is ture when making Type I error}
 \end{gathered}
 $$
