@@ -10,6 +10,8 @@ $$
 \gamma(\theta)=P(\text{Reject }H_0;\theta)
 $$
 
+For a **good** Hypothesis Test of $\theta$, we want the value of its power function, $\gamma(\theta)$, have a low (probability) value when $\theta \in \Theta$, so we have a less chance to reject $H_0$ when it is TRUE. 
+
 We can express [Level of Significance](https://github.com/chanchishing/Statistics-Class/wiki/Composite-Hypothesis-Test-and-Level-of-Significance), $\alpha$, of a test in terms of Power Function
 
 $$
