@@ -9,3 +9,12 @@ The Power Function of the hypothesis is the probability of rejecting $H_0$ for t
 $$
 \gamma(\theta)=P(\text{Reject }H_0;\theta)
 $$
+
+We can express $\alpha$ significance of test in terms of Power Function
+
+$$
+\begin{gathered}
+\alpha = \max\space P(Type\space I\space Error)\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\\
+\space = \max_{\mu\in H_0} \space P(Reject\space H_0\space; \mu)\text{ , since }H_0\text{ is ture when making Type I error}
+\end{gathered}
+$$
