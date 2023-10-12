@@ -2,6 +2,7 @@ Welcome to the Statistics-Class wiki!
 
 plan to:
 * [Chi Square Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Chi%E2%80%90squared-Distribution)
+* [Composite Hypothesis Test and Level of Significance](https://github.com/chanchishing/Statistics-Class/wiki/Composite-Hypothesis-Test-and-Level-of-Significance)
 * [Cramér‐Rao Lower Bound (CRLB)](https://github.com/chanchishing/Statistics-Class/wiki/Cram%C3%A9r%E2%80%90Rao-Lower-Bound-(CRLB))
 * [Error Types (I and II) of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Error-Types-(I-and-II)-of-Hypothesis-Testing)
 * [Estimating Confidence Interval of Population Variance From Sample Variance](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Confidence-Interval-of-Population-Variance-From-Sample-Variance)
