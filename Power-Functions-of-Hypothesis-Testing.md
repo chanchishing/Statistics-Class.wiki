@@ -56,8 +56,8 @@ Find the power function of this test set-up
 
 $$
 \begin{alignat*}{3}
-\gamma(\theta)&=P(\text{Reject }H_0;\theta)&&\\
-&=P(\text{Reject }H_0;\theta)&&\\
+\gamma(\mu)&=P(\text{Reject }H_0;\mu)&&\\
+&=P(\overline{X} \lt \mu_0 - z_{1-\alpha}\frac{\sigma} {\sqrt{n}};\mu)&&\\
 S(1)&=(1.05)S(0)=(1.05)(50000) &&=2500\\
 S(2)&=(1.05)S(1)=(1.05)(52500) &&=5125\\
 S(3)&=(1.05)S(2)=(1.05)(55125) &&=7881.25\\
