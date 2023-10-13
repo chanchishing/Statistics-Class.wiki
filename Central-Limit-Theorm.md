@@ -4,7 +4,7 @@ Let the mean of the sequence random variable be $\overline{X_n}$
 
 $$
 \begin{alignat*}{3}
-\overline{X_n}&=\frac{1}{n}\sum\limits_{i=1}^{n}X_i&&\\
-\frac {\overline{X_n}-\mu} {{\sigma}/{\sqrt{n}}} & \xrightarrow[]{d}N(0,1)&&\text{ i.e. converge to a standard normal distribution}\\
+\overline{X_n}                                   & \quad=\quad \frac{1}{n}\sum\limits_{i=1}^{n}X_i &&\\
+\frac {\overline{X_n}-\mu} {{\sigma}/{\sqrt{n}}} & \xrightarrow[]{\quad d\quad }N(0,1) &&\text{\qquad i.e. converge to a standard normal distribution}\\
 \end{alignat*}
 $$
