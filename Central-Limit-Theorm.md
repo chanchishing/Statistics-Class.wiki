@@ -3,9 +3,17 @@ Let be a sequence of random variables $X_1,X_2,..,X_N $from **any** distribution
 Let the mean of the sequence random variable be $\overline{X_n}$
 
 $$
+\overline{X_n}=\frac{1}{n}\sum\limits_{i=1}^{n}X_i \\
+$$
+
+The central limit theorem said
+
+$$
 \begin{alignat*}{3}
-\overline{X_n}                                   & \quad=\quad \frac{1}{n}\sum\limits_{i=1}^{n}X_i &&\\
-\overline{X_n}                                   & \quad\stackrel{asymp}{\sim}\quad N(\mu,\frac{\sigma^2}{n}) &&\\
-\frac {\overline{X_n}-\mu} {{\sigma}/{\sqrt{n}}} & \xrightarrow[]{\quad d\quad }N(0,1) &&\text{\qquad i.e. converge to a standard normal distribution}\\
+\frac {\overline{X_n}-\mu} {{\sigma}/{\sqrt{n}}} &\xrightarrow[]{\quad d\quad }N(0,1) &&\text{\qquad i.e. the left trunk converge to a standard normal distribution}\\
+\overline{X_n}                                   &\stackrel{asymp}{\sim} N(\mu,\frac{\sigma^2}{n}) &&\text{\qquad or, similarly, we can write it in this way}\\
 \end{alignat*}
 $$
+
+&nbsp;
+
