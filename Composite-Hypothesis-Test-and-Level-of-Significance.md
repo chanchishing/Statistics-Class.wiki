@@ -139,7 +139,9 @@ $$
 \alpha &= \max_{p\in H_0}\space P(Type\space I\space Error)&&\\
 &= \max_{p\le 0.65}\space P(Reject\space H_0;p)&&\text {\quad, by definition of Type 1 Error and $H_0$}\\
 &= \max_{p\le 0.65}\space P(\hat{p} >c ;p)&&\text {\quad, reject $H_0$ for certain to $c$, which is to be determined}\\
-&= \max_{p\le 0.65}\space P(\frac {\hat{p}-p} {\sqrt{\frac{p(1-p)}{n}}} > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}} ;p)&&\text {\quad, use $\alpha$ to find $c$ in terms of  $Z$}\\
+&= \max_{p\le 0.65}\space P(\frac {\hat{p}-p} {\sqrt{\frac{p(1-p)}{n}}} > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}} ;p)&&\text {\quad, transform to $Z$}\\
 &\approx \max_{p\le 0.65}\space P(Z > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}})&&\text {\quad, by central limit theorem when $n$ is large}\\
+&\approx P(Z > \frac{c-0.65}{\sqrt{\frac{0.65(1-0.65)}{n}}})&&\text {\quad, due to right hand side of inequality is always decrease with increase in p}\\
 \end{alignat*}
+
 $$ 
