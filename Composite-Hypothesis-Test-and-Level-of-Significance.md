@@ -95,12 +95,20 @@ Let $X_1,X_2,..,X_n$ be a random sample where $X_i$ is either 1 or 0 (Bernoulli 
 Estimate $p$ by sum of samples from $X_1,X_2,..,X_n$, let the estimator by $\hat{p}$;
 
 $$
-\begin{alignnat*}{3}
-\hat{p}=\frac{\sum\limits_{i=1}^{n} X_i}{n}=\overline{X}\\
+\begin{alignat*}{3}
+\hat{p}&=\frac{\sum\limits_{i=1}^{n} X_i}{n}=\overline{X}&&\\
 \\
-E[\hat{p}]=p\\
-Var[\hat{p}]=\frac{Var[X]}{n}=\frac{p(1-p)}{n}
-\end{alignnat*}
+E[\hat{p}]&=p&&\\
+\\
+Var[\hat{p}]&=\frac{Var[X_i]}{n}&&\\
+&=\frac{p(1-p)}{n}&&\\
+\end{alignat*}
+$$
+
+So,
+
+$$
+\hat{p} \stackrel{approx}{\sim} N(p,\frac{p(1-p)}{n})
 $$
 
 $$
