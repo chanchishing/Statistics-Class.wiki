@@ -138,6 +138,7 @@ $$
 \begin{alignat*}{3}
 \alpha &= \max_{p\in H_0}\space P(Type\space I\space Error)&&\\
 \alpha &= \max_{p\le 0.65}\space P(Reject\space H_0;p)&&\text {\quad, by definition of Type 1 Error and $H_0$}\\
-\alpha &= \max_{p\le 0.65}\space P(\hat{p} >c ;p)&&\text {\quad, reject $H_0$ for certain to be determined value of $c$}\\
+\alpha &= \max_{p\le 0.65}\space P(\hat{p} >c ;p)&&\text {\quad, reject $H_0$ for certain to $c$, which is to be determined}\\
+\alpha &= \max_{p\le 0.65}\space P(\frac {\hat{p}-p} {} > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}} ;p)&&\text {\quad, use $\alpha$ to find $c$ in terms of  $Z$}\\
 \end{alignat*}
 $$ 
