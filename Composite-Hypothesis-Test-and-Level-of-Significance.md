@@ -134,7 +134,7 @@ H_1:p\gt 0.65\\
 \end{gathered}
 $$
 
-Assume the sanity check of the above is OK, then 
+Assume the sanity check of the above is OK with the observed $bar{p}$, then 
 
 $$
 \begin{alignat*}{3}
