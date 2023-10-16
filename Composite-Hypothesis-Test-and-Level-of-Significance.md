@@ -88,6 +88,8 @@ c=\mu_0+z_{1-\alpha}\frac{\sigma}{\sqrt{n}}
 \end{gathered}
 $$
 
+&nbsp;
+
 ## Composite Hypothesis Test of Portion using Central Limit Theorem
 
 Let $X_1,X_2,..,X_n$ be a random sample where $X_i$ is either 1 or 0 (Bernoulli distribution with parameter $p$),  with level of significance $\alpha$:
@@ -123,12 +125,19 @@ $$
 \Big{(}\hat{p}-3 \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}, \hat{p}+3 \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}\Big{)}
 $$
 
-Example to test if $p$ is greater than some value $c$, determined by \$alpha$
+Example to test if $p$ is greater than some value (say 0.65) with sample size of $n=30$
+
 $$
 \begin{gathered}
-H_0:\mu\ge\mu_0\\
-H_1:\mu\lt\mu_0\\
-and\space \mu_0 \text{ is fixed and known}\\
-\space
+H_0:p\le 0.65\\
+H_1:p\gt 0.65\\
 \end{gathered}
+$$
+
+$$
+\begin{alignat*}{3}
+\alpha &= \max_{p\in H_0}\space P(Type\space I\space Error)&&\\
+\alpha &= \max_{p\le 0.65}\space P(Reject H_0;p)&&\text {\quad, by definition of Type 1 Error and $H_0$}\\
+\alpha &= \max_{p\le 0.65}\space P(\hat{p} >c ;p)&&\text {\quad, by definition of Type 1 Error and $H_0$}\\
+\end{alignat*}
 $$ 
