@@ -134,7 +134,7 @@ H_1:p\gt 0.65\\
 \end{gathered}
 $$
 
-Assume the sanity check of the above is OK with the observed $bar{p}$, then 
+Assume the sanity check of the above is passed with the observed $\hat{p}$ in the experiment, then 
 
 $$
 \begin{alignat*}{3}
