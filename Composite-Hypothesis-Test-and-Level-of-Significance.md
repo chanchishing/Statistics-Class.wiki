@@ -105,12 +105,25 @@ Var[\hat{p}]&=\frac{Var[X_i]}{n}&&\\
 \end{alignat*}
 $$
 
-So,
+So by central limit theorem when $n$ is large,
 
 $$
 \hat{p} \stackrel{approx}{\sim} N(p,\frac{p(1-p)}{n})
 $$
 
+Sanity check of $n$ is large enough by
+
+* $\hat{p}$ is between 0 and 1
+
+* The standard normal distribution $N$ lives between $-\infty$ and $\infty$, out  of witch, 99.7% lives between $-3z$ and $3z$
+
+So we can check if [0,1) is contained within the bound of $-3z$ and $3z$, i.e.
+
+$$
+\Big{(}\hat{p}-3 \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}, \hat{p}+3 \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}\Big{)}
+$$
+
+Example to test if $p$ is greater than some value $c$, determined by \$alpha$
 $$
 \begin{gathered}
 H_0:\mu\ge\mu_0\\
