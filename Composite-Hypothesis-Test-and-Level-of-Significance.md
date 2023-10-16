@@ -134,6 +134,8 @@ H_1:p\gt 0.65\\
 \end{gathered}
 $$
 
+Assume the sanity check of the above is OK, then 
+
 $$
 \begin{alignat*}{3}
 \alpha &= \max_{p\in H_0}\space P(Type\space I\space Error)&&\\
@@ -141,7 +143,9 @@ $$
 &= \max_{p\le 0.65}\space P(\hat{p} >c ;p)&&\text {\quad, reject $H_0$ for certain to $c$, which is to be determined}\\
 &= \max_{p\le 0.65}\space P(\frac {\hat{p}-p} {\sqrt{\frac{p(1-p)}{n}}} > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}} ;p)&&\text {\quad, transform to $Z$}\\
 &\approx \max_{p\le 0.65}\space P(Z > \frac{c-p}{\sqrt{\frac{p(1-p)}{n}}})&&\text {\quad, by central limit theorem when $n$ is large}\\
-&\approx P(Z > \frac{c-0.65}{\sqrt{\frac{0.65(1-0.65)}{n}}})&&\text {\quad, due to right hand side of inequality is always decrease with increase in p}\\
+&\approx P(Z > \frac{c-0.65}{\sqrt{\frac{0.65(1-0.65)}{30}}})&&\text {\quad, due to right hand side of inequality is always decrease with increase in p}\\
+\\
+z_{\alpha}&=\frac{c-0.65}{\sqrt{\frac{0.65(1-0.65)}{30}}}&&\text {\quad, we can lookup $z_{\alpha}$ using software or table and solve for $c$}\\
+{}&{}&&\text {\quad, then reject or fail to reject $H_0$ accordingly}\\
 \end{alignat*}
-
 $$ 
