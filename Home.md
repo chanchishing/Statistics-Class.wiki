@@ -16,5 +16,6 @@ plan to:
 * write about various confidence interval estimation
 * write about MLE
 * write about MME
+* [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
 * [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
 * write about distribution transformation formula
