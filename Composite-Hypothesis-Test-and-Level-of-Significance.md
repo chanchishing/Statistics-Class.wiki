@@ -1,4 +1,4 @@
-**Definition of Simple and Composite Hypothesis test**
+## Definition of Simple and Composite Hypothesis test
 
 Reference: [simple vs composite hypothesis](https://www.emathzone.com/tutorials/basic-statistics/simple-hypothesis-and-composite-hypothesis.html)
 
@@ -13,7 +13,7 @@ Reference: [simple vs composite hypothesis](https://www.emathzone.com/tutorials/
 
 &nbsp;
 
-**Definition of Level of significance (α) in Composite Hypothesis Test**
+## Definition of Level of significance (α) in Composite Hypothesis Test
 
 $$
 \begin{gathered}
@@ -24,7 +24,7 @@ $$
 
 &nbsp;
 
-**Definition of Power of Test (1-β) in Composite Hypothesis Test**
+## Definition of Power of Test (1-β) in Composite Hypothesis Test
 
 $$
 \begin{gathered}
@@ -39,7 +39,7 @@ Let\qquad \beta = \max\space P(Type\space II\space Error)\qquad\qquad\qquad\qqua
 \end{gathered}
 $$
 
-**Composite Hypothesis Test**
+## Composite Hypothesis Test of µ (1 tail example) 
 
 Let $X_1,X_2,..,X_n$ be a random sample from a normal distribution with mean $\mu$ and known variance $\sigma^2$,  with level of significance $\alpha$:
 
@@ -87,3 +87,27 @@ z_{1-\alpha}=\frac{c-\mu_0}{\sigma/\sqrt{n}}\\
 c=\mu_0+z_{1-\alpha}\frac{\sigma}{\sqrt{n}}
 \end{gathered}
 $$
+
+## Composite Hypothesis Test of Portion using Central Limit Theorem
+
+Let $X_1,X_2,..,X_n$ be a random sample where $X_i$ is either 1 or 0 (Bernoulli distribution with parameter $p$),  with level of significance $\alpha$:
+
+Estimate $p$ by sum of samples from $X_1,X_2,..,X_n$, let the estimator by $\hat{p}$;
+
+$$
+\begin{alignnat*}{3}
+\hat{p}=\frac{\sum\limits_{i=1}^{n} X_i}{n}=\overline{X}\\
+\\
+E[\hat{p}]=p\\
+Var[\hat{p}]=\frac{Var[X]}{n}=\frac{p(1-p)}{n}
+\end{alignnat*}
+$$
+
+$$
+\begin{gathered}
+H_0:\mu\ge\mu_0\\
+H_1:\mu\lt\mu_0\\
+and\space \mu_0 \text{ is fixed and known}\\
+\space
+\end{gathered}
+$$ 
