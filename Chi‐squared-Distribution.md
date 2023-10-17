@@ -14,7 +14,7 @@ which the mean and variance of $\chi^2(n)$ is $n$ and $2n$ respectively
 
 &nbsp;
 
-## Property of sum of independent $\chi^2$ distribution
+## Property of sum of independent Chi-Squared distribution
 It can be shown (by using moment generation function of Chi-squared distribution and Gama distribution) that if $X_1,X_2,...X_k$ are independent random variables with $X_i \sim \chi^2(n_i)$ (note the degree of freedom $n_i$ can be of different values for each $i$)
 
 $$
