@@ -58,7 +58,7 @@ $$
 \quad\quad \sim \Gamma(\frac{n}{2},\frac{1}{2})
 $$
 
-* **Multiple of Gamma Distribution**
+* **Scalar Multiple of Gamma Distribution**
 
 For a Gamma Distribution of $X \sim \Gamma(\alpha,\beta)$, and $c$ is a constant greater than $0$
 
@@ -74,7 +74,25 @@ $$
 Y\sim\Gamma(\alpha,\frac {\beta} {c})
 $$
 
-* **Transfrom Gamma Distribution to $\chi^2$ distribution**
+* **Sum of n independent Gamma Distribution with same parameter**
+
+For 
+
+$$
+\begin{gathered}
+X_1,X_2,..,X_n \overset{\text{iid}}{\sim} \Gamma(\alpha,\beta)\\
+\end{gathered}
+$$
+
+It can be shown that
+
+$$
+\begin{gathered}
+\sum\limits_{i=1}^{n} X_i \sim \Gamma(n\alpha,\beta)
+\end{gathered}
+$$
+
+* **Transform Gamma Distribution to $\chi^2$ distribution**
 
 We can make use of the above two properties to transform a Gamma Distribution to $\chi^2$ distribution
 
