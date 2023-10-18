@@ -14,6 +14,7 @@ plan to:
 * [Estimating Proportion (and difference of Proportions) with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Proportion-(and-difference-of-Proportions)-with-Confidence-Interval)
 * [F-distribution](https://github.com/chanchishing/Statistics-Class/wiki/F%E2%80%90distribution)
 * [Gamma-distribution](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution)
+* [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal)
 * write about various confidence interval estimation
 * write about MLE
 * write about MME
