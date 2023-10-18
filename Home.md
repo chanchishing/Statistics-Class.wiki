@@ -1,6 +1,7 @@
 Welcome to the Statistics-Class wiki!
 
 plan to:
+* [Central Limit Theorem](https://github.com/chanchishing/Statistics-Class/wiki/Central-Limit-Theorem)
 * [Chi Square Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Chi%E2%80%90squared-Distribution)
 * [Composite Hypothesis Test and Level of Significance](https://github.com/chanchishing/Statistics-Class/wiki/Composite-Hypothesis-Test-and-Level-of-Significance)
 * [Cramér‐Rao Lower Bound (CRLB)](https://github.com/chanchishing/Statistics-Class/wiki/Cram%C3%A9r%E2%80%90Rao-Lower-Bound-(CRLB))
