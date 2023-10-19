@@ -28,7 +28,7 @@ $$
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \sqrt{\dfrac{S^2}{\sigma^2}}&&\\
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \Big{(}\sqrt{\dfrac{S^2}{\sigma^2}} \cdot \sqrt{\dfrac{(n-1)}{(n-1)}} \Big{)}&&\\
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \Big{(} \sqrt{\dfrac{\dfrac{(n-1)S^2} {\sigma^2}} {(n-1)}} \Big{)}&&\\
-&= Z \Bigg{/} \Big{(} \sqrt{\dfrac{\dfrac{(n-1)S^2} {\sigma^2}} {(n-1)}} \Big{)}&& \text {Note $\dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \sim Z$}\\
+&= Z \Bigg{/} \Big{(} \sqrt{\dfrac{\dfrac{(n-1)S^2} {\sigma^2}} {(n-1)}} \Big{)}&& \text {Note $\dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \sim Z$; and $\dfrac{(n-1)S^2} {\sigma^2} \sim \chi^2(n-1)$}\\
 &= \frac {Z} {\chi^2(n-1)}&&\\
 &\sim t(n-1) &&\\
 \end{alignat*}
