@@ -1,3 +1,11 @@
+The ratio of standard normal $Z\sim N(0,1)$ and $\sqrt{\frac {\chi^2(n)}{n}}$ is a distribution and let's call it the t-distribution with degree of freedom $n$.
+
+$$
+t(n) \sim \frac{Z} {\sqrt{\dfrac{\chi^2(n)}{n}}}
+$$
+
+&nbsp;
+
 Sample mean $\overline{𝖷}$ has a normal distribution with mean $\mu$ and variance $\frac {\sigma^2}{n}$, where $n$ is the sample size.
 
 Often times, the population variance $\sigma^2$ and hence $\frac {\sigma^2}{n}$ is unknown. 
