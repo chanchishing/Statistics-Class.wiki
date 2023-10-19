@@ -27,6 +27,7 @@ $$
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \dfrac{S}{\sigma}&&\\
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \sqrt{\dfrac{S^2}{\sigma^2}}&&\\
 &= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \Big{(}\sqrt{\dfrac{S^2}{\sigma^2}} \cdot \sqrt{\dfrac{(n-1)}{(n-1)}} \Big{)}&&\\
+&= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \Big{(} \sqrt{\dfrac{\dfrac{(n-1)S^2} {\sigma^2}} {(n-1)}} \Big{)}&&\\
 &= \frac {Z} {\chi^2(n-1)}&&\\
 &\sim t(n-1) &&\\
 \end{alignat*}
