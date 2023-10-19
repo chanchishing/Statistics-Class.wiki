@@ -18,7 +18,7 @@ $$
 \frac {\overline X -\mu}{\frac{S}{\sqrt{n}}}
 $$
 
-It can be shown that the above distribution can be express in terms of Standard Normal $Z$ and $\chi^2$ distribution with degree of freedom $(n-1)$ as below and this distribution is named as t-distribution with degree of freedom $(n-1)$.
+It can be shown that the above distribution can be express in terms of the ratio of Standard Normal $Z$ and $\chi^2$ distribution with degree of freedom $(n-1)$ as below, which is the t-distribution named above with degree of freedom $(n-1)$.
 
 $$
 \begin{alignat*}{3}
