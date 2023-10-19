@@ -21,5 +21,13 @@ $$
 It can be shown that the above distribution can be express in terms of Standard Normal $Z$ and $\chi^2$ distribution with degree of freedom $(n-1)$ as below and this distribution is named as t-distribution with degree of freedom $(n-1)$.
 
 $$
-\frac {\overline X -\mu}{\frac{S}{\sqrt{n}}} = \frac {Z} {\chi^2(n-1)} \sim t(n-1)
+\begin{alignat*}{3}
+\frac {\overline X -\mu}{\frac{S}{\sqrt{n}}} &= \frac {\overline X -\mu}{\frac{S}{\sqrt{n}}} \cdot \frac{\sigma}{\sigma}&&\\
+&= \frac {\overline X -\mu}{\frac{\sigma}{\sqrt{n}}} \cdot \frac{\sigma}{S}&&\\
+&= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \dfrac{S}{\sigma}&&\\
+&= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \sqrt{\dfrac{S^2}{\sigma^2}}&&\\
+&= \dfrac {\overline X -\mu}{\dfrac{\sigma}{\sqrt{n}}} \Bigg{/} \Big{(}\sqrt{\dfrac{S^2}{\sigma^2}} \cdot \sqrt{\dfrac{(n-1)}{(n-1)}} \Big{)}&&\\
+&= \frac {Z} {\chi^2(n-1)}&&\\
+&\sim t(n-1) &&\\
+\end{alignat*}
 $$
