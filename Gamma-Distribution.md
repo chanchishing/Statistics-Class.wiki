@@ -9,7 +9,7 @@ $$
 The pdf of $X$ is
 
 $$
-f(x)=\frac {1}{\Gamma(\alpha)} \beta^\alpha e^{-\beta x}
+f(x)=\frac {1}{\Gamma(\alpha)} x^{\alpha-1}\beta^\alpha e^{-\beta x}
 $$
 
 where $\Gamma(\alpha)$ is a Gamma function, defined as 
