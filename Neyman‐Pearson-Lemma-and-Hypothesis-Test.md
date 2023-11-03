@@ -8,14 +8,15 @@ The Neyman-Pearson Lemma is a way to find out the hypothesis test with the great
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample drawn from $f(x,\theta)$, the join pdf of the observation of these $n$ samples is 
-
-The vector symbol $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\{ X_1,X_2,..,X_n \}$
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample drawn from $f(x,\theta)$, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
 $$
 f(\vec{x},\theta)=\prod_{i=1}^{n} f(x_i,\theta)\\
 $$
 
+For a simple vs simple hypothesis test on $\theta$ that
+
 $$
-{}
+H_0: \theta=\theta_0 \\
+H_1: \theta\le \theta_0
 $$
