@@ -10,6 +10,12 @@ For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't kn
 
 Let $X_1,X_2,..,X_n$ be $n$ iid random sample drawn from $f(x,\theta)$, the join pdf of the observation of these $n$ samples is 
 
+The vector symbol $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\{ X_1,X_2,..,X_n \}$
+
 $$
-f(\vec{x},\theta)=\prod_{i=1}^{n} f(x_i,\theta) 
+f(\vec{x},\theta)=\prod_{i=1}^{n} f(x_i,\theta)\\
+$$
+
+$$
+{}
 $$
