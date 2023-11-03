@@ -17,6 +17,8 @@ $$
 For a simple vs simple hypothesis test on $\theta$ that
 
 $$
-H_0: \theta=\theta_0 \\
-H_1: \theta\le \theta_0
+H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
+
+
+
