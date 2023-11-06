@@ -4,7 +4,16 @@ The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the grea
 
 &nbsp;
 
-**Intitution**
+**What statistics gives the Best Test**
+Suppose we can define a number of sample statistics $stat_1,stat_2,.. stat_n$ to do simple vs simple test, which of the sample statistics give the best test ?
+
+
+
+
+
+
+
+**Intitution Neyman-Pearson Lemma**
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
