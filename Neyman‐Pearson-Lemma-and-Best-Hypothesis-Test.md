@@ -4,9 +4,9 @@ The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the grea
 
 &nbsp;
 
-**What statistics gives the Best Test**
+**What statistics gives the Best Test ?**
 
-Suppose we can make use of different statistics $stat_1,stat_2,..,stat_n$ on samples to do simple ($H_0:\theta=theta_0$) vs simple($H_0:\theta=theta_1$)  test on parameter $\theta$. By definition of Hypothesis testing, we will have $n$ different ways to test on $\theta$ with significance $\alpha$
+Suppose we have identified $n$ different statistics $stat_1,stat_2,..,stat_n$ on samples to do simple ($H_0:\theta=theta_0$) vs simple($H_0:\theta=theta_1$) test on parameter $\theta$. By definition of Hypothesis testing, we will have $n$ different ways to test on $\theta$ with significance $\alpha$
 
 $$
 \begin{alignat*}{3}
@@ -20,7 +20,27 @@ $$
 Which of the above tests, each make use of a different statistics $stat$, is the best test?
 
 
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample drawn from $f(x,\theta)$, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
+$$
+\begin{alignat*}{3}
+\alpha &= P(\text{making type I error using $stat_1$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_1;\theta_0)\\
+\alpha &= P(\text{making type I error using $stat_2$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_2;\theta_0)\\
+&\vdots&&\\
+\alpha &= P(\text{making type I error using $stat_n$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_n;\theta_0)\\
+\end{alignat*}
+$$
+
+
+
+The best test among the above is the test that:
+
+
+
+&nbsp;
+
+
+&nbsp;
 
 **Intitution Neyman-Pearson Lemma**
 
