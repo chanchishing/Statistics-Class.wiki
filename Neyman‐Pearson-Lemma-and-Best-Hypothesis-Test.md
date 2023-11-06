@@ -17,7 +17,7 @@ $$
 \end{alignat*}
 $$
 
-Which of the above sample statistics give the best test?
+Which of the above tests is the best test?
 
 
 
