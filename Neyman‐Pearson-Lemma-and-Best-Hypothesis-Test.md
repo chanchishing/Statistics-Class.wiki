@@ -6,17 +6,18 @@ The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the grea
 
 **What statistics gives the Best Test**
 
-Suppose we have a number of sample statistics $stat_1,stat_2,.. stat_n$ to do simple vs simple test  of parameter $\theta$, which of the sample statistics give the best test with significance $\alpha$ ?
-
-By definition of Hypothesis testing  
+Suppose we have a number of sample statistics $stat_1,stat_2,.. stat_n$ to do simple vs simple test on parameter $\theta$. By definition of Hypothesis testing, we have $n$ different kinds of test with significance $\alpha$ based on each of the $stat$
 
 $$
-\alpha = P(stat_1;theta_0)\\
-\alpha = P(stat_2;theta_0)\\
-\vdots\\
-\alpha = P(stat_n;theta_0)\\
+\begin{alignat*}{3}
+\alpha &= P(stat_1;\theta_0)&&\\
+\alpha &= P(stat_2;\theta_0)&&\\
+&\vdots&&\\
+\alpha &= P(stat_n;\theta_0)&&\\
+\end{alignat*}
 $$
 
+Which of the above sample statistics give the best test?
 
 
 
