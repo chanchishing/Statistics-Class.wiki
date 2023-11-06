@@ -10,10 +10,10 @@ Suppose we can make use of different statistics $stat_1,stat_2,..,stat_n$ on sam
 
 $$
 \begin{alignat*}{3}
-\alpha &= P(stat_1;\theta_0)&&\\
-\alpha &= P(stat_2;\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_1$};\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_2$};\theta_0)&&\\
 &\vdots&&\\
-\alpha &= P(stat_n;\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_n$};\theta_0)&&\\
 \end{alignat*}
 $$
 
