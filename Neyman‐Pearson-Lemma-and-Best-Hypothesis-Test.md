@@ -17,9 +17,13 @@ $$
 \end{alignat*}
 $$
 
-Which of the above tests, each make use of a different statistics $stat$, is the best test?
+Which of the above tests, each make use of a different statistics $stat_1,..,stat_i$, is the best test?
 
 Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_i$, the observation of these $n$ samples is $\vec{x}$ (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
+
+Let $R_1,R_2,..R_i$ to denotes the rejection region (rejection space) of $H_0$ of each test using $stat_1,stat_2,..,stat_i$ respectively. 
+
+This setting implies:
 
 $$
 \begin{alignat*}{3}
@@ -32,9 +36,16 @@ $$
 
 
 
-The best test among the above is the test that:
+The best test $R_*$ among the above is the test that:
+
+$$
+\alpha = P(\vec{x} \in R_*;\theta_0)
+$$
 
 
+$$
+P(\vec{x} \in R_*;\theta_1) \ge P(\vec{x} \in R;\theta_1) \text{, R is all other Rs except}
+$$
 
 &nbsp;
 
