@@ -1,6 +1,6 @@
 ## The Neyman-Pearson Lemma 
 
-The Neyman-Pearson Lemma is a way to find out the hypothesis test with the greatest power (Refer: [Power Function](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)). The power of a hypothesis test is the probability that test correctly rejects the null hypothesis when the alternate hypothesis is true.  (i.e. tell us which statistics to use).
+The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the greatest power (Refer: [Power Function](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing))). The power of a hypothesis test is the probability that test correctly rejects the null hypothesis when the alternate hypothesis is true.  (i.e. tell us which statistics to use).
 
 &nbsp;
 
@@ -23,5 +23,5 @@ $$
 Neyman‐Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R$ where
 
 $$
-R=
-$$ 
+R=\Bigg{\\{} \vec{X} : \frac {} {} \le c  \Bigg{\\}} 
+$$
