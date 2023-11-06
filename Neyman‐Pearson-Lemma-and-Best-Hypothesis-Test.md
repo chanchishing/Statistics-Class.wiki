@@ -6,7 +6,7 @@ The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the grea
 
 **What statistics gives the Best Test ?**
 
-Suppose we have identified $i$ different statistics $stat_1,stat_2,..,stat_i$ on samples to do simple ($H_0:\theta=theta_0$) vs simple($H_0:\theta=theta_1$) test on parameter $\theta$. By definition of Hypothesis testing, we will have $i$ different ways to test on $\theta$ with significance $\alpha$
+Suppose we have identified $i$ different statistics $stat_1,stat_2,..,stat_i$ on samples to do simple ($H_0:\theta=\theta_0$) vs simple($H_0:\theta=\theta_1$) test on parameter $\theta$. By definition of Hypothesis testing, we will have $i$ different ways to test on $\theta$ with significance $\alpha$
 
 $$
 \begin{alignat*}{3}
@@ -19,8 +19,7 @@ $$
 
 Which of the above tests, each make use of a different statistics $stat$, is the best test?
 
-
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from from a particular $stat_i$ of above with pdf $f_i(x,\theta)$, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_i$, the observation of these $n$ samples is $\vec{x}$ (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
 $$
 \begin{alignat*}{3}
@@ -46,7 +45,7 @@ The best test among the above is the test that:
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample drawn from $f(x,\theta)$, the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from from a particular $stat_i$ of above with pdf $f_i(x,\theta)$, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
 $$
 f(\vec{x},\theta)=\prod_{i=1}^{n} f(x_i,\theta)\\
