@@ -39,7 +39,14 @@ $$
 The best test $R_*$ among the above is the test that:
 
 $$
-\alpha = P(\vec{x} \in R_*;\theta_0)
+\alpha = P(\vec{x} \in R_*;\theta_0)\\
+$$
+
+$$
+\begin{alignat*}{3}
+\text{row 1 column 1}      & \text{row 1 column 2}  &&\text{row 1 column 3}     &\text{row 1 column 4} \\
+\alpha                     & =\text{row 1 column 2}  &&\text{row 1 column 3}     &\text{row 1 column 4} \\
+\end{alignat*}
 $$
 
 
