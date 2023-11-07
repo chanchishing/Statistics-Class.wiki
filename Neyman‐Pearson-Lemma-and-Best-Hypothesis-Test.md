@@ -57,7 +57,7 @@ $$
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from from a particular $stat_i$ of above with pdf $f_i(x,\theta)$, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from from the pdf $f(x,\theta)$ of the distribution, the join pdf of the observation of these $n$ samples is (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
 $$
 f(\vec{x},\theta)=\prod_{i=1}^{n} f(x_i,\theta)\\
@@ -69,7 +69,7 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman‐Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R$ where
+Neyman‐Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where
 
 $$
 R=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
