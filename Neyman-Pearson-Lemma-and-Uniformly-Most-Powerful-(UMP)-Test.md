@@ -47,13 +47,11 @@ P(\vec{x} \in R_* ; \theta=\theta_1) & \ge P(\vec{x} \in R;\theta=\theta_1) && \
 \end{alignat*}
 $$
 
+&nbsp;
 
 &nbsp;
 
-
-&nbsp;
-
-**Neyman Pearson Lemma-Intitution**
+### Neyman Pearson Lemma-Intitution
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
@@ -75,4 +73,8 @@ $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
 $$
 
-**Uniformly Most Powerful (UMP) Test**
+&nbsp;
+
+&nbsp;
+
+### Uniformly Most Powerful (UMP) Test
