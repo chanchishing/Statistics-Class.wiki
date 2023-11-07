@@ -1,6 +1,6 @@
-## The Neyman-Pearson Lemma 
+## The Neyman Pearson Lemma 
 
-The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the greatest power (Refer: [Power Function](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing))). The power of a hypothesis test is the probability that test correctly rejects the null hypothesis when the alternate hypothesis is true.  (i.e. tell us which statistics to use).
+The Neyman Pearson Lemma is a way to find out the best hypothesis test (the greatest power (Refer: [Power Function](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing))). The power of a hypothesis test is the probability that test correctly rejects the null hypothesis when the alternate hypothesis is true.  (i.e. tell us which statistics to use).
 
 &nbsp;
 
@@ -67,7 +67,7 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman‐Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where
+Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where
 
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
@@ -78,3 +78,11 @@ $$
 &nbsp;
 
 ### Uniformly Most Powerful (UMP) Test
+
+The concept of Neyman Pearson Lemma is further extend in Uniformly Most Powerful (UMP) Test on simple vs composite hypothesis test.
+
+For a simple vs composite hypothesis test on $\theta$, which the parameter to test $\theta$ is in $\Theta$, where $\Theta$ is the set of all values $\theta$ that can take.
+
+$$
+H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_0
+$$
