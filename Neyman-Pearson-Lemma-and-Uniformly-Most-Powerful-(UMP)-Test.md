@@ -51,7 +51,7 @@ $$
 
 &nbsp;
 
-### Neyman Pearson Lemma-Intitution
+### Neyman Pearson Lemma-Intuition
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
@@ -67,11 +67,13 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ should be small
+Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ should be small than $c$, which $c$ is to be determine
 
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
 $$
+
+The intuition behind the above 
 
 &nbsp;
 
