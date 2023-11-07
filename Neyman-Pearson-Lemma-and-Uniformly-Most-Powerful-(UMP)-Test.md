@@ -53,7 +53,7 @@ $$
 
 &nbsp;
 
-**Intitution Neyman-Pearson Lemma**
+**Neyman Pearson Lemma-Intitution**
 
 For some distribution with pdf $f(x)$ with a parameter $\theta$ that we don't know its value and we want to test the value of $\theta$ (e.g. test the value of $\mu$ of a normal distribution).  To emphasis $\theta$ is a parameter of the pdf $f(x)$ that we want to test, we denote $f(x)$ as $f(x;\theta)$.
 
@@ -74,3 +74,5 @@ Neyman‐Pearson Lemma said the best test of significance level(size) $\alpha$ t
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
 $$
+
+**Uniformly Most Powerful (UMP) Test**
