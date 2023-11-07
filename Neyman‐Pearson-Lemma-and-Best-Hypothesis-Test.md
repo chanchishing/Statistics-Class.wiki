@@ -6,22 +6,22 @@ The Neyman-Pearson Lemma is a way to find out the best hypothesis test (the grea
 
 **What statistics gives the Best Test ?**
 
-Suppose we have identified $i$ different statistics $stat_1,stat_2,..,stat_i$ on samples to do simple ($H_0:\theta=\theta_0$) vs simple($H_0:\theta=\theta_1$) test on parameter $\theta$. By definition of Hypothesis testing, we will have $i$ different ways to test on $\theta$ with significance $\alpha$
+Suppose we have identified $t$ different statistics $stat_1,stat_2,..,stat_t$ on samples to do simple ($H_0:\theta=\theta_0$) vs simple($H_0:\theta=\theta_1$) test on parameter $\theta$. By definition of Hypothesis testing, we will have $t$ different ways to test on $\theta$ with significance $\alpha$
 
 $$
 \begin{alignat*}{3}
 \alpha &= P(\text{making type I error using $stat_1$};\theta=\theta_0)&&\\
 \alpha &= P(\text{making type I error using $stat_2$};\theta=\theta_0)&&\\
 &\vdots&&\\
-\alpha &= P(\text{making type I error using $stat_i$};\theta=\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_t$};\theta=\theta_0)&&\\
 \end{alignat*}
 $$
 
-Which of the above tests, each make use of a different statistics $stat_1,..,stat_i$, is the best test?
+Which of the above tests, each make use of a different statistics $stat_1,..,stat_t$, is the best test?
 
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_i$, the observation of these $n$ samples is $\vec{x}$ (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_t$, the observation of these $n$ samples is $\vec{x}$ (let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$, $\vec{x}=\\{ X_1,X_2,..,X_n \\}$)
 
-Let $R_1,R_2,..R_i$ to denotes the rejection region (rejection space) of $H_0$ of each test using $stat_1,stat_2,..,stat_i$ respectively. 
+Let $R_1,R_2,..R_i$ to denotes the rejection region (rejection space) of $H_0$ of each test using $stat_1,stat_2,..,stat_t$ respectively. 
 
 This setting implies:
 
@@ -30,7 +30,7 @@ $$
 \alpha &= P(\text{making type I error using $stat_1$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_1;\theta=\theta_0)\\
 \alpha &= P(\text{making type I error using $stat_2$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_2;\theta=\theta_0)\\
 &\vdots&&\\
-\alpha &= P(\text{making type I error using $stat_i$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_i;\theta=\theta_0)\\
+\alpha &= P(\text{making type I error using $stat_t$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_t;\theta=\theta_0)\\
 \end{alignat*}
 $$
 
