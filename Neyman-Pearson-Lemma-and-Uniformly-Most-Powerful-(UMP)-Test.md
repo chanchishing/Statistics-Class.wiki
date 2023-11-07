@@ -67,13 +67,13 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ should be small than $c$, which $c$ is to be determine
+Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ should be small than $c$, which $c$ is to be determined
 
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
 $$
 
-The intuition behind to keep the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ small is , if the ratio is small means the denominator $f(\vec{x},\theta_1)$ is larger than the numerator $f(\vec{x},\theta_1)$ is small
+The intuition behind to keep the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ small is, if $H_0$ is true, the ratio will be large; whereas if $H_1$ is true the ratio will be small and this is the rejection region $R_*$ that we are looking for.
 
 
 
