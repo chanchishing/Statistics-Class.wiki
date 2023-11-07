@@ -44,8 +44,7 @@ $$
 
 $$
 \begin{alignat*}{3}
-\text{row 1 column 1}      & \text{row 1 column 2}  &&\text{row 1 column 3}     &\text{row 1 column 4} \\
-\alpha                     & =P(\vec{x} \in R' ; \theta_0)                   &&\text{row 1 column 3}     &\text{row 1 column 4} \\
+\alpha                     & =P(\vec{x} \in R_* ; \theta_0)                   &&\text{ and }     & \\
 \end{alignat*}
 $$
 
