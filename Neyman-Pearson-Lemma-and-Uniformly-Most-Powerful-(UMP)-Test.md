@@ -95,7 +95,7 @@ The UMP is defined by
 
 $$
 \begin{alignat*}{3}
-\alpha                        & =max_{\theta \in \Theta_0} P(\vec{x} \in R_* ; \theta)                               &&\text{ and }     & \\
+\alpha                        & =\max\limits_{\theta \in \Theta_0} P(\vec{x} \in R_* ; \theta)                               &&\text{ and }     & \\
 P(\vec{x} \in R_* ; \theta=\theta_1) & \ge P(\vec{x} \in R;\theta=\theta_1) && \text{, R is all other Rs except $R_\*$,} & \\
 {}                            & {}                                                                  &&\text{   so as the probability of rejecting $H_0$}     & \\
 {}                            & {}                                                                  &&\text{   is greatest when $H_0$ is not true among all tests}     & \\
