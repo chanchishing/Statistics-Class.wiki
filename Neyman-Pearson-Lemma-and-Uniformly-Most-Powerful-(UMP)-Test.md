@@ -73,7 +73,9 @@ $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
 $$
 
-The intuition behind the above 
+The intuition behind to keep the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ small is , if the ratio is small means the denominator $(\vec{x},\theta_1)$ is larger than the numerator $(\vec{x},\theta_1)$
+
+
 
 &nbsp;
 
