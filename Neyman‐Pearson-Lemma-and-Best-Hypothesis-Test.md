@@ -10,10 +10,10 @@ Suppose we have identified $i$ different statistics $stat_1,stat_2,..,stat_i$ on
 
 $$
 \begin{alignat*}{3}
-\alpha &= P(\text{making type I error using $stat_1$};\theta_0)&&\\
-\alpha &= P(\text{making type I error using $stat_2$};\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_1$};\theta=\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_2$};\theta=\theta_0)&&\\
 &\vdots&&\\
-\alpha &= P(\text{making type I error using $stat_i$};\theta_0)&&\\
+\alpha &= P(\text{making type I error using $stat_i$};\theta=\theta_0)&&\\
 \end{alignat*}
 $$
 
@@ -27,10 +27,10 @@ This setting implies:
 
 $$
 \begin{alignat*}{3}
-\alpha &= P(\text{making type I error using $stat_1$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_1;\theta_0)\\
-\alpha &= P(\text{making type I error using $stat_2$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_2;\theta_0)\\
+\alpha &= P(\text{making type I error using $stat_1$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_1;\theta=\theta_0)\\
+\alpha &= P(\text{making type I error using $stat_2$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_2;\theta=\theta_0)\\
 &\vdots&&\\
-\alpha &= P(\text{making type I error using $stat_i$};\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_i;\theta_0)\\
+\alpha &= P(\text{making type I error using $stat_i$};\theta=\theta_0)&&\qquad \implies \alpha &= P(\vec{x} \in R_i;\theta=\theta_0)\\
 \end{alignat*}
 $$
 
@@ -40,8 +40,8 @@ The best test $R_*$ among the above is the test that:
 
 $$
 \begin{alignat*}{3}
-\alpha                        & =P(\vec{x} \in R_* ; \theta_0)                               &&\text{ and }     & \\
-P(\vec{x} \in R_* ; \theta_1) & \ge P(\vec{x} \in R;\theta_1) && \text{, R is all other Rs except $R_\*$} & \\
+\alpha                        & =P(\vec{x} \in R_* ; \theta=\theta_0)                               &&\text{ and }     & \\
+P(\vec{x} \in R_* ; \theta=\theta_1) & \ge P(\vec{x} \in R;\theta=\theta_1) && \text{, R is all other Rs except $R_\*$} & \\
 \end{alignat*}
 $$
 
