@@ -44,7 +44,8 @@ $$
 
 $$
 \begin{alignat*}{3}
-\alpha                     & =P(\vec{x} \in R_* ; \theta_0)                   &&\text{ and }     & \\
+\alpha                     & =P(\vec{x} \in R_* ; \theta_0)                               &&\text{ and }     & \\
+\alpha                     & =P(\vec{x} \in R_* ; \theta_1) \ge P(\vec{x} \in R;\theta_1) && \text{, R is all other Rs except}
 \end{alignat*}
 $$
 
