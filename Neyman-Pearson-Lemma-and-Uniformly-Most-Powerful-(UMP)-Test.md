@@ -115,5 +115,8 @@ $$
 Pdf of exponential distribution is $f(x,\lambda)= \lambda e^{-\lambda x}$, therefore the join pdf of $X_1,X_2,..,X_n$ is
 
 $$
-f(\vec{x},\lambda)=\prod_{i=1}^{n} f(x_i,\lambda)\\
+\begin{alignat*}{2}
+f(\vec{x},\lambda) &=\prod_{i=1}^{n} f(x_i,\lambda)\\
+                   &=\prod_{i=1}^{n} \lambda e^{-\lambda x_i}\\   
+\end{alignat*}
 $$
