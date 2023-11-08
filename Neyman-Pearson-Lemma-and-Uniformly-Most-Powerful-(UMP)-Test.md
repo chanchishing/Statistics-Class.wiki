@@ -127,7 +127,7 @@ So the "likelihood" ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1
 $$
 \begin{alignat*}{2}
 \frac {f(\vec{x},\lambda_0)} {f(\vec{x},\lambda_1)} &=\frac {\lambda_0^n e^{-\lambda_0 \sum \limits_{i=1}^{n} x_i}} {\lambda_1^n e^{-\lambda_1 \sum \limits_{i=1}^{n} x_i}}\\
-&={\frac {\lambda_0} {\lambda_1}}^n  e^{-\lambda_0-(-\lambda_1)\sum \limits_{i=1}^{n} x_i} \\
+&={\Big{(}\frac {\lambda_0} {\lambda_1}}\Big{)}^n  e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} \\
 \end{alignat*}
 $$
 
