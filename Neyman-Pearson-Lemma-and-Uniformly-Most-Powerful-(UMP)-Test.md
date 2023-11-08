@@ -67,7 +67,7 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ should be small than $c$, which $c$ is to be determined
+Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$,often referred as "likelihood ratio", should be small than $c$, which $c$ is to be determined
 
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
@@ -121,3 +121,14 @@ f(\vec{x},\lambda) &=\prod_{i=1}^{n} f(x_i,\lambda)\\
                    &=\lambda^n e^{-\lambda \sum \limits_{i=1}^{n} x_i}\\   
 \end{alignat*}
 $$
+
+So the "likelihood" ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$ is
+
+$$
+\begin{alignat*}{2}
+\frac {f(\vec{x},\lambda_0)} {f(\vec{x},\lambda_1)} &=\frac {\lambda_0^n e^{-\lambda_0 \sum \limits_{i=1}^{n} x_i}} {\lambda_1^n e^{-\lambda_1 \sum \limits_{i=1}^{n} x_i}}\\
+&={\frac {\lambda_0} {\lambda_1}}^n  e^{-\lambda_0-(-\lambda_1)\sum \limits_{i=1}^{n} x_i} \\
+\end{alignat*}
+$$
+
+ 
