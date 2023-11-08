@@ -144,3 +144,9 @@ e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le c_1 && \space n, \lam
  &  && \text{and the right hand side become a new constant again}\\
 \end{alignat*}
 $$
+
+So Neyman Pearson Lemma give the below test, but can we express $\sum \limits_{i=1}^{n} x_i$ in terms of a known distribution ?
+
+$$
+\alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
+$$
