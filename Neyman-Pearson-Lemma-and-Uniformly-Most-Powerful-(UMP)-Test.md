@@ -91,7 +91,7 @@ $$
 H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_0
 $$
 
-The UMP is defined by
+The UMP is defined by (However, UMP may no exist, see example below)
 
 $$
 \begin{alignat*}{3}
@@ -99,3 +99,18 @@ $$
 P(\vec{x} \in R_* ; \theta) & \ge P(\vec{x} \in R;\theta) && \text{, for all $\theta \in \Theta - \Theta_0$,} & \\
 \end{alignat*}
 $$
+
+&nbsp;
+
+### Example
+Suppose $X_1,X_2,..,X_n$ is a random sample from exponential distribution with rate $\lambda \gt 0$. Find the best test of significance level(size) $\alpha$
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda=\lambda_1\\
+\text{where $\lambda_1$} & \gt \lambda_0\\
+\end{alignat*}
+$$
+
+
+\text{where $\lambda_1} 
