@@ -150,3 +150,18 @@ So Neyman Pearson Lemma give the below test, but can we express $\sum \limits_{i
 $$
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
 $$
+
+What if we device both side of the inequality by $1/n$ ?
+
+$$
+\begin{alignat*}{3}
+\sum \limits_{i=1}^{n} x_i & \le c_3 && {}\\
+\frac {1} {n} \sum \limits_{i=1}^{n} x_i & \le c_4 && \text{\quad $c_3$ divided by $1/n$ is another constant}\\
+\overline {X} & \le c_4 && \text{\quad left side of inequality become $\overline {X}$}\\
+\Gamma(n,\lambda_0) & \le c_4 && \text{\quad $\overline {X}$ of an exponential distribution is a gamma}\\
+2n\lambda_0\Gamma(n,\frac {\lambda_0}{2n\lambda_0}) & \le c_4 && \text{\quad convert gamma to $\chi^2$}\\
+2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
+2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
+2n\lambda_0\chi^2(2n) & \le c_4 && \\
+\end{alignat*}
+$$
