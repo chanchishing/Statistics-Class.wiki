@@ -112,5 +112,8 @@ H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda=\lambda
 \end{alignat*}
 $$
 
+Pdf of exponential distribution is $f(x,\lambda)= \lambda e^{-\lambda x}$, therefore the join pdf of $X_1,X_2,..,X_n$ is
 
-\text{where $\lambda_1} 
+$$
+f(\vec{x},\lambda)=\prod_{i=1}^{n} f(x_i,\lambda)\\
+$$
