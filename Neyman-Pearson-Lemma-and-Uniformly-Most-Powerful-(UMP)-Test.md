@@ -67,7 +67,7 @@ $$
 H_0: \theta=\theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta=\theta_1
 $$
 
-Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$,often referred as "likelihood ratio", should be small than $c$, which $c$ is to be determined
+Neyman Pearson Lemma said the best test of significance level(size) $\alpha$ to reject $H_0$ in favor of $H_1$ if $\vec{x} \in R_*$ where the ratio $\Huge \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)}$,often referred as "likelihood ratio", should be small than a constant $c$, which $c$ is to be determined
 
 $$
 R_*=\Bigg{\\{} \vec{x} : \frac {f(\vec{x},\theta_0)} {f(\vec{x},\theta_1)} \le c  \Bigg{\\}} 
@@ -131,4 +131,11 @@ $$
 \end{alignat*}
 $$
 
- 
+Neyman Pearson Lemma said for a constant $c$ to be determined
+
+$$
+\begin{alignat*}{2}
+\frac {f(\vec{x},\lambda_0)} {f(\vec{x},\lambda_1)} & \le c\\
+{\Big{(}\frac {\lambda_0} {\lambda_1}}\Big{)}^n  e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le c \\
+\end{alignat*}
+$$
