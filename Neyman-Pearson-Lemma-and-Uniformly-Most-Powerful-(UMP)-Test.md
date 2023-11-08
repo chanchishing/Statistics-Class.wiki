@@ -131,11 +131,12 @@ $$
 \end{alignat*}
 $$
 
-Neyman Pearson Lemma said for a constant $c$ to be determined
+Neyman Pearson Lemma said we reject $H_0$ in favor of $H_1$ for a constant $c$ to be determined
 
 $$
-\begin{alignat*}{2}
+\begin{alignat*}{3}
 \frac {f(\vec{x},\lambda_0)} {f(\vec{x},\lambda_1)} & \le c\\
 {\Big{(}\frac {\lambda_0} {\lambda_1}}\Big{)}^n  e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le c \\
+e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le {\Big{(}\frac {\lambda_1} {\lambda_0}}\Big{)}^n c \\
 \end{alignat*}
 $$
