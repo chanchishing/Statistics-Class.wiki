@@ -151,7 +151,12 @@ $$
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
 $$
 
-What if we device both side of the inequality by $1/n$ ?
+What if we device both side of the inequality by $1/n$ ? 
+Noting the below:
+1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
+2. $\overline{X} of $n$ iid expoential distribution of $exp(\lambda)$ is a Gamma Distribution of $\Gamma(n,\lambda)$
+
+
 
 $$
 \begin{alignat*}{3}
