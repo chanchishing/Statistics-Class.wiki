@@ -151,20 +151,20 @@ $$
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
 $$
 
-What if we device both side of the inequality by $1/n$ ? 
+What if we divide both side of the inequality by $1/n$ ? 
 
 Using the below property, we can show :
 1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
 2. $\overline{X}$ of $n$ iid expoential of $X \sim exp(\lambda)$ is a gamma of $\Gamma(n,n\lambda)$
-3. $\chi^2(n)$ is a special case of gamma of $\Gamma(\frac{n}{2},\frac {1}{2})$ 
+3. A chi-squared distribution, $\chi^2(n)$, is special case of a gamma distribution of $\Gamma(\frac{n}{2},\frac {1}{2})$ 
 
 $$
 \begin{alignat*}{3}
 \sum \limits_{i=1}^{n} x_i & \le c_3 && {}\\
-\frac {1} {n} \sum \limits_{i=1}^{n} x_i & \le c_4 && \text{\quad $c_3$ divided by $1/n$ is another constant}\\
-\overline {X} & \le c_4 && \text{\quad left side of inequality become $\overline {X}$}\\
-\Gamma(n,n\lambda_0) & \le c_4 && \text{\quad $\overline {X}$ of an exponential distribution is a gamma}\\
-2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \text{\quad convert gamma to $\chi^2$}\\
+\frac {1} {n} \sum \limits_{i=1}^{n} x_i & \le c_4 && \\
+\overline {X} & \le c_4 && \\
+\Gamma(n,n\lambda_0) & \le c_4 && \\
+2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \\
 2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
 2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
 2n\lambda_0\chi^2(2n) & \le c_4 && \\
