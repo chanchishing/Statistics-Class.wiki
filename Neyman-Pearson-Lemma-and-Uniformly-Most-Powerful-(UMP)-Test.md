@@ -154,7 +154,7 @@ $$
 What if we device both side of the inequality by $1/n$ ? 
 Noting the below:
 1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
-2. $\overline{X} of $n$ iid expoential distribution of $exp(\lambda)$ is a Gamma Distribution of $\Gamma(n,\lambda)$
+2. $\overline{X}$ of $n$ iid expoential distribution of $exp(\lambda)$ is a [gamma](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution#properties-of-gamma-distribution-%CE%B3%CE%B1%CE%B2) of $\Gamma(n,\lambda)$
 
 
 
