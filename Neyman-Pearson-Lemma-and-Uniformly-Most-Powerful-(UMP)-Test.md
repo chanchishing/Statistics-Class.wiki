@@ -152,11 +152,11 @@ $$
 $$
 
 What if we device both side of the inequality by $1/n$ ? 
-Noting the below:
+
+Using the below property, we can show :
 1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
-2. For $n$ iid expoential of $X \sim exp(\lambda)$, $\overline{X} \sim \Gamma(n,n\lambda)$ 
-
-
+2. $\overline{X}$ of $n$ iid expoential of $X \sim exp(\lambda)$ is a gamma of $\Gamma(n,n\lambda)$
+3. $\chi^2(n)$ is a special case of gamma of $\Gamma(\frac{n}{2},\frac {1}{2})$ 
 
 $$
 \begin{alignat*}{3}
