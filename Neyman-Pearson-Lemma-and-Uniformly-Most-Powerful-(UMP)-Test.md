@@ -154,7 +154,7 @@ $$
 What if we device both side of the inequality by $1/n$ ? 
 Noting the below:
 1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
-2. $\overline{X}$ of $n$ iid expoential distribution of $exp(\lambda)$ is a [gamma](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution#properties-of-gamma-distribution-%CE%B3%CE%B1%CE%B2) of $\Gamma(n,\lambda)$
+2. For $n$ iid expoential of $X \sim exp(\lambda)$, $\overline{X} \sim \Gamma(n,n\lambda)$ 
 
 
 
@@ -163,8 +163,8 @@ $$
 \sum \limits_{i=1}^{n} x_i & \le c_3 && {}\\
 \frac {1} {n} \sum \limits_{i=1}^{n} x_i & \le c_4 && \text{\quad $c_3$ divided by $1/n$ is another constant}\\
 \overline {X} & \le c_4 && \text{\quad left side of inequality become $\overline {X}$}\\
-\Gamma(n,\lambda_0) & \le c_4 && \text{\quad $\overline {X}$ of an exponential distribution is a gamma}\\
-2n\lambda_0\Gamma(n,\frac {\lambda_0}{2n\lambda_0}) & \le c_4 && \text{\quad convert gamma to $\chi^2$}\\
+\Gamma(n,n\lambda_0) & \le c_4 && \text{\quad $\overline {X}$ of an exponential distribution is a gamma}\\
+2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \text{\quad convert gamma to $\chi^2$}\\
 2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
 2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
 2n\lambda_0\chi^2(2n) & \le c_4 && \\
