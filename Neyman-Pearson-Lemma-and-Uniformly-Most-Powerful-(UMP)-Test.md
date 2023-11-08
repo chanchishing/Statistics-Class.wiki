@@ -118,5 +118,6 @@ $$
 \begin{alignat*}{2}
 f(\vec{x},\lambda) &=\prod_{i=1}^{n} f(x_i,\lambda)\\
                    &=\prod_{i=1}^{n} \lambda e^{-\lambda x_i}\\   
+                   &=\lambda^n e^{-\lambda \sum \limits_{i=1}^{n} x_i}\\   
 \end{alignat*}
 $$
