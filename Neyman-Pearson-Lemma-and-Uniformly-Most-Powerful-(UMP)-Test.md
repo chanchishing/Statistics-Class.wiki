@@ -176,12 +176,21 @@ $$
 \end{alignat*}
 $$
 
-Multiple both siides of the inequality in $(1)$ and substitute the above, we have
+Multiple both sides of the inequality in $(1)$ and substitute the above, the test becomes
 
 $$
 \begin{alignat*}{3}
 \alpha &=P( \overline{X} \le c_5; \lambda_0) &  & &&\\
 \alpha &=P( 2n\lambda_0 \overline{X}  \le 2n\lambda_0 c_5; \lambda_0) &  & &&\\
 \alpha &=P( \chi^2(2n) \le 2n\lambda_0 c_5; \lambda_0) &  & &&\\
+\end{alignat*}
+$$
+
+The critical value $c_5$ can be resolved by lookup the quantile from a $\chi^2$ table
+
+$$
+\begin{alignat*}{1}
+2n\lambda_0 c5=\chi^2_{2n,1-\alpha}\\
+2n\lambda_0 c5 = \frac\chi^2_{2n,1-\alpha}
 \end{alignat*}
 $$
