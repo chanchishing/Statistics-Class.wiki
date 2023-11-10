@@ -157,7 +157,8 @@ $$
 \begin{alignat*}{2}
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)\\
 \alpha =P( \frac{1} {n} \sum \limits_{i=1}^{n} x_i \le \frac{1} {n} c_4; \lambda_0)\\
-\alpha =P( \overline{X} \le c_5; \lambda_0) & \text{\quad $n$ is a constant, so we have another constant $c_5$}\\
+\alpha =P( \overline{X} \le c_5; \lambda_0) & \text{\quad .... $(1)$}\\
+                                            & \text{\quad $n$ is a constant, so we have another constant $c_5$}\\
 \end{alignat*}
 $$
 
@@ -172,5 +173,15 @@ $$
 2n\lambda_0 \overline{X} &= \Gamma(n,\frac {1}{2})  &  && \\
 2n\lambda_0 \overline{X} &= \Gamma(\frac{2n}{2},\frac {1}{2})  &  && \\
 2n\lambda_0 \overline{X} &= \chi^2(2n) &  && \\
+\end{alignat*}
+$$
+
+Multiple both siides of the inequality in $(1)$ and substitute the above, we have
+
+$$
+\begin{alignat*}{3}
+\alpha &=P( \overline{X} \le c_5; \lambda_0) &  & &&\\
+\alpha &=P( 2n\lambda_0 \overline{X}  \le 2n\lambda_0 c_5; \lambda_0) &  & &&\\
+\alpha &=P( \chi^2(2n) \le 2n\lambda_0 c_5; \lambda_0) &  & &&\\
 \end{alignat*}
 $$
