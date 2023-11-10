@@ -102,7 +102,7 @@ $$
 
 &nbsp;
 
-### Example
+###  Example - Neyman Pearson Lemma simple vs simple 
 Suppose $X_1,X_2,..,X_n$ is a random sample from exponential distribution with rate $\lambda \gt 0$. Find the best test of significance level(size) $\alpha$
 
 $$
@@ -209,3 +209,29 @@ is
 $$
 \overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
+
+###  Example - UMP simple vs composite
+Further on the example of the above let's define a simple vs composite test
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \gt \lambda_0\\
+\text{where $\lambda_1$} & \gt \lambda_0\\
+\end{alignat*}
+$$
+
+Based on the previous Neynam Pearson Lemma on simple vs smimple test, we know the best test of 
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda=\lambda_1\\
+\text{where $\lambda_1$} & \gt \lambda_0\\
+\end{alignat*}
+$$
+
+is
+
+$$
+\overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
+$$
+ 
