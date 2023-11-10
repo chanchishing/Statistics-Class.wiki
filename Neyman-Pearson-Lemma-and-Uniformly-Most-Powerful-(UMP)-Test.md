@@ -151,19 +151,30 @@ $$
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
 $$
 
-What if we divide both side of the inequality by $1/n$ ? 
+What if we divide both side of the inequality by $n$ (Noting that, $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $) ? 
 
-Using the below property, we can show :
-1. $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $
-2. $\overline{X}$ of $n$ iid expoential of $X \sim exp(\lambda)$ is a gamma of $\Gamma(n,n\lambda)$
-3. A chi-squared distribution, $\chi^2(n)$, is special case of a gamma distribution of $\Gamma(\frac{n}{2},\frac {1}{2})$ 
+$$
+\begin{alignat*}{2}
+\alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)\\
+\alpha =P( \frac{1} {n} \sum \limits_{i=1}^{n} x_i \le \frac{1} {n} c_4; \lambda_0)\\
+\alpha =P( \overline{X} \le c_5; \lambda_0) & \text{\quad $n$ is a constant, so we have another constant $c_5$}\\
+\end{alignat*}
+$$
+
+Do we know anything about $\overline{X}$ of exponential distribution ?  We know:
+1. $\overline{X}$ of $n$ iid exponential of $X \sim exp(\lambda)$ is a gamma of $\Gamma(n,n\lambda)$
+2. A chi-squared distribution, $\chi^2(n)$, is special case of a gamma distribution of $\Gamma(\frac{n}{2},\frac {1}{2})$ 
 
 $$
 \begin{alignat*}{3}
-\sum \limits_{i=1}^{n} x_i & \le c_3 && {}\\
-\frac {1} {n} \sum \limits_{i=1}^{n} x_i & \le c_4 && \\
 \overline {X} & \le c_4 && \\
 \Gamma(n,n\lambda_0) & \le c_4 && \\
+2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \\
+2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
+2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
+2n\lambda_0\chi^2(2n) & \le c_4 && \\
+\\
+\overline{X} &=\Gamma(n,n\lambda_0) &  && \\
 2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \\
 2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
 2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
