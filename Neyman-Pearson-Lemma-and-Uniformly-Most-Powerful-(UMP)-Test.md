@@ -190,7 +190,22 @@ The critical value $c_5$ can be resolved by lookup the quantile from a $\chi^2$ 
 
 $$
 \begin{alignat*}{1}
-2n\lambda_0 c5=\chi^2_{2n,1-\alpha}\\
-2n\lambda_0 c5 = \frac\chi^2_{2n,1-\alpha}
+2n\lambda_0 c5=\chi^2_{1-\alpha,2n}\\
+c5 = \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 \end{alignat*}
+$$
+
+So according to Neynam Pearson Lemma the best test for our exponential samples of the below simple vs simple hypothesis test
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda=\lambda_1\\
+\text{where $\lambda_1$} & \gt \lambda_0\\
+\end{alignat*}
+$$
+
+is
+
+$$
+\overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
