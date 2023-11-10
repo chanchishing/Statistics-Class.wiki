@@ -217,7 +217,6 @@ Further on the example of the above let's define a simple vs composite test
 $$
 \begin{alignat*}{2}
 H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \gt \lambda_0\\
-\text{where $\lambda_1$} & \gt \lambda_0\\
 \end{alignat*}
 $$
 
@@ -235,4 +234,18 @@ is
 $$
 \overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
- 
+
+Note in step $(\*)$ of deriving the Neynam Pearson Lemma best test, we make use of the fact that we assume $\lambda_1 > \lambda_0$, to get our conclusion.  And now it is the same as the $H_1$ of our UMP.  Therefore the UMP best test of 
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \gt \lambda_0\\
+\end{alignat*}
+$$
+
+is also
+
+$$
+\overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
+$$
+
