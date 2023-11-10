@@ -235,7 +235,7 @@ $$
 \overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
 
-Note in step $(\*)$ of deriving the Neynam Pearson Lemma best test, we make use of the fact that we assume $\lambda_1 > \lambda_0$, to get our conclusion.  And now it is the same as the $H_1$ of our UMP.  Therefore the UMP best test of 
+Note in step $(\*)$ of deriving the Neynam Pearson Lemma best test, we make use of the assumption that $\lambda_1 > \lambda_0$, to reach our conclusion.  And now the $H_1$ of our UMP test is the same.  Therefore the UMP best test of 
 
 $$
 \begin{alignat*}{2}
