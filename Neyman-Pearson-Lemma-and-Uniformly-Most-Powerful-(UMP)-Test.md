@@ -167,17 +167,10 @@ Do we know anything about $\overline{X}$ of exponential distribution ?  We know:
 
 $$
 \begin{alignat*}{3}
-\overline {X} & \le c_4 && \\
-\Gamma(n,n\lambda_0) & \le c_4 && \\
-2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \\
-2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
-2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
-2n\lambda_0\chi^2(2n) & \le c_4 && \\
-\\
-\overline{X} &=\Gamma(n,n\lambda_0) &  && \\
-2n\lambda_0\Gamma(n,\frac {n\lambda_0}{2n\lambda_0}) & \le c_4 && \\
-2n\lambda_0\Gamma(n,\frac {1}{2}) & \le c_4 && \\
-2n\lambda_0\Gamma(\frac{2n}{2},\frac {1}{2}) & \le c_4 && \\
-2n\lambda_0\chi^2(2n) & \le c_4 && \\
+\overline{X} &= \Gamma(n,n\lambda_0) &  && \\
+2n\lambda_0 \overline{X} &= \Gamma(n,\frac {n\lambda_0}{2n\lambda_0})  &  && \\
+2n\lambda_0 \overline{X} &= \Gamma(n,\frac {1}{2})  &  && \\
+2n\lambda_0 \overline{X} &= \Gamma(\frac{2n}{2},\frac {1}{2})  &  && \\
+2n\lambda_0 \overline{X} &= \chi^2(2n) &  && \\
 \end{alignat*}
 $$
