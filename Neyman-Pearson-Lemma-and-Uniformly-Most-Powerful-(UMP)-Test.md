@@ -257,6 +257,8 @@ H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \lt \la
 \end{alignat*}
 $$
 
+&nbsp;
+
 We can also make use the result of the Neyman Pearson Lemma of simple vs simple.  Note in step $(\*)$ of deriving the Neynam Pearson Lemma best test, we make use of the assumption that $\lambda_1 > \lambda_0$, to reach our conclusion.  In reverse the case of $\lambda_1 < \lambda_0$, the sign of the inequality will be flipped  
 
 $$
@@ -282,6 +284,8 @@ $$
 \overline{X} \ge \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
 
+&nbsp;
+
 Note we may not always able to find the UMP test, for our exponential example of we cannot find the test for 
 
 $$
@@ -289,3 +293,5 @@ $$
 H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \ne \lambda_0\\
 \end{alignat*}
 $$
+
+This is because $\lambda$ cannot be greater than $\lambda_0$ **AND** smaller than $\lambda_0$.  We cannot simplify the $(*)$ inequality further in Neyman Pearson.  So the UMP thest for  $\lambda \ne \lambda_0$ does not exist.
