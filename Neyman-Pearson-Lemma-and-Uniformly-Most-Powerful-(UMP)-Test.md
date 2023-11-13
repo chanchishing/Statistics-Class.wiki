@@ -249,3 +249,35 @@ $$
 \overline{X} \le \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
 
+For the UMP in the reverse direction ($\lambda \lt \lambda_0$).i.e.
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \lt \lambda_0\\
+\end{alignat*}
+$$
+
+We can also make use the result of the Neyman Pearson Lemma of simple vs simple.  Note in step $(\*)$ of deriving the Neynam Pearson Lemma best test, we make use of the assumption that $\lambda_1 > \lambda_0$, to reach our conclusion.  In reverse the case of $\lambda_1 < \lambda_0$, the sign of the inequality will be flipped  
+
+$$
+\begin{alignat*}{3}
+-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i & \le c_2 && \\
+\sum \limits_{i=1}^{n} x_i & \ge c_3 && \text{....$(\*')$}\\
+ &  && \text{Since $\lambda_1 \lt \lambda_0$, divide both sides by $-(\lambda_0-\lambda_1)$ will flip the sign of inequality,}\\
+ &  && \text{and the right hand side become a new constant again}\\
+\end{alignat*}
+$$
+
+So the best test for 
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \lt \lambda_0\\
+\end{alignat*}
+$$
+
+is
+
+$$
+\overline{X} \ge \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
+$$
