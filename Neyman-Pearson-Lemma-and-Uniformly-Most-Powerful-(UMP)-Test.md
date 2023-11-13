@@ -281,3 +281,11 @@ is
 $$
 \overline{X} \ge \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 $$
+
+Note we may not always able to find the UMP test, for our exponential example of we cannot find the test for 
+
+$$
+\begin{alignat*}{2}
+H_0: \lambda             &=\lambda_0 \text{ vs&nbsp;&nbsp;} H_1: \lambda \ne \lambda_0\\
+\end{alignat*}
+$$
