@@ -268,7 +268,7 @@ $$
 \end{alignat*}
 $$
 
-So the best test for 
+So with the flip of the inequality in $(\*')$ the best test for 
 
 $$
 \begin{alignat*}{2}
