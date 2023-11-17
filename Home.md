@@ -18,5 +18,5 @@ plan to:
 * write about MME
 * [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
 * [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
-* [Using Method of Maximum Likelihood to estimate Distribution Parameters]()
+* [Using Method of Maximum Likelihood to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters)
 * write about distribution transformation formula
