@@ -23,10 +23,25 @@ $$
 
 ### Wilk's Theorem
 
-For a GLR test ratio, $\lambda(\vec{X})$, of test $H_0: \theta = \theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \ne \theta_0$, if the parameter $\theta$ does not define the support of the PDF (e.g. Wilk's Theorem cannot be applied to uniform distribution as PDF of a uniform distribution, $unif(0,\theta)$, is $\frac {1} {\theta-0}$).  The Wilk's Theorem said under the assumption $H_0$ is true
+For a GLR test ratio, $\lambda(\vec{X})$, of test $H_0: \theta = \theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \ne \theta_0$, if the parameter $\theta$ does not define the support of the PDF (e.g. Wilk's Theorem cannot be applied to uniform distribution as PDF of a uniform distribution, $unif(0,\theta)$, is $\frac {1} {\theta-0}$).  
+
+The Wilk's Theorem said under the assumption $H_0$ is true
 
 $$
 -2ln\lambda(\vec{X}) \overset{d}{\to} \chi^2(1)
 $$
 
+So for a GLR test with significance level of $\alpha$
 
+$$
+\begin{alignat*}{4}
+&&\alpha&=P(\lambda(\vec{X}) \le c;\theta_0) && \\
+&&      &=P(ln\lambda(\vec{X}) \le c_1;\theta_0)&& \\
+&&      &=P(-2ln\lambda(\vec{X}) \ge c_2;\theta_0)&&\\
+&&      &\approx P(\chi^2(1) \ge c_2;\theta_0) && \text{ apply Wilk's Theorem}\\
+\\
+&&c_2&=\chi^2_{\alpha,1}&&\text{ look up $c_2$ form $\chi^2$ table with df=1}\\
+\\
+\text{reject $H_0$ if}&&-2ln\lambda(\vec{X}) &\ge \chi^2_{\alpha,1}&&
+\end{alignat*}
+$$
