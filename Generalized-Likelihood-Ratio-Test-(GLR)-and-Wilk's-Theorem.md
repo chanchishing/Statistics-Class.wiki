@@ -1,6 +1,6 @@
 ### Generalized Likelihood Ratio Test (GLR) Definition
 
-When the UMP does not exists or unable to find solution of UMP, we can try ot make use of Generalized Likelihood Ratio (GLR) Test and Wilk's Theorem to find a approximate solution of the GLR test.
+When the UMP does not exists or unable to express UMP solution in terms of a known distribution, we can try to use of Generalized Likelihood Ratio (GLR) to find a test and use Wilk's Theorem to find a approximate solution of the GLR test if the sample size $n$ is large.
 
 The GLR is based on finding the maxima of the Likelihood function $L(\theta)$ (or log likelihood function $\ell(\theta)$ for mathematical simplicity in solving for finding the maxima) of [Maximum Likelihood Estimation (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters).
 
@@ -15,11 +15,18 @@ Let $\hat{\theta}$ be the maximum likelihood estimates for $\theta \in \Theta $.
 
 Let $\hat{\theta}_0$ be the **_restricted estimates_**, meaning $\hat{\theta}_0$ gives the maximum value of $L(\theta)$ assuming $H_0$ is true (i.e. $\hat{\theta}_0 \in \Theta_0$)
 
-The Generalized Likelihood Ration (GLR), denoted as $\lambda(\vec{X})$ is
+The Generalized Likelihood Ratio (GLR), denoted as $\lambda(\vec{X})$ is
 
 $$
 \lambda(\vec{X}) = \frac {L(\hat{\theta}_0)} {L(\hat{\theta})}
 $$
 
+### Wilk's Theorem
+
+For a GLR test ratio, $\lambda(\vec{X})$, of test $H_0: \theta = \theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \ne \theta_0$, if the parameter $\theta$ does not define the support of the PDF (e.g. Wilk's Theorem cannot be applied to uniform distribution as PDF of a uniform distribution, $unif(0,\theta)$, is $\frac {1} {\theta-0}$).  The Wilk's Theorem said under the assumption $H_0$ is true
+
+$$
+-2ln\lambda(\vec{X}) \overset{d}{\to} \chi^2(1)
+$$
 
 
