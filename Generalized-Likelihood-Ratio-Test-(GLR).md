@@ -1,4 +1,6 @@
-When the UMP does not exists or unable to find solution of UMP, we can try make use of Generalized Likelihood Ratio (GLR) Test and Wilk's Theorem to find a approximate solution of the GLR test.
+### Generalized Likelihood Ratio Test (GLR) Definition
+
+When the UMP does not exists or unable to find solution of UMP, we can try ot make use of Generalized Likelihood Ratio (GLR) Test and Wilk's Theorem to find a approximate solution of the GLR test.
 
 The GLR is based on finding the maxima of the Likelihood function $L(\theta)$ (or log likelihood function $\ell(\theta)$ for mathematical simplicity in solving for finding the maxima) of [Maximum Likelihood Estimation (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters).
 
@@ -9,11 +11,15 @@ H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_
 $$
 
 
-Let $\hat(\theta)$ be the maximum likelihood estimator for \theta.
+Let $\hat{\theta}$ be the maximum likelihood estimator (MLE) for \theta.
 
-Let $\hat(\theta)_0$ be the **_restricted MLE_**; where $\hat(\theta)_0$ is the MLE for $theta$ if we assume that $H_0$ is true
+Let $\hat{\theta}_0$ be the **_restricted MLE_**, meaning where $\hat{\theta}_0$ is the MLE for $\theta$ if we assume that $H_0$ is true
 
+The Generalized Likelihood Ration (GLR), denoted as $\lambda(\vec{X})$ is
 
+$$
+\lambda(\vec{X}) = \frac {L(\hat{\theta}_0)} {L(\hat{\theta})}
+$$
 
 
 
