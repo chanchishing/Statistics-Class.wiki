@@ -15,8 +15,7 @@ plan to:
 * [F-distribution](https://github.com/chanchishing/Statistics-Class/wiki/F%E2%80%90distribution)
 * [Gamma-distribution](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution)
 * [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal)
-* write about various confidence interval estimation
-* write about MLE
+* Maximum Livelihood Estimation MLE
 * write about MME
 * [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
 * [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
