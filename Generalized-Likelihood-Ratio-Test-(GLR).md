@@ -2,13 +2,16 @@ When the UMP does not exists or unable to find solution of UMP, we can try make 
 
 The GLR is based on finding the maxima of the Likelihood function $L(\theta)$ (or log likelihood function $\ell(\theta)$ for mathematical simplicity in solving for finding the maxima) of [Maximum Likelihood Estimation (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters).
 
-For a test of
+For a test set-up of
 
 $$
+H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_0
 $$
 
 
 Let $\hat(\theta)$ be the maximum likelihood estimator for \theta.
+
+Let $\hat(\theta)_0$ be the **_restricted MLE_**; where $\hat(\theta)_0$ is the MLE for $theta$ if we assume that $H_0$ is true
 
 
 
