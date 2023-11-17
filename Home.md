@@ -19,5 +19,4 @@ plan to:
 * [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
 * [Transformation of Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Transformation-of-Distribution)
 * [Using Method of Maximum Likelihood to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters)
-* write about distribution transformation formula
 * write about MME
