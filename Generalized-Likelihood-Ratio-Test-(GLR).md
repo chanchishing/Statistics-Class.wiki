@@ -11,9 +11,9 @@ H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_
 $$
 
 
-Let $\hat{\theta}$ be the maximum likelihood estimator (MLE) for \theta.
+Let $\hat{\theta}$ be the maximum likelihood estimates for $\theta \in \Theta $.
 
-Let $\hat{\theta}_0$ be the **_restricted MLE_**, meaning where $\hat{\theta}_0$ is the MLE for $\theta$ if we assume that $H_0$ is true
+Let $\hat{\theta}_0$ be the **_restricted estimates_**, meaning $\hat{\theta}_0$ gives the maximum value of $L(\theta)$ assuming $H_0$ is true (i.e. $\hat{\theta}_0 \in \Theta_0$)
 
 The Generalized Likelihood Ration (GLR), denoted as $\lambda(\vec{X})$ is
 
