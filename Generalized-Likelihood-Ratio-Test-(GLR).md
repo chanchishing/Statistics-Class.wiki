@@ -4,7 +4,7 @@ When the UMP does not exists or unable to find solution of UMP, we can try ot ma
 
 The GLR is based on finding the maxima of the Likelihood function $L(\theta)$ (or log likelihood function $\ell(\theta)$ for mathematical simplicity in solving for finding the maxima) of [Maximum Likelihood Estimation (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters).
 
-For a test set-up of
+For a test set-up of $n$ samples of $X_1,X_2,..,X_n$ iid samples from a distribution with pdf $f(x;\theta)$ and $\Theta$ is the parameter space of the parameter $\theta$.
 
 $$
 H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_0
