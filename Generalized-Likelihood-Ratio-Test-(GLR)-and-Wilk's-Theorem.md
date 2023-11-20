@@ -98,3 +98,12 @@ $$
 \end{alignat*}
 $$
 
+Set the derivative, $\ell'(\gamma)$, to 0 to find the maxima; then we have the MLE estimator for $\gamma$, i.e. $\hat{\gamma}$
+
+$$
+\begin{alignat*}{3}
+0             &= \frac {n} {\hat{\gamma}} - \prod\limits_{i=1}^{n} (1+x_i)\\
+\\
+{\hat{\gamma}}&= \frac {n} {\prod\limits_{i=1}^{n} (1+x_i)}\\
+\end{alignat*}
+$$
