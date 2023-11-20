@@ -86,5 +86,6 @@ $$
 \begin{alignat*}{3}
 \ell(\gamma)&=ln \space L(\gamma)\\
             &=n \cdot ln(\gamma) - (\gamma+1) \cdot ln (\prod\limits_{i=1}^{n} (1+x_i))\\
+            &=n \cdot ln(\gamma) - \gamma \cdot ln (\prod\limits_{i=1}^{n} (1+x_i)) - ln (\prod\limits_{i=1}^{n} (1+x_i))
 \end{alignat*}
 $$
