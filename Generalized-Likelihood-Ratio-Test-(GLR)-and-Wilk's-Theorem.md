@@ -79,3 +79,12 @@ L(\gamma)&=f(\vec{x};\gamma)\\
          &=\frac{\gamma^n}{[\prod\limits_{i=1}^{n} (1+x_i)]^{\gamma+1}}\\          
 \end{alignat*}
 $$
+
+To determine MLE, we need to take derivative to find maxima of $L(\gamma)$ and it is much easier to take the derivative of log likelihood function, $\ell(\gamma)$, and the position of maxima is the same for both $L(\gamma)$ and $\ell(\gamma)$
+
+$$
+\begin{alignat*}{3}
+\ell(\gamma)&=ln \space L(\gamma)\\
+            &=n \cdot ln(\gamma) - (\gamma+1) \cdot ln (\prod\limits_{i=1}^{n} (1+x_i))\\
+\end{alignat*}
+$$
