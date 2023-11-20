@@ -75,5 +75,6 @@ $$
 L(\gamma)&=f(\vec{x};\gamma)\\
          &=\prod_{i=1}^{n} f(x_i;\gamma)\\
          &=\prod_{i=1}^{n} \frac{\gamma}{(1+x_i)^{\gamma+1}}\\
+         &=\frac{\gamma^n}{\prod\limits_{i=1}^{n} (1+x_i)^{\gamma+1}}\\          
 \end{alignat*}
 $$
