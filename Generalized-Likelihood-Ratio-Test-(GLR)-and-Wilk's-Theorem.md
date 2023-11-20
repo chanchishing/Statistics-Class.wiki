@@ -108,10 +108,21 @@ $$
 \end{alignat*}
 $$
 
-By definition of GLR test, the GLR test of on $\gamma$ of our Pareto distribution example is:
+By definition of GLR, the GLR of $\gamma$ of our Pareto distribution this example is:
 
 $$
 \begin{alignat*}{3}
 \lambda(\vec{X}) &= \frac {L(\hat{\gamma}_0)} {L(\hat{\gamma})}
 \end{alignat*}
 $$
+
+So our test is reject $H_0$ if the GLR, $\lambda(\vec{X})$, is less than certain value of $c$ to be determined.
+
+$$
+\begin{alignat*}{3}
+\alpha &= P(\lambda(\vec{X}) \le c;\gamma_0)\\
+&=P(\frac {L(\hat{\gamma}_0)} {L(\hat{\gamma})} \le c;\gamma_0)\\
+\end{alignat*}
+$$
+
+With the help of Wilk's Theorem we can find the approximate solution of $c$ if $n$ is large.
