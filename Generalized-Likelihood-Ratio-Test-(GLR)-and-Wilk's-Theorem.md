@@ -107,3 +107,11 @@ $$
 {\hat{\gamma}}&= \frac {n} {\prod\limits_{i=1}^{n} (1+x_i)}\\
 \end{alignat*}
 $$
+
+By definition of GLR test, the GLR test of on $\gamma$ of our Pareto distribution example is:
+
+$$
+\begin{alignat*}{3}
+\lambda(\vec{X}) &= \frac {L(\hat{\gamma}_0)} {L(\hat{\gamma})}
+\end{alignat*}
+$$
