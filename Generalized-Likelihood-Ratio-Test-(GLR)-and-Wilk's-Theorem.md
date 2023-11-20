@@ -98,13 +98,13 @@ $$
 \end{alignat*}
 $$
 
-Set the derivative, $\ell'(\gamma)$, to 0 to find the maxima; then we have the MLE estimator for $\gamma$, i.e. $\hat{\gamma}$
+Set the derivative, $\ell'(\gamma)$, to 0 to find the maxima; then we have the MLE estimator for $\gamma$, 
 
 $$
 \begin{alignat*}{3}
-0             &= \frac {n} {\hat{\gamma}} - \prod\limits_{i=1}^{n} (1+x_i)\\
-\\
-{\hat{\gamma}}&= \frac {n} {\prod\limits_{i=1}^{n} (1+x_i)}\\
+0             &= \frac {n} {\gamma} - \prod\limits_{i=1}^{n} (1+x_i)\\
+\text{i.e. $\hat{\gamma}$ is }\\
+{\hat{\gamma}}&= \frac {n} {\prod\limits_{i=1}^{n} (1+X_i)}\\
 \end{alignat*}
 $$
 
@@ -130,6 +130,6 @@ With the help of Wilk's Theorem we can find the approximate solution using $chi^
 $$
 \begin{alignat*}{3}
 -2ln\lambda(\vec{X}) &\ge \chi^2_{\alpha,1}\\
--2ln \frac {L(\hat{\gamma_0})} {L(\hat{\gamma})}  &\ge \chi^2_{\alpha,1}\\
+-2ln \frac {\gamma_0} {L(\vec{X})}  &\ge \chi^2_{\alpha,1}\\
 \end{alignat*}
 $$
