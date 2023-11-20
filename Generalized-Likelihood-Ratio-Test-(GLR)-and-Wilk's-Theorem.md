@@ -65,3 +65,12 @@ We want to find a test of $\gamma$ using GLRT, of significance level (size) $\al
 $$
 H_0: \gamma = \gamma_0 \text{ vs&nbsp;&nbsp;} H_1: \gamma \ne \gamma_0 
 $$
+
+First find the joint PDF of the Pareto sample distribution, 
+
+$$
+\begin{alignat*}{3}
+f(\vec{x};\gamma)&=\prod_{i=1}^{n} f(x_i;\gamma)\\
+                 &=\prod_{i=1}^{n} \frac{\gamma}{(1+x_i)^{\gamma+1}}\\
+\end{alignat*}
+$$
