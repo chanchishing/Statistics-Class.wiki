@@ -125,4 +125,11 @@ $$
 \end{alignat*}
 $$
 
-With the help of Wilk's Theorem we can find the approximate solution of $c$ if $n$ is large.
+With the help of Wilk's Theorem we can find the approximate solution using $chi^2$ statistics if $n$ is large.  We will reject $H_0$ if :
+
+$$
+\begin{alignat*}{3}
+-2ln\lambda(\vec{X}) &\ge \chi^2_{\alpha,1}\\
+-2ln \frac {L(\hat{\gamma_0})} {L(\hat{\gamma})}  &\ge \chi^2_{\alpha,1}\\
+\end{alignat*}
+$$
