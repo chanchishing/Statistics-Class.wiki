@@ -89,3 +89,12 @@ $$
             &=n \cdot ln(\gamma) - \gamma \cdot ln (\prod\limits_{i=1}^{n} (1+x_i)) - ln (\prod\limits_{i=1}^{n} (1+x_i))
 \end{alignat*}
 $$
+
+Take derivative on $\ell(\gamma)$ with respect to $\gamma$
+
+$$
+\begin{alignat*}{3}
+\ell'(\gamma)&=\frac {n} {\gamma} - \prod\limits_{i=1}^{n} (1+x_i)\\
+\end{alignat*}
+$$
+
