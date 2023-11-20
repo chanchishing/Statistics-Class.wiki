@@ -13,6 +13,8 @@ $$
 
 Let $\hat{\theta}$ be the maximum likelihood estimates for $\theta \in \Theta $.
 
+
+
 Let $\hat{\theta}_0$ be the **_restricted estimates_**, meaning $\hat{\theta}_0$ gives the maximum value of $L(\theta)$ assuming $H_0$ is true (i.e. $\hat{\theta}_0 \in \Theta_0$)
 
 The Generalized Likelihood Ratio (GLR), denoted as $\lambda(\vec{X})$ is
@@ -44,4 +46,20 @@ $$
 \\
 \text{reject $H_0$ if}&&-2ln\lambda(\vec{X}) &\ge \chi^2_{\alpha,1}&&
 \end{alignat*}
+$$
+
+### Example - Pareto distribution
+
+Suppose that $X_1,X_2,.., X_n$ are random samples from the continuous Pareto distribution with pdf:
+
+$$
+f(x,\gamma) =
+\begin{cases}
+\frac{\gamma}{1+X}&\text{ , for $x \gt 0$}\\
+0&\text{otherwise}\\
+\end{cases}
+$$
+
+$$
+f(x,\gamma) = {
 $$
