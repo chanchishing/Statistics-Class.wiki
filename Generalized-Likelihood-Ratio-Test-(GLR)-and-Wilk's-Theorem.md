@@ -50,7 +50,7 @@ $$
 
 ### Example - Pareto distribution
 
-Suppose that $X_1,X_2,.., X_n$ are random samples from the continuous Pareto distribution with pdf:
+Suppose that $X_1,X_2,.., X_n$ are random samples from the continuous Pareto distribution with pdf as below, where the parameter $\gamma$ is greater than zero, and we want to find a test of $\gamma$ using GLRT:
 
 $$
 f(x;\gamma) =
