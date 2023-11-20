@@ -53,13 +53,10 @@ $$
 Suppose that $X_1,X_2,.., X_n$ are random samples from the continuous Pareto distribution with pdf:
 
 $$
-f(x,\gamma) =
+f(x;\gamma) =
 \begin{cases}
-\frac{\gamma}{1+X}&\text{ , for $x \gt 0$}\\
-0&\text{otherwise}\\
+\frac{\gamma}{(1+x)^{\gamma+1}}&\text{ , for $x \gt 0$}\\
+0&\text{ , otherwise}\\
 \end{cases}
 $$
 
-$$
-f(x,\gamma) = {
-$$
