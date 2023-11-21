@@ -97,7 +97,7 @@ Take derivative on $\ell(\gamma)$ with respect to $\gamma$
 
 $$
 \begin{alignat*}{3}
-\ell'(\gamma)&=\frac {n} {\gamma} - \prod\limits_{i=1}^{n} (1+x_i)\\
+\ell'(\gamma)&=\frac {n} {\gamma} - \sum\limits_{i=1}^{n} ln(1+x_i)\\
 \end{alignat*}
 $$
 
@@ -105,9 +105,9 @@ Set the derivative, $\ell'(\gamma)$, to 0 to find the maxima; then we have the M
 
 $$
 \begin{alignat*}{3}
-0             &= \frac {n} {\gamma} - \prod\limits_{i=1}^{n} (1+x_i)\\
+0             &= \frac {n} {\gamma} - \sum\limits_{i=1}^{n} ln(1+x_i)\\
 \text{i.e. $\hat{\gamma}$ is }\\
-{\hat{\gamma}}&= \frac {n} {\prod\limits_{i=1}^{n} (1+X_i)}\\
+{\hat{\gamma}}&= \frac {n} {\sum\limits_{i=1}^{n} ln(1+X_i)}\\
 \end{alignat*}
 $$
 
