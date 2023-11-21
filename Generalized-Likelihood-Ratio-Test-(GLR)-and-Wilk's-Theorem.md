@@ -89,7 +89,7 @@ $$
             &=n \cdot ln(\gamma) - (\gamma+1) \cdot ln ((1+x_1)(1+x_2)..(1+x_n))\\
             &=n \cdot ln(\gamma) - (\gamma+1) \cdot [ln(1+x_1)+ln(1+x_2)+..+ln(1+x_n)]\\
             &=n \cdot ln(\gamma) - (\gamma+1) \cdot \sum\limits_{i=1}^{n}ln(1+x_i)\\
-            &=n \cdot ln(\gamma) - \gamma \cdot ln (\prod\limits_{i=1}^{n} (1+x_i)) - ln (\prod\limits_{i=1}^{n} (1+x_i))
+            &=n \cdot ln(\gamma) - \gamma \cdot \sum\limits_{i=1}^{n} ln(1+x_i) - \sum\limits_{i=1}^{n} ln (1+x_i)
 \end{alignat*}
 $$
 
