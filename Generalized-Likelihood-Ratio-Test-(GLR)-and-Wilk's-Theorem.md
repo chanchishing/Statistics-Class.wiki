@@ -106,8 +106,7 @@ Set the derivative, $\ell'(\gamma)$, to 0 to find the maxima; then we have the M
 $$
 \begin{alignat*}{3}
 0             &= \frac {n} {\gamma} - \sum\limits_{i=1}^{n} ln(1+x_i)\\
-\text{i.e. $\hat{\gamma}$ is }\\
-{\hat{\gamma}}&= \frac {n} {\sum\limits_{i=1}^{n} ln(1+X_i)}\\
+\gamma        &= \frac {n} {\sum\limits_{i=1}^{n} ln(1+X_i)}\\
 \end{alignat*}
 $$
 
