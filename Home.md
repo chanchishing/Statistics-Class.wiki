@@ -14,6 +14,7 @@ plan to:
 * [Estimating Proportion (and difference of Proportions) with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Proportion-(and-difference-of-Proportions)-with-Confidence-Interval)
 * [F-distribution](https://github.com/chanchishing/Statistics-Class/wiki/F%E2%80%90distribution)
 * [Gamma-distribution](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution)
+* [Generalized Likelihood Ratio Test (GLR) and Wilk's Theorem]
 * [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal)
 * [Neyman Pearson Lemma and Uniformly Most Powerful (UMP) Test](https://github.com/chanchishing/Statistics-Class/wiki/Neyman-Pearson-Lemma-and-Uniformly-Most-Powerful-(UMP)-Test)
 * [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
