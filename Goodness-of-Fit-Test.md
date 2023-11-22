@@ -13,8 +13,12 @@ The test statistics of Goodness of Fit Test is
 $$
 \begin{alignat*} {2}
 W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i}\\
+\\
 \text{where } & \text{\quad $k$ is the total number of categories, i.e. For a discrete random variable, it is the cardinality of the support}\\
               & \text{\quad $O_i$ observed number of occurrence of the $i$ categories}\\
-              & \text{\quad $E_i$ is the expected occurrence of $i$ categories if the sample follows the specified distribution of $H_0$}
+              & \text{\quad $E_i$ is the expected occurrence of $i$ categories if the sample follows the specified distribution of $H_0$}\\
+\\
+              & \text{\quad For Goodness of fit test on continuous random variable, $k,O_i,E_i$ is determined by }\\
+              & \text{\quad creating bins and count the number of bins, the observation and expected observation in respective bins}
 \end{alignat*}
 $$
