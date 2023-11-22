@@ -14,6 +14,11 @@ $$
 \begin{alignat*} {2}
 W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i}\\
 \\
+\end{alignat*}
+$$
+
+$$
+\begin{alignat*} {2}
 \text{where } & \text{\quad $k$ is the total number of categories, i.e. For a discrete random variable, it is the cardinality of the support}\\
               & \text{\quad $O_i$ observed number of occurrence of the $i$ categories}\\
               & \text{\quad $E_i$ is the expected occurrence of $i$ categories if the sample follows the specified distribution of $H_0$}\\
