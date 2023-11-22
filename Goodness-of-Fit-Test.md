@@ -28,10 +28,10 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that the test statistics, $W$, approx follow the $chi^2$ distribution.
+It can be shown that the test statistics, $W$, approx follow the $\chi^2$ distribution when $n$ is large.
 
 $$
 \begin{alignat*} {2}
-W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \sim \chi^2(k-1)\\
+W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \overset{\text{approx}}\sim \chi^2(k-1)\\
 \end{alignat*}
 $$
