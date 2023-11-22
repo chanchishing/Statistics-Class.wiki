@@ -42,3 +42,22 @@ Note, in the case of the probability of occurrence of a category is extremely sm
 We will reject $H_0$ if the test statistics $W$ is greater than the critical value of $\chi^2(k-1)$ with confidence level $\alpha$.  
 
 The intuition of the rejection rule is if $W$ is large, it means $(O_i-E_i)$ is large, $O_i$ is more deviated from $E_i$, so the observed data does not follow the specified distribution of $H_0$. 
+
+
+### Test For Homogeneity
+Test for homogeneity is a method, based on the chi-square statistic, for testing whether two or more multinomial distributions are equal. 
+
+The sampling scheme of test for homogeneity involves:
+1. Taking two random (and therefore independent) samples with n1 and n2 fixed in advance,
+2. Observing into which of the k categories the group 1 fall, and
+3. Observing into which of the k categories the group 2 fall.
+
+
+### Test for Independence
+
+Test for Independence is also a method, based on the chi-square statistic, to test the row and column classification category is independent.  One of the primary things that distinguishes the test for independence from the test for homogeneity is the way in which the data are collected.
+
+The sampling scheme of test for Independence involves:
+1. Taking one random sample of size n, with n fixed in advance, and
+2. Then "cross-classifying" each subject into one and only one of the mutually exclusive and exhaustive cell in the contingency table.
+
