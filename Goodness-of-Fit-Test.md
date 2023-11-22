@@ -7,3 +7,9 @@ H_0 &: \text{the sample comes from a particular specified distribution\quad vs }
 H_1 &: \text{the sample is not from the specified distribution}
 \end{alignat*}
 $$
+
+The test statistics of Goodness of Fit Test is 
+
+$$
+W:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i}
+$$
