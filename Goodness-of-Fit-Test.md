@@ -29,7 +29,7 @@ $$
 $$
 
 
-It can be shown that the test statistics, $W$, approx follow the $\chi^2$ distribution when $n$ is large.
+It can be shown that the test statistics, $W$, approx follow the $\chi^2(k-1)$ distribution when $n$ is large.
 
 $$
 \begin{alignat*} {2}
@@ -37,4 +37,4 @@ W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \overset{\text{approx}}\sim 
 \end{alignat*}
 $$
 
-We will reject $H_0$ if the test statistics $W$ is greater than the critical value of $\chi^2(k-1)$ with confidence level $\alpha$.  
+We will reject $H_0$ if the test statistics $W$ is greater than the critical value of $\chi^2(k-1)$ with confidence level $\alpha$.  The intuition is if the value of $W$ is large, $(O_i-E_i)$ is large, $O_i$ is more deviated from $E_i$, so the observed data does not follow the specified distribution of $H_0$. 
