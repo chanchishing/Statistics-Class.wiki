@@ -27,3 +27,11 @@ $$
               & \text{\quad creating bins and count the number of bins, the observation and expected observation in respective bins}
 \end{alignat*}
 $$
+
+It can be shown that the test statistics, $W$, approx follow the $chi^2$ distribution.
+
+$$
+\begin{alignat*} {2}
+W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \sim \chi^2(k-1)\\
+\end{alignat*}
+$$
