@@ -44,6 +44,9 @@ We will reject $H_0$ if the test statistics $W$ is greater than the critical val
 The intuition of the rejection rule is if $W$ is large, it means $(O_i-E_i)$ is large, $O_i$ is more deviated from $E_i$, so the observed data does not follow the specified distribution of $H_0$. 
 
 
+### Contingency Table
+A contingency table is a table that displays data for one categorical variable in rows and data for another categorical variable in columns. By arranging the data in rows and columns, the relationship between the two variables can easily be detected by evaluating the table cells where the two data sets overlap. $chi^2$-test, can then be performed based on observation in the table to determine association or dependency. 
+
 ### Test For Homogeneity
 Test for homogeneity is a method, based on the chi-square statistic, for testing whether two or more multinomial distributions are equal. 
 
@@ -60,4 +63,3 @@ Test for Independence is also a method, based on the chi-square statistic, to te
 The sampling scheme of test for Independence involves:
 1. Taking one random sample of size n, with n fixed in advance, and
 2. Then "cross-classifying" each subject into one and only one of the mutually exclusive and exhaustive cell in the contingency table.
-
