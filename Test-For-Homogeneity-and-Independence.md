@@ -35,17 +35,10 @@ H_1 &: \text{not $H_0$}
 \end{alignat*}
 $$
 
-### Goodness of Fit Test
-The goodness of Fit Test test whether observed sample follow a particular distribution.  Suppose that $X_1,X_2,..X_n$ is random sample from some distribution, the null and alternate hypotheses of Goodness of Fit Test is
+### Test statistics for test for homogeneity/test for independence
+Although test for homogeneity and test for independence are under different scenario, they use the same test statistics.  Suppose that $X_1,X_2,..X_n$ is the observed sample of the respective test 
 
-$$
-\begin{alignat*} {2}
-H_0 &: \text{the sample comes from a particular specified distribution\quad vs }\\
-H_1 &: \text{the sample is not from the specified distribution}
-\end{alignat*}
-$$
-
-The test statistics of Goodness of Fit Test is 
+The same test statistics can be used for these different tests
 
 $$
 \begin{alignat*} {2}
@@ -56,12 +49,9 @@ $$
 
 $$
 \begin{alignat*} {2}
-\text{where } & \text{\quad $k$ is the total number of categories, i.e. For a discrete random variable, it is the cardinality of the support}\\
+\text{where } & \text{\quad $k$ is the total number of categories in all groups}\\
               & \text{\quad $O_i$ observed number of occurrence of the $i$ categories}\\
-              & \text{\quad $E_i$ is the expected occurrence of $i$ categories if the sample follows the specified distribution of $H_0$}\\
-\\
-              & \text{\quad For Goodness of fit test on continuous random variable, $k,O_i,E_i$ is determined by }\\
-              & \text{\quad creating bins and count the number of bins, the observation and expected observation in respective bins}
+              & \text{\quad $E_i$ is the expected occurrence of $i$ categories}\\
 \end{alignat*}
 $$
 
