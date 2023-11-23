@@ -10,8 +10,7 @@ The sampling scheme of test for homogeneity involves:
 3. Observing into which of the k categories the group 2 fall.
 
 
-### Test for Independence
-
+### Test For Independence
 Test for Independence is also a method, based on the chi-square statistic, to test the row and column classification category is independent.  One of the primary things that distinguishes the test for independence from the test for homogeneity is the way in which the data are collected.
 
 The sampling scheme of test for Independence involves:
