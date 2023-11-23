@@ -9,6 +9,15 @@ The sampling scheme of test for homogeneity involves:
 2. Observing into which of the k categories the group 1 fall, and
 3. Observing into which of the k categories the group 2 fall.
 
+In general the test hypotheses of test of homogeneity is 
+ 
+$$
+\begin{alignat*} {2}
+H_0 &: \text{each sample groups comes from the same distribution\quad vs }\\
+H_1 &: \text{not $H_0$}
+\end{alignat*}
+$$
+
 
 ### Test For Independence
 Test for Independence is also a method, based on the chi-square statistic, to test the row and column classification category is independent.  One of the primary things that distinguishes the test for independence from the test for homogeneity is the way in which the data are collected.
@@ -16,6 +25,15 @@ Test for Independence is also a method, based on the chi-square statistic, to te
 The sampling scheme of test for Independence involves:
 1. Taking one random sample of size n, with n fixed in advance, and
 2. Then "cross-classifying" each subject into one and only one of the mutually exclusive and exhaustive cell in the contingency table.
+
+In general the test hypotheses of test of independence is 
+ 
+$$
+\begin{alignat*} {2}
+H_0 &: \text{The classification of an item observed in dimension A (row in contingency table) is independent of the classification of the same item in dimension B (column in contingency table) \quad vs }\\
+H_1 &: \text{not $H_0$}
+\end{alignat*}
+$$
 
 ### Goodness of Fit Test
 The goodness of Fit Test test whether observed sample follow a particular distribution.  Suppose that $X_1,X_2,..X_n$ is random sample from some distribution, the null and alternate hypotheses of Goodness of Fit Test is
