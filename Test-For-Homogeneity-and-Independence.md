@@ -56,19 +56,19 @@ $$
 $$
 
 
-It can be shown that the test statistics, $W$, approx follow the $\chi^2(k-1)$ distribution when $n$ is large.  
+It can be shown that the test statistics, $W$, approx follow the $\chi^2$ distribution when $n$ is large, with degree of freedom  $(r-1) \cdot (c-1)$ where $r$ and $c$ are no. of rows and column of the contingency table of the sample observation.  
 
 $$
 \begin{alignat*} {2}
-W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \overset{\text{approx}}\sim \chi^2(k-1)\\
+W&:= \sum\limits_{i=1}^{k} \frac{(O_i-E_i)^2} {E_i} \overset{\text{approx}}\sim \chi^2((r-1)\cdot(c-1))\\
 \end{alignat*}
 $$
 
 Note, in the case of the probability of occurrence of a category is extremely small, the number of actual observation may be too small (or even zero) if $n$ is small.  This makes the approximation of $W$ following $\chi^2$ distribution not good. The rule of thumb is, $n$ should be large enough that the expected number of observation (under $H_0$) in each category to be at least 5.
 
-We will reject $H_0$ if the test statistics $W$ is greater than the critical value of $\chi^2(k-1)$ with confidence level $\alpha$.  
+We will reject $H_0$ if the test statistics $W$ is greater than the critical value of $\chi^2((r-1)\cdot(c-1))$ with confidence level $\alpha$.  
 
-The intuition of the rejection rule is if $W$ is large, it means $(O_i-E_i)$ is large, $O_i$ is more deviated from $E_i$, so the observed data does not follow the specified distribution of $H_0$. 
+The intuition of the rejection rule is if $W$ is large, it means $(O_i-E_i)$ is large, $O_i$ is more deviated from $E_i$, so the observed data does the sample data is deviated from $H_0$. 
 
 
 
