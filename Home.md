@@ -1,6 +1,6 @@
 Welcome to the Statistics-Class wiki!
 
-plan to:
+Index
 * [Central Limit Theorem](https://github.com/chanchishing/Statistics-Class/wiki/Central-Limit-Theorem)
 * [Chi Square Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Chi%E2%80%90squared-Distribution)
 * [Composite Hypothesis Test and Level of Significance](https://github.com/chanchishing/Statistics-Class/wiki/Composite-Hypothesis-Test-and-Level-of-Significance)
