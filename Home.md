@@ -23,4 +23,4 @@ plan to:
 * [Transformation of Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Transformation-of-Distribution)
 * [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
 * [Using Method of Maximum Likelihood to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters)
-* [Using Method of Moment Estimator to estimate Distribution Parameters]()
+* [Using Method of Moment Estimator to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Moment-Estimator-to-estimate-Distribution-Parameters)
