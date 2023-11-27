@@ -19,7 +19,7 @@ plan to:
 * [Moment Generation Function](https://github.com/chanchishing/Statistics-Class/wiki/Momment-Generating-Function)
 * [Neyman Pearson Lemma and Uniformly Most Powerful (UMP) Test](https://github.com/chanchishing/Statistics-Class/wiki/Neyman-Pearson-Lemma-and-Uniformly-Most-Powerful-(UMP)-Test)
 * [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
-* [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
 * [Test For Homogeneity and Independence](https://github.com/chanchishing/Statistics-Class/wiki/Test-For-Homogeneity-and-Independence)
 * [Transformation of Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Transformation-of-Distribution)
+* [t‐Distribution](https://github.com/chanchishing/Statistics-Class/wiki/t%E2%80%90Distribution)
 * [Using Method of Maximum Likelihood to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters)
