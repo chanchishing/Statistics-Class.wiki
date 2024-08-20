@@ -1,6 +1,6 @@
 ## Definition
 
-$X$ is a Gamma distribution with parameters $\alpha$ and $\beta$, with $\alpha \gt 𝟢$ and $\beta \gt 0$
+$X$ is a Gamma distribution where $x$ is $0 \le x \lt \infty$ with parameters $\alpha$ and $\beta$ that $\alpha \gt 𝟢$ and $\beta \gt 0$
 
 $$
 X \sim \Gamma(\alpha,\beta)
