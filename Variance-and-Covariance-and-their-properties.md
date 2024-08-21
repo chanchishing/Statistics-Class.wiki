@@ -9,6 +9,8 @@ $$
 &&Var[X]&=\sum_x P(X=x)\ (x-\mu)^2&& (discrete)\\
 \\
 && &=\int_{-\infty}^\infty f(x)\ (x-\mu)^2 dx && (continuous)\\
+\\
+&&Var[X]&=\sigma^2  &&where\ \sigma\ is\ known\ as\ the\ standard\ deviation\ of\ X\\
 \end{alignat*}
 $$
 
@@ -46,3 +48,4 @@ $$
 \end{alignat*}
 $$
 
+Please note if X and Y are independent, $Cov(X,Y)$ will be zero.  However, zero covariance does not imply independency.
