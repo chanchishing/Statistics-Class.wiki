@@ -12,7 +12,7 @@ Index
 * [Estimating parameter with confidence interval without normality using pivotal quantity](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-parameter-with-confidence-interval-without-normality)
 * [Estimating Population Mean with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Population-Mean-with-Confidence-Interval)
 * [Estimating Proportion (and difference of Proportions) with Confidence Interval](https://github.com/chanchishing/Statistics-Class/wiki/Estimating-Proportion-(and-difference-of-Proportions)-with-Confidence-Interval)
-* [Expectation and its properties] (https://github.com/chanchishing/Statistics-Class/wiki/Expectation-and-its-Properties)
+* [Expectation and its properties](https://github.com/chanchishing/Statistics-Class/wiki/Expectation-and-its-Properties)
 * [F-distribution](https://github.com/chanchishing/Statistics-Class/wiki/F%E2%80%90distribution)
 * [Gamma-distribution](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution)
 * [Generalized Likelihood Ratio Test (GLR) and Wilk's Theorem](https://github.com/chanchishing/Statistics-Class/wiki/Generalized-Likelihood-Ratio-Test-(GLR)-and-Wilk's-Theorem)
