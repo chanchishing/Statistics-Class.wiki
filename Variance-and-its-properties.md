@@ -5,6 +5,8 @@ $$
 &&Var[X]&=E[(X-\mu)^2] && \text{where }\mu \text { is }E[X]\\
 \\
 && &=E[X^2]-(E[X])^2  &&\\
+\\
+&&Var[X]&=\sum_x P(X=x)\ (x-\mu)^2&& (discrete)\\
 \end{alignat*}
 $$
 
