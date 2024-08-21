@@ -19,7 +19,9 @@ $$
 \\
 &&E[g(X)]&=\int_{-\infty}^\infty g(x)\ f(x)\ dx && (continuous)\\
 \\
-&&E[g(X,Y)]&=\int_{-\infty}^\infty \int_{-\infty}^\infty g(x,y)\ f_{X,Y}(x,y)\ dy\ dx && (joint\ probability)\\
+&&E[g(X,Y)]&=\sum_x \sum_y g(x,y)\ P(X=x,Y=y) && (discrete\ joint\ probability)\\
+\\
+&&E[g(X,Y)]&=\int_{-\infty}^\infty \int_{-\infty}^\infty g(x,y)\ f_{X,Y}(x,y)\ dy\ dx && (continuous\ joint\ probability)\\
 \end{alignat*}
 $$
 
@@ -31,7 +33,7 @@ $$
 \\
 &&E[X+Y)]&= E[X]+E[Y] && \\
 \\
-&&E[aX+bY)]&= aE[X]+bE[Y] && \\
+&&E[aX+bY]&= aE[X]+bE[Y] && \\
 \end{alignat*}
 $$
 
