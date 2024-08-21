@@ -23,7 +23,7 @@ $$
 \\
 &&Var[aX+bY]&=a^2Var[X] + b^2Var[X] + 2abCov(X,Y) && where\ Cov(X,Y) \text{ is the covariance of X and Y}\\
 \\
-&&Var[aX+bY]&=a^2Var[X] + b^2Var[X] && \text{only when X and Y are independent such that Cov(X,Y) is zero}\\
+&&Var[aX+bY]&=a^2Var[X] + b^2Var[X] && \text{only when X and Y are independent such that } Cov(X,Y)\ is\ zero\\
 \end{alignat*}
 $$
 
