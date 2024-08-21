@@ -11,7 +11,7 @@ $$
 
 ### Properties
 
-Law of the Unconscious Statistician (LOTUS) (can be proved by using Transformation of Distribution formula).  
+Expectation of Transformation of Random Variable Law of the Unconscious Statistician (LOTUS) (can be proved by using Transformation of Distribution formula).  
 
 $$
 \begin{alignat*}{4}
@@ -23,11 +23,13 @@ $$
 \end{alignat*}
 $$
 
-Linear Transformation of Expectation
+Expectation of Linear Transformation of Random Variable
 
 $$
 \begin{alignat*}{4}
 &&E[aX+b)]&= aE[X]+b && \\
+\\
+&&E[X+Y)]&= E[X]+E[Y] && \\
 \\
 &&E[aX+bY)]&= aE[X]+bE[Y] && \\
 \end{alignat*}
