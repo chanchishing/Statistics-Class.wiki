@@ -9,9 +9,19 @@ $$
 $$
 
 
-### Wilk's Theorem
+### Properties
 
-For a GLR test ratio, $\lambda(\vec{X})$, of test $H_0: \theta = \theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \ne \theta_0$, if the parameter $\theta$ does not define the support of the PDF (e.g. Wilk's Theorem cannot be applied to uniform distribution as PDF of a uniform distribution, $unif(0,\theta)$, is $\frac {1} {\theta-0}$).  
+Law of the Unconscious Statistician (LOTUS) (can be proved by using Transformation of Distribution formula).  
+
+$$
+\begin{alignat*}{4}
+&&E[g(X)]&=\sum_x g(x)\ P(X=x) && (discrete)\\
+\\
+&&E[g(X)]&=\int_{-\infty}^\infty g(x)\ f(x)\ dx && (continuous)\\
+\\
+&&E[g(X,Y)]&=\int_{-\infty}^\infty \int_{-\infty}^\infty g(x,y)\ f_{X,Y}(x,y)\ dy\ dx && (joint\ probability)\\
+\end{alignat*}
+$$
 
 The Wilk's Theorem said under the assumption $H_0$ is true
 
