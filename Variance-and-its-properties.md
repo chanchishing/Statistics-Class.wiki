@@ -4,7 +4,7 @@ $$
 \begin{alignat*}{4}
 &&Var[X]&=E[(X-\mu)^2] && \text{where }\mu \text { is }E[X]\\
 \\
-&&E[X]&=\int_{-\infty}^\infty x\ f(x)\ dx && (continuous)\\
+&& &=E[X^2]-(E[X])^2  &&\\
 \end{alignat*}
 $$
 
