@@ -8,5 +8,5 @@ Let $Y=X(g(x))$,i.e. $X$ is transform to $Y$ by $g(x)$, what is PDF of the trans
 It can be shown that
 
 $$
-f_Y(y)=f_X(g^{-1}(y)) \cdot \bigg|\frac {d} {dy} g^{-1}(y)\bigg|\text{    where } g^{-1}(y) \text{ is the inverse of the transformation function } g(y)
+f_Y(y)=f_X(g^{-1}(y)) \cdot \bigg|\frac {d} {dy} g^{-1}(y)\bigg|\text{    where } g^{-1}(y) \text{ is the inverse of the transformation function } g(x)
 $$
