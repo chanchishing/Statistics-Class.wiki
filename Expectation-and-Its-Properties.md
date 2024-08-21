@@ -1,13 +1,10 @@
 ### Expectation Definition
 
 $$
-H_0: \theta \in \Theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \in \Theta - \Theta_0
-$$
-
-$$
 \begin{alignat*}{4}
-&&E[X]&= && (discrete)\\
-&&E[X]&= && (Continuous)\\
+&&E[X]&=\sum_x xP(X=x) && (discrete)\\
+\\
+&&E[X]&=\int_{-\infty}^\infty x\ f(x)\ dx& (Continuous)\\
 \end{alignat*}
 $$
 
