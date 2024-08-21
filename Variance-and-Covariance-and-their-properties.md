@@ -12,6 +12,7 @@ $$
 \end{alignat*}
 $$
 
+### Covariance Definition
 
 ### Properties
 
