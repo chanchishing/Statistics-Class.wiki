@@ -33,7 +33,7 @@ $$
 \end{alignat*}
 $$
 
-Expectation of Random Variable Products
+Expectation of Random Variable Product
 
 $$
 \begin{alignat*}{4}
