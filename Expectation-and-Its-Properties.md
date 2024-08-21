@@ -2,9 +2,9 @@
 
 $$
 \begin{alignat*}{4}
-&&E[X]&=\sum_x xP(X=x) && (discrete)\\
+&&E[X]&=\sum_x x\ P(X=x) && (discrete)\\
 \\
-&&E[X]&=\int_{-\infty}^\infty x\ f(x)\ dx& (Continuous)\\
+&&E[X]&=\int_{-\infty}^\infty x\ f(x)\ dx && (continuous)\\
 \end{alignat*}
 $$
 
