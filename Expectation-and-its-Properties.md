@@ -9,18 +9,6 @@ $$
 $$
 
 
-Let $\hat{\theta}$ be the maximum likelihood estimates for $\theta \in \Theta $.
-
-
-
-Let $\hat{\theta}_0$ be the **_restricted MLE_**, meaning $\hat{\theta}_0$ gives the maximum value of $L(\theta)$ assuming $H_0$ is true (i.e. $\hat{\theta}_0 \in \Theta_0$)
-
-The Generalized Likelihood Ratio (GLR), denoted as $\lambda(\vec{X})$ is
-
-$$
-\lambda(\vec{X}) = \frac {L(\hat{\theta}_0)} {L(\hat{\theta})}
-$$
-
 ### Wilk's Theorem
 
 For a GLR test ratio, $\lambda(\vec{X})$, of test $H_0: \theta = \theta_0 \text{ vs&nbsp;&nbsp;} H_1: \theta \ne \theta_0$, if the parameter $\theta$ does not define the support of the PDF (e.g. Wilk's Theorem cannot be applied to uniform distribution as PDF of a uniform distribution, $unif(0,\theta)$, is $\frac {1} {\theta-0}$).  
