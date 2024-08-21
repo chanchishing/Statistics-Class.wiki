@@ -29,9 +29,9 @@ Expectation of Linear Transformation of Random Variable
 
 $$
 \begin{alignat*}{4}
-&&E[aX+b)]&= aE[X]+b && \\
+&&E[aX+b]&= aE[X]+b && \\
 \\
-&&E[X+Y)]&= E[X]+E[Y] && \\
+&&E[X+Y]&= E[X]+E[Y] && \\
 \\
 &&E[aX+bY]&= aE[X]+bE[Y] && \\
 \end{alignat*}
