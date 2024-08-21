@@ -30,6 +30,14 @@ $$
 \end{alignat*}
 $$
 
+Correlation coefficient of $X$ and $Y$, $\rho_{X,Y}$, (or sometimes just refer as correlation) is defined as   
+
+$$
+\begin{alignat*}{4}
+&&\rho_{X,Y}&=\frac{Cov[X,Y]} {\sigma_x\sigma_y} && \\
+\end{alignat*}
+$$
+
 ### Properties
 
 $$
