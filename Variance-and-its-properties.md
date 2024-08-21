@@ -1,8 +1,8 @@
-### Expectation Definition
+### Variance Definition
 
 $$
 \begin{alignat*}{4}
-&&E[X]&=\sum_x x\ P(X=x) && (discrete)\\
+&&Var[X]&=E[(X-\mu)^2] && \text{where }\mu \text { is }E[X]\\
 \\
 &&E[X]&=\int_{-\infty}^\infty x\ f(x)\ dx && (continuous)\\
 \end{alignat*}
