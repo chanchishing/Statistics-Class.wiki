@@ -24,7 +24,7 @@ $$
 M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\bar X
 $$
 
-Equating $E[X]$ and $M_1$, and let the estimated value of $\lambda$ be $\hat{\lambda}$, we have
+Equating $E[X]$ and $M_1$, and let the estimator of $\lambda$ be $\hat{\lambda}$, we have
 
 $$
 \frac{1}{\hat{\lambda}}=\bar X
