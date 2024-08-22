@@ -1,6 +1,6 @@
-**Idea:** Estimate distribution parameters by equating population and sample moments and solve for the unknown parameters.
+**Idea:** Estimate distribution parameters by equating k-th population and kth-sample moments and solve for the unknown parameters.
 
-* The “n-th moments” of a distribution are defined as $𝖤[𝖷]$, $𝖤[𝖷^𝟤]$, $𝖤[𝖷^3]$, ... , $𝖤[𝖷^n]$. These are distribution or “population” moments.
+* The “k-th moments” of a distribution are defined as $𝖤[𝖷]$, $𝖤[𝖷^𝟤]$, $𝖤[𝖷^3]$, ... , $𝖤[𝖷^k]$. These are distribution or “population” moments.
 
 * The "k-th moments" of sample is as below where $n$ is the sample size:
 
