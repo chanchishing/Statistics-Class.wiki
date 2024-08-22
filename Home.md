@@ -18,7 +18,7 @@ Index
 * [Generalized Likelihood Ratio Test (GLR) and Wilk's Theorem](https://github.com/chanchishing/Statistics-Class/wiki/Generalized-Likelihood-Ratio-Test-(GLR)-and-Wilk's-Theorem)
 * [Goodness of Fit Test](https://github.com/chanchishing/Statistics-Class/wiki/Goodness-of-Fit-Test)
 * [Linear Combinations of Normal Random Variables are Normal](https://github.com/chanchishing/Statistics-Class/wiki/Linear-Combinations-of-Normal-Random-Variables-are-Normal)
-* [Moment Generation Function](https://github.com/chanchishing/Statistics-Class/wiki/Momment-Generating-Function)
+* [Moment Generating Function](https://github.com/chanchishing/Statistics-Class/wiki/Momment-Generating-Function)
 * [Neyman Pearson Lemma and Uniformly Most Powerful (UMP) Test](https://github.com/chanchishing/Statistics-Class/wiki/Neyman-Pearson-Lemma-and-Uniformly-Most-Powerful-(UMP)-Test)
 * [Power Functions of Hypothesis Testing](https://github.com/chanchishing/Statistics-Class/wiki/Power-Functions-of-Hypothesis-Testing)
 * [Test For Homogeneity and Independence](https://github.com/chanchishing/Statistics-Class/wiki/Test-For-Homogeneity-and-Independence)
