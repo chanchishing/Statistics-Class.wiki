@@ -5,7 +5,7 @@ M_X(t)=E[e^{tX}]
 $$
 
 $$
-\qquad\qquad\qquad\quad= \int_{-\infty}^{\infty} e^{tX} \cdot f_X(x) dx 
+\qquad\qquad\qquad\quad= \int_{-\infty}^{\infty} e^{tx} \cdot f_X(x) dx 
 $$
 
 &nbsp;
