@@ -22,7 +22,7 @@ $$
 \\
 \\
 &&E[\hat{\theta}]&=E[\frac{1}{\overline{X}}] && \ \ \ note:\ \frac{1}{\overline{X}}\ here\ is\ \hat{\theta}\ it\ is\ a\ random\ variable\ not\ 1\ divided\ by\ \overline{x}\\
-&& &=E\Big{[}\frac{n}{\sum X_i}\Big{]} &&\ \ \ note:\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
+&& &=E\Big{[}\frac{n}{\sum X_i}\Big{]} &&\ \ \ note:\ \overline{X}=\frac{1}{n}\sum_i^n X_i, applying LOTUS\\
 \end{alignat*}
 $$
  
