@@ -39,6 +39,12 @@ $$
 \end{alignat*}
 $$
 
-2) Sum of $n$ independent $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$
+2) Sum of $n$ independent $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$, therefore sum of exponential $Y$ above is $\Gamma(n,\lambda)$
  
+Apply LOTUS to $nE[frac{1}{Y}]$ of $\hat{\theta}$above we have
 
+$$
+\begin{alignat*}{4}
+&&\hat{\theta}&=\hat{\lambda} && \\
+\end{alignat*}
+$$
