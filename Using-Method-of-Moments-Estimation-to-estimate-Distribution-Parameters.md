@@ -21,17 +21,17 @@ $$
 The first i.e. $(k=1)$ sample moment $M_1$ is 
 
 $$
-M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\bar X
+M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\overline X
 $$
 
 Equating $E[X]$ and $M_1$, and let the estimator of $\lambda$ be $\hat{\lambda}$, we have
 
 $$
-\frac{1}{\hat{\lambda}}=\bar X
+\frac{1}{\hat{\lambda}}=\overline X
 $$
 
 $$
-{\hat{\lambda}}=\frac {1}{\bar X}
+{\hat{\lambda}}=\frac {1}{\overline X}
 $$
 
 Example B
@@ -47,13 +47,13 @@ $$
 The first i.e. $(k=1)$ sample moment $M_1$ is 
 
 $$
-M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\bar X
+M_1= \frac {1} {n} \sum\limits_{i=1}^{n} X_i=\overline X
 $$
 
 Equating $E[X]$ and $M_1$, and let the estimated value of $\alpha$ and $\beta$ be $\hat{\alpha}$ and $\hat{\beta}$, we have
 
 $$
-\frac {\hat\alpha} {\hat\beta} =\bar X
+\frac {\hat\alpha} {\hat\beta} =\overline X
 $$
 
 We have two unknowns and only 1 equation, so look into 2nd population and sample moment.
