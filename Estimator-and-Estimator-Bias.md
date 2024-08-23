@@ -17,7 +17,7 @@ Using method of Moment Estimation to estimate $\lambda$ of a exponential and we 
 $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
-&& &=\frac{1}{\bar{X}} && \\
+&& &=\frac{1}{\overline{X}} && \\
 \end{alignat*}
 $$
  
