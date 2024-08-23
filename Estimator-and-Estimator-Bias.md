@@ -47,5 +47,7 @@ $$
 \begin{alignat*}{4}
 &&E[\hat{\theta}]&=n E\Bigg{[}\frac{1}{Y}\Bigg{]} && \\
 && &=n \int_{0}^{\infty} \frac{1}{y} \frac{1}{\Gamma(n)}\lambda^ny^{n-1}e^{-\lambda y} dy && \\
+&& &=n \int_{0}^{\infty} \frac{1}{\Gamma(n)}\lambda^ny^{n-2}e^{-\lambda y} dy && \\
+&& &=n \int_{0}^{\infty} \frac{\lambda}{\Gamma(n)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy && \\
 \end{alignat*}
 $$
