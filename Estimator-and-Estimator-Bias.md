@@ -11,5 +11,14 @@ $$
 \end{alignat*}
 $$
 
+Example
+Using method of Moment Estimation to estimate $\lambda$ of a exponential and we get
 
+$$
+\begin{alignat*}{4}
+&&\hat{\theta}]&=\hat{\lambda}] && \\
+&& &=\frac{1}{\bar{X}} && \\
+\end{alignat*}
+$$
+ 
 
