@@ -19,12 +19,26 @@ $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
 && &=\frac{1}{\overline{X}} && where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
+&& & &&taking\ n\ iid\ samples\ from\ the\ random\ variable\ X\ to\ estimate\ \lambda\\
 \\
 \\
 &&E[\hat{\theta}]&=E\Big{[}\frac{1}{\overline{X}}\Big{]} && \ \ \ note:\ \frac{1}{\overline{X}}\ here\ is\ \hat{\theta}\ it\ is\ a\ random\ variable\ not\ 1\ divided\ by\ \overline{x}\\
 && &=E\Bigg{[}\frac{n}{\sum\limits_{i}^{n} X_i}\Bigg{]} &&\ \ \ by\ applying\ LOTUS\ on\ \frac{1}{\overline{X}} where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
 && &=n E\Bigg{[}\frac{1}{\sum\limits_{i}^{n} X_i}\Bigg{]} && \\
+&& &=n E\Bigg{[}\frac{1}{Y}\Bigg{]} && Let\ Y\ be\ a\ random\ variable\ equal\ to\ sum\ of\ n\ iid\ exponential\ random\ variable\ X \\
 \end{alignat*}
 $$
+
+Note the below properties of Gamma Distribution:
+1) Exponential random variable is a special case of Gamma random variable with $\alpha =1$ and $\beta = \lambda$, therefore we can write X as Gamma
+
+$$
+\begin{alignat*}{4}
+&&X &\sim exp(\lambda) && \\
+&&  &\sim \Gamma(1,\lambda) && \\
+\end{alignat*}
+$$
+
+2) Sum of $n$ $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$
  
 
