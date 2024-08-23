@@ -41,10 +41,11 @@ $$
 
 2) Sum of $n$ independent $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$, therefore sum of exponential $Y$ above is $\Gamma(n,\lambda)$
  
-Apply LOTUS to $nE[frac{1}{Y}]$ of $\hat{\theta}$above we have
+Apply LOTUS to $nE[\frac{1}{Y}]$ of $\hat{\theta}$ above using pdf of $\Gamma(n,\lambda)$ we have
 
 $$
 \begin{alignat*}{4}
-&&\hat{\theta}&=\hat{\lambda} && \\
+&&E[\hat{\theta}]&=n E\Bigg{[}\frac{1}{Y}\Bigg{]} && \\
+&& &=n \int_{0}^{\infty} \frac{1}{y} \frac{1}{\Gamma(n)}\lambda^ny^{n-1}e^{-\lambda y} dy && \\
 \end{alignat*}
 $$
