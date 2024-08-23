@@ -39,6 +39,6 @@ $$
 \end{alignat*}
 $$
 
-2) Sum of $n$ $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$
+2) Sum of $n$ independent $\Gamma(\alpha,\beta)$ is also a Gamma with parameter $\Gamma(n\alpha,\beta)$
  
 
