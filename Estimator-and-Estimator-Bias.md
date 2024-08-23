@@ -18,12 +18,12 @@ Using [Method of Moment Estimation](https://github.com/chanchishing/Statistics-C
 $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
-&& &=\frac{1}{\overline{X}} && \\
+&& &=\frac{1}{\overline{X}} && where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
 \\
 \\
 &&E[\hat{\theta}]&=E[\frac{1}{\overline{X}}] && \ \ \ note:\ \frac{1}{\overline{X}}\ here\ is\ \hat{\theta}\ it\ is\ a\ random\ variable\ not\ 1\ divided\ by\ \overline{x}\\
 && &=E\Big{[}\frac{n}{\sum X_i}\Big{]} &&\ \ \ by\ applying\ LOTUS\ on\ \frac{1}{\overline{X}} where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
-&& &=nE\Big{[}\frac{1}{\sum X_i}\Big{]} && \\
+&& &=nE\Big{[}\frac{1}{\sum_i^n X_i}\Big{]} && \\
 \end{alignat*}
 $$
  
