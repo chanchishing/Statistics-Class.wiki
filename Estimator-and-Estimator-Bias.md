@@ -19,7 +19,7 @@ $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
 && &=\frac{1}{\overline{X}} && where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
-&& & &&taking\ n\ iid\ samples\ from\ the\ \exponential\ random\ variable\ X\ to\ estimate\ \lambda\\
+&& & &&taking\ n\ iid\ samples\ from\ the\ exponential\ random\ variable\ X\ to\ estimate\ \lambda\\
 \\
 \\
 &&E[\hat{\theta}]&=E\Big{[}\frac{1}{\overline{X}}\Big{]} && \ \ \ note:\ \frac{1}{\overline{X}}\ here\ is\ \hat{\theta}\ it\ is\ a\ random\ variable\ not\ 1\ divided\ by\ \overline{x}\\
@@ -52,7 +52,7 @@ $$
 && &=n \int_{0}^{\infty} \frac{\lambda}{(n-1)\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy &&\ \ \ \ \because \Gamma(n)=(n-1)\Gamma(n-1)\\
 && &=\frac{n\lambda}{(n-1)} \int_{0}^{\infty} \frac{1}{\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy && \\
 && &=\frac{n\lambda}{(n-1)} &&\ \ \ \ \because \int_{0}^{\infty} \frac{1}{\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy = 1\\
-&& &                        &&\ \ \ \ \ \ \ \ \ the\ integral\ is\ CDF\ of\ \Gamma(n-1,\lambda),\ it\ is\ 1\\
+&& &                        &&\ \ \ \ \ \ \ \ \ this\ definite\ integral\ sum\ the\ PDF\ of\ \Gamma(n-1,\lambda)\ for\ the\ whole\ support,\ it\ is\ 1\\
 \\
 && &<> \lambda  &&\ \ \ \ \because \theta\ is\ \lambda\ and\ E[\hat{\theta}]<>\lambda, \\
 && &            &&\ \ \ \ \ \ \ \ \hat{\theta}\ is\ biased\ estimator\ of\ \lambda
