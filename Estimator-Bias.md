@@ -1,3 +1,3 @@
-A statistics estimator estimates parameter(s) of its underlying distribution based on samples taken from the underlying random variable being estimated.  As a estimator is based on samples from the underlying population, the estimator itself is also a random variable.  i.e. The estimate result can varies because sample taken from population is not always the same.
+A statistics estimator estimates value of parameter(s) of its underlying distribution based on samples taken from the underlying random variable being estimated.  As a estimator is based on samples from the underlying population, the estimator itself is also a random variable.  i.e. The estimate result can varies because sample taken from population is not always the same.
 
-The expetaction of ,$theta_hat$, is biased if its expectation is not equal to the 
+The expectation of, $\theta$, is biased if its expectation is not equal to the 
