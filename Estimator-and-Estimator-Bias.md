@@ -51,6 +51,7 @@ $$
 && &=n \int_{0}^{\infty} \frac{\lambda}{\Gamma(n)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy && \\
 && &=n \int_{0}^{\infty} \frac{\lambda}{(n-1)\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy &&\ \ \ \ \because \Gamma(n)=(n-1)\Gamma(n-1)\\
 && &=\frac{n\lambda}{(n-1)} \int_{0}^{\infty} \frac{1}{\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy && \\
-&& &=\frac{n\lambda}{(n-1)} &&\ \ \ \ \int_{0}^{\infty} \frac{1}{\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy = 1\\
+&& &=\frac{n\lambda}{(n-1)} &&\ \ \ \ \because \int_{0}^{\infty} \frac{1}{\Gamma(n-1)}\lambda^{n-1}y^{(n-1)-1}e^{-\lambda y} dy = 1\\
+&& &                        &&\ \ \ \ \ \ \ \ \ the\ integral\ is\ CDF\ of\ \Gamma(n-1,\lambda),\ it\ is\ 1\\
 \end{alignat*}
 $$
