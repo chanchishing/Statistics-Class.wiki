@@ -58,3 +58,13 @@ $$
 && &            &&\ \ \ \ \ \ \ \ \hat{\theta}\ is\ biased\ estimator\ of\ \lambda
 \end{alignat*}
 $$
+
+Also note we could find an unbiased estimator of $\lambda$ by some algebraic manipulation using the above result.
+
+$$
+\begin{alignat*}{4}
+&&E[\hat{\theta}]&=\frac{n\lambda}{(n-1)}  && \\
+&&\frac{n-1} {n}E[\hat{\theta}] &= \lambda && \\
+&&\frac{n-1} {n}n E[\frac{1}{\overline{Y}}] &= \lambda && \\
+\end{alignat*}
+$$
