@@ -12,12 +12,17 @@ $$
 $$
 
 Example
-Using method of Moment Estimation to estimate $\lambda$ of a exponential and we get
+
+Using [Method of Moment Estimation](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Moments-Estimation-to-estimate-Distribution-Parameters) to estimate $\lambda$ of a exponential and we get
 
 $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
 && &=\frac{1}{\overline{X}} && \\
+\\
+\\
+&&E[\hat{\theta}]&=E[\frac{1}{\overline{X}}] && \\
+&& &=E\Big{[}\frac{n}{\sum X_i}\Big{]} && \\
 \end{alignat*}
 $$
  
