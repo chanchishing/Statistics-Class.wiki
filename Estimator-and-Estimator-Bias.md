@@ -29,7 +29,7 @@ $$
 \end{alignat*}
 $$
 
-Note the below properties of Gamma Distribution:
+Note the below properties of [Gamma Distribution](https://github.com/chanchishing/Statistics-Class/wiki/Gamma-Distribution):
 1) Exponential random variable is a special case of Gamma random variable with $\alpha =1$ and $\beta = \lambda$, therefore we can write X as Gamma
 
 $$
