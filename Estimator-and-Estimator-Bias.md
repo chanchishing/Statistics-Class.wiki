@@ -19,7 +19,7 @@ $$
 \begin{alignat*}{4}
 &&\hat{\theta}&=\hat{\lambda} && \\
 && &=\frac{1}{\overline{X}} && where\ \overline{X}=\frac{1}{n}\sum_i^n X_i\\
-&& & &&taking\ n\ iid\ samples\ from\ the\ random\ variable\ X\ to\ estimate\ \lambda\\
+&& & &&taking\ n\ iid\ samples\ from\ the\ \exponential\ random\ variable\ X\ to\ estimate\ \lambda\\
 \\
 \\
 &&E[\hat{\theta}]&=E\Big{[}\frac{1}{\overline{X}}\Big{]} && \ \ \ note:\ \frac{1}{\overline{X}}\ here\ is\ \hat{\theta}\ it\ is\ a\ random\ variable\ not\ 1\ divided\ by\ \overline{x}\\
