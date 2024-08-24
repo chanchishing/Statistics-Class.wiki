@@ -65,8 +65,10 @@ $$
 \begin{alignat*}{4}
 &&E[\hat{\theta}]&=\frac{n\lambda}{(n-1)}  && \\
 &&\frac{n-1} {n}E[\hat{\theta}] &= \lambda && \\
-&&\frac{n-1} {n}n E[\frac{1}{\overline{Y}}] &= \lambda && \\
+&&\frac{n-1} {n}n E\Bigg{[}\frac{1}{\overline{Y}}\Bigg{]} &= \lambda && \\
 &&n-1 E\Bigg{[}\frac{1}{\sum\\limits_{i}^{n} X_i}\Bigg{]} &= \lambda && \\
 &&E\Bigg{[}\frac{n-1}{\sum\\limits_{i}^{n} X_i}\Bigg{]} &= \lambda && \\
+\\
+&&\therefore\ \hat{\lambda} &= \frac{n-1}{\sum\\limits_{i}^{n} X_i} && \\
 \end{alignat*}
 $$
