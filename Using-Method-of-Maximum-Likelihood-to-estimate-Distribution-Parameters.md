@@ -46,4 +46,3 @@ $$
 && \widehat{g(\theta)}&= g(\widehat{\theta}_{MLE})  && \\
 \end{alignat*}
 $$
-
