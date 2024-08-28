@@ -38,3 +38,5 @@ $$
 ## MLE Properties
 
 ### Invariance property of MLE
+
+In can be shown that MLE estimators are invariant under transformations.  That means MLE of function $g$ apply on $\theta, g(θ)$ is simply $g$ of the MLE of θ.
