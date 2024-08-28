@@ -43,7 +43,7 @@ In can be shown that MLE estimators are invariant under transformations.  That m
 
 $$
 \begin{alignat*}{4}
-&& \widehat{g(\theta)}_{MLE}&= g(\hat{\theta})_{MLE}  && \\
+&& \widehat{g(\theta)}_{MLE}&= g(\hat{\theta})  && \\
 \end{alignat*}
 $$
 
