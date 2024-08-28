@@ -82,3 +82,5 @@ $$
 &&\therefore\ \hat{\lambda} &= \frac{n-1}{\sum\\limits_{i}^{n} X_i} && \\
 \end{alignat*}
 $$
+
+### Mean Squared Error (MSE)
