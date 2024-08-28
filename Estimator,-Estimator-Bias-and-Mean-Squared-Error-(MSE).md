@@ -83,4 +83,15 @@ $$
 \end{alignat*}
 $$
 
-### Mean Squared Error (MSE)
+### Mean Squared Error (MSE) of an Estimator
+
+The Mean Squared Error (MSE) of an Estimator is defined as
+
+$$
+\begin{alignat*}{4}
+&&MSE(\hat{\theta})&=E[(\hat\theta -\theta)^2]  &&\ \ \ \ \ with\ some\ algebraic\ manipulation\ we\ have\ \\
+&&                 &=Var[\hat\theta] - (B(\hat{\theta}))^2 &&\\
+\end{alignat*}
+$$
+
+$MSE(\hat{\theta})$ is equal to $Var[\hat\theta]$ if there is no bias (i.e., $B(\hat{\theta})=0$).  We could use MSE to compare different estimators of the same parameter to trade off variance and bias of these estimators.
