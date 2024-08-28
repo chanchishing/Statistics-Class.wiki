@@ -39,11 +39,11 @@ $$
 
 ### Invariance property of MLE
 
-In can be shown that MLE estimators are invariant under transformations.  That means MLE estimator of function $g$ apply on parameter $\theta$, is equal to $g$ apply on the MLE estimator of $\hat{\theta}$.
+It can be shown that MLE estimators are invariant under transformations.  That means a function $g$ apply on the MLE estimator of $\hat{\theta}_{MLE}$ is a MLE estimator of $g$ apply on $\theta$.
 
 $$
 \begin{alignat*}{4}
-&& \widehat{g(\theta)}_{MLE}&= g(\hat{\theta})  && \\
+&& \widehat{g(\theta)}&= g(\widehat{\theta}_{MLE})  && \\
 \end{alignat*}
 $$
 
