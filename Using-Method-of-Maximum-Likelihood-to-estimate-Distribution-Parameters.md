@@ -47,10 +47,3 @@ $$
 \end{alignat*}
 $$
 
-$$
-\begin{alignat*}{4}
-\widehat{g(\theta)}_{MLE} = g(\hat{\theta}) \\
-\\
-abc
-\end{alignat*}
-$$
