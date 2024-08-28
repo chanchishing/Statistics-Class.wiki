@@ -94,4 +94,4 @@ $$
 \end{alignat*}
 $$
 
-$MSE(\hat{\theta})$ is equal to $Var[\hat\theta]$ if there is no bias (i.e., $B(\hat{\theta})=0$).  We could use MSE to compare different estimators of the same parameter to trade off variance and bias of these estimators.
+$MSE(\hat{\theta})$ is equal to $Var[\hat\theta]$ if there is no bias (i.e., $B(\hat{\theta})=0$).  We could use estimators' MSEs to compare different estimators of the same parameter to trade off variance and bias of these estimators.
