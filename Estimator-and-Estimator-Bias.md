@@ -11,7 +11,7 @@ $$
 \end{alignat*}
 $$
 
-From above, if we denote $B(\hat{\theta})$ as the bias of estimator $\hat{\theta}$, we can also have
+From above, if we denote $B(\hat{\theta})$ as the bias of estimator $\hat{\theta}$, we have
 
 $$
 \begin{alignat*}{4}
