@@ -100,3 +100,15 @@ $$
 $$
 
 $MSE(\hat{\theta})$ is equal to $Var[\hat\theta]$ if there is no bias (i.e., $B(\hat{\theta})=0$).  We could use estimators' MSEs to compare different estimators of the same parameter to trade off variance and bias of these estimators.
+
+### Relative Efficiency of Unbiased Estimators
+
+The relative efficiency of unbiased estimators $\hat{\theta_1}$ and $\hat{\theta_2}$ is defined as
+
+$$
+\begin{alignat*}{4}
+&&Eff(\hat{\theta_1},\hat{\theta_2})&=\frac{Var[\hat{\theta_2}]}{Var[\hat{\theta_1}]}  && \\
+\end{alignat*}
+$$
+
+Therefore $\theta_1$ is more efficient than $\theta_2$ if $Eff(\hat{\theta_1},\hat{\theta_2})\gt 1$
