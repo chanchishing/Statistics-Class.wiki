@@ -21,6 +21,9 @@ $$
 
 Note $B(\hat{\theta})$ is not a random variable (is a constant value) as $E[\hat{\theta}]$ and $\theta$ are constant values.
 
+
+
+
 Example
 
 Using [Method of Moment Estimation](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Moments-Estimation-to-estimate-Distribution-Parameters) to estimate $\lambda$ of a exponential and we get
@@ -82,6 +85,8 @@ $$
 &&\therefore\ \hat{\lambda} &= \frac{n-1}{\sum\\limits_{i}^{n} X_i} && \\
 \end{alignat*}
 $$
+
+***
 
 ### Mean Squared Error (MSE) of an Estimator
 
