@@ -44,5 +44,6 @@ $$
 * Property 3: (when $X_1,X_2,...X_n$ are iid)
 
 $$
-I_n(\theta)=I_1(\theta)=E[\frac{\partial}{\partial \theta} ln \space f(x;\theta)]
+I_n(\theta)=n \cdot I_1(\theta) \\
+=n \cdot E[\frac{\partial}{\partial \theta} ln \space f(x;\theta)]
 $$
