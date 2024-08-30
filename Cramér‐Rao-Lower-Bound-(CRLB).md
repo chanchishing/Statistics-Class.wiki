@@ -7,7 +7,7 @@ Suppose that $\widehat {\tau(\theta)}$ is any unbiased estimator of $\tau (\thet
 Then the variance of the estimator cannot be smaller than the CRLB as below
 
 $$
-Var[\widehat {\tau(\theta)}] \ge \frac{[\tau^{'}(\theta)]^2} {I_n(\theta)} =CRLB
+Var[\widehat{\tau(\theta)}] \ge \frac{[\tau^{'}(\theta)]^2} {I_n(\theta)} =CRLB
 $$
 
 $I_n(\theta)$ is called the Fisher Information which is
