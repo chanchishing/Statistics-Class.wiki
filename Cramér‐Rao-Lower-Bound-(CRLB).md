@@ -46,6 +46,6 @@ $$
 $$
 \begin{alignat*}{4}
 &&I_n(\theta) &= n \cdot I_1(\theta) && Note\ subscript\ of\ I_1\ is\ 1\\
-&& &= n \cdot E[\frac{\partial}{\partial \theta} ln \space f(x;\theta)] && \\
+&& &= n \cdot E\Bigg{[}\Big{(}\frac{\partial}{\partial \theta} ln \space f(x;\theta)\Big{)}^2\Bigg{]} && \\
 \end{alignat*}
 $$
