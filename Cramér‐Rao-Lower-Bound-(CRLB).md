@@ -16,7 +16,7 @@ $$
 I_n(\theta)=E[\big{(}\frac{\partial}{\partial \theta} ln \space f(\overrightarrow{x};\theta) \big{)}^2]
 $$
 
-where $f(\overrightarrow{x};\theta)$ is the joint pdf of $X_𝟣, X_2,..., X_n$, product of $n$ pdf 
+where $f(\overrightarrow{x};\theta)$ is the joint pdf of $X_𝟣, X_2,..., X_n$, product of $n$ pdf (note the subscript $n$ in $I_n(\theta)$ to and arrow over $f(\overrightarrow{x};\theta)$ denote it is based on a list (vector) of $n$ samples.) 
 
 $$
  f(\overrightarrow{x};\theta) = \prod\limits_{i=1}^{n} f(x_i;\theta)
@@ -45,7 +45,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&&I_n(\theta) &= n \cdot I_1(\theta) && \\
+&&I_n(\theta) &= n \cdot I_1(\theta) && Note\ subscript\ of\ I_1\ is\ 1\\
 && &= n \cdot E[\frac{\partial}{\partial \theta} ln \space f(x;\theta)] && \\
 \end{alignat*}
 $$
