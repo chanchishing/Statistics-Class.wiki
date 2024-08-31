@@ -53,11 +53,11 @@ $$
 
 ####Example
 
-#### Finding CRLB of $hat{\lambda}$ of exponential using Fisher Information Property 2 of above
+#### Finding CRLB of $\hat{\lambda}$ of exponential using Fisher Information Property 2 of above
 
 $$
 \begin{alignat*}{4}
-&& f(x) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
-&& \frac{\partial}{\partial \lambda} f(x) &= \frac{\partial}{\partial \lambda} \lambda e^{-\lambda x}&& \ \ \ \ 1st\ derivative\ of\ f(x)\ w.r.t.\ \lambda\\
+&& f(x;\lambda) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
+&& \frac{\partial}{\partial \lambda} f(x;\lambda) &= \frac{\partial}{\partial \lambda} \lambda e^{-\lambda x}&& \ \ \ \ 1st\ derivative\ of\ f(x)\ w.r.t.\ \lambda\\
 \end{alignat*}
 $$
