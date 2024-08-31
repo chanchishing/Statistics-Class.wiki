@@ -1,5 +1,5 @@
 
-Suppose that $X$ is continuous distribution with PDF $f_X(x)$ and CDF $F_X(x)$.  Therefore $\int_{\infty}^{-\infty} f_X(x) dx = F_X(x)$ and $f_X(X)= \frac {d}{dx} F_X(x)$
+Suppose that $X$ is continuous distribution with PDF $f_X(x)$ and CDF $F_X(x)$.  Therefore $\int_{\infty}^{-\infty} f_X(x) dx = F_X(x)$ and $f_X(x)= \frac {d}{dx} F_X(x)$
 
 Let $g(x)$ be a continuous, differentiable, and invertible function and $g$ is either strictly increasing or strictly decreasing.  
 
