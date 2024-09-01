@@ -65,6 +65,6 @@ $$
 &&  &= ln ({\lambda}^{n}) + ln ( e^{-\lambda n \sum\limits_{i=1}^{n} x_i}  ) && \\
 &&  &= n\ ln (\lambda) + {-\lambda n \sum\limits_{i=1}^{n} x_i} && \\
 && \frac{\partial}{\partial \lambda} f(\overrightarrow{x};\lambda) &= \frac{\partial}{\partial \lambda} (n\ ln (\lambda) -\lambda n \sum\limits_{i=1}^{n} x_i) && \ \ \ \ 1st\ derivative\ of\ f(\overrightarrow{x})\ w.r.t.\ \lambda\\
-&&  &= 1 \cdot e^{-\lambda x} + \lambda \cdot -\lambda e^{-\lambda x} && \\
+&&  &= \frac{n} {\lambda} - n \sum\limits_{i=1}^{n} x_i && \\
 \end{alignat*}
 $$
