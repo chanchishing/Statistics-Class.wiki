@@ -62,6 +62,8 @@ $$
 && f(x;\lambda) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
 && ln\ f(\overrightarrow{x};\lambda) &= ln (\prod\limits_{i=1}^{n} \lambda e^{-\lambda x_i}  ) && \\
 &&  &= ln ({\lambda}^{n} e^{-\lambda n \sum\limits_{i=1}^{n} x_i}  ) && \\
+&&  &= ln ({\lambda}^{n}) + ln ( e^{-\lambda n \sum\limits_{i=1}^{n} x_i}  ) && \\
+&&  &= n\ ln (\lambda) + {-\lambda n \sum\limits_{i=1}^{n} x_i} && \\
 && \frac{\partial}{\partial \lambda} f(x;\lambda) &= \frac{\partial}{\partial \lambda} \lambda e^{-\lambda x}&& \ \ \ \ 1st\ derivative\ of\ f(x)\ w.r.t.\ \lambda\\
 &&  &= 1 \cdot e^{-\lambda x} + \lambda \cdot -\lambda e^{-\lambda x} && \ \ \ \ product\ rule\\
 \end{alignat*}
