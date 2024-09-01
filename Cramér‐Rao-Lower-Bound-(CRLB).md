@@ -51,7 +51,7 @@ $$
 $$
 
 
-####Example
+#### Example
 
 #### Finding CRLB of $\hat{\lambda}$ of exponential using Fisher Information Property 2 of above
 
@@ -66,9 +66,10 @@ $$
 &&  &= n\ ln (\lambda) + {-\lambda n \sum\limits_{i=1}^{n} x_i} && \\
 && \frac{\partial}{\partial \lambda}\ ln\ (f(\overrightarrow{x};\lambda)) &= \frac{\partial}{\partial \lambda} (n\ ln (\lambda) -\lambda n \sum\limits_{i=1}^{n} x_i) && \ \ \ \ take\ 1st\ derivative\ of\ ln(f(\overrightarrow{x;\lambda})) \ w.r.t.\ \lambda\\
 &&  &= \frac{n} {\lambda} - n \sum\limits_{i=1}^{n} x_i && \\
-&& \frac{\partial^2} {\partial \lambda^2}\ ln(f(\overrightarrow{x};\lambda)) &= \frac{n}{\lambda^2} && \ \ \ \ take\ 2nd\ derivative\ of\ ln(f(\overrightarrow{x};\lambda))\ w.r.t.\ \lambda\\
+&& \frac{\partial^2} {\partial \lambda^2}\ ln(f(\overrightarrow{x};\lambda)) &= - \frac{n}{\lambda^2} && \ \ \ \ take\ 2nd\ derivative\ of\ ln(f(\overrightarrow{x};\lambda))\ w.r.t.\ \lambda\\
 \\
 && I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
-&& I_n(\lambda) &=-E[\frac{n}{\lambda^2} ] && \\
+&& &=-E[-\frac{n}{\lambda^2} ] && \\
+&& &= \frac{n}{\lambda^2}  && There\ is\ no\ X_i\ in\ the\ expectation,\ n\ and\ \lambda\ are\ constant\\
 \end{alignat*}
 $$
