@@ -92,7 +92,8 @@ $$
 &&  &= \frac {1} {\lambda^2} -2x\frac {1} {\lambda} + x^2 && \\
 && E\Big{[}\Big{(} \frac {\partial} {\partial \lambda} ln\ f(x;\lambda)\Big{)}^2\Big{]} &= E\Big{[}\frac {1} {\lambda^2} -2x\frac {1} {\lambda} + x^2\Big{]}  && \\
 &&  &= E[\frac {1} {\lambda^2}] -E[2x\frac {1} {\lambda}] + E[x^2]  && \\
-&&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda} E[x] + E[x^2]  && \ \ \ \ \lambda\ is\ a\ constant\ parameter\ of expoential\\
+&&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda} E[x] + E[x^2]  && \ \ \ \ \lambda\ is\ a\ constant\ parameter\ of exponential\\
+&&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda} \cdot \frac{1} {\lambda}  + E[x^2]  && \ \ \ \ E[x]\ of\ an\ exponential\ is \frac{1} {\lambda}\\
 \\
 && I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
 && &=-E[-\frac{n}{\lambda^2} ] && \\
