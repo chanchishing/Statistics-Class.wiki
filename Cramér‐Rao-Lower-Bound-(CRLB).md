@@ -55,8 +55,6 @@ $$
 
 #### Finding CRLB of $\hat{\lambda}$ of exponential using Fisher Information Property 2 of above
 
-below work in progress...
-
 $$
 \begin{alignat*}{4}
 && f(x;\lambda) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
