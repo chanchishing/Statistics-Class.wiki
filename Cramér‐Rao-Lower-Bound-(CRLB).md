@@ -87,6 +87,7 @@ $$
 && &= ln (\lambda) + ln( e^{-\lambda x}  ) && \\
 && &= ln (\lambda) + {-\lambda x} && \\
 && \frac {\partial} {\partial \lambda} ln\ f(x;\lambda) &= \frac {\partial} {\partial \lambda} (ln (\lambda) + {-\lambda x}) && \\
+&&  &= \frac {1} {\lambda} - x && \\
 \\
 && I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
 && &=-E[-\frac{n}{\lambda^2} ] && \\
