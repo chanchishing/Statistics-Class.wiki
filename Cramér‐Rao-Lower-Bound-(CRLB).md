@@ -94,7 +94,10 @@ $$
 &&  &= E[\frac {1} {\lambda^2}] -E[2x\frac {1} {\lambda}] + E[x^2]  && \\
 &&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda} E[x] + E[x^2]  && \ \ \ \ \lambda\ is\ a\ constant\ parameter\ of exponential\\
 &&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda} \cdot \frac{1} {\lambda}  + E[x^2]  && \ \ \ \ E[X]\ of\ an\ exponential\ is\ \frac{1} {\lambda}\ and\ x\ is\ a\ sample\ of\ X\\
-&&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda^2} + E[x^2]  && \ \ \ \ \\
+&&  &= \frac {1} {\lambda^2} -\frac{2} {\lambda^2} + \frac{2} {\lambda^2}  && \ \ \ \ \because Var[X]=E[X^2]-(E[X])^2\\
+&&  &                                                                      && \ \ \ \ \ \ E[X^2]=Var[X]+ (E[X])^2\ ;Note\ E[X]\ and\ Var[X]\ of\ exponential\ are\ \frac{1} {\lambda^2},\ \frac{1} {\lambda} respectively\\\
+&&  &                                                                      && \ \ \ \ \therefore E[x^2]=\frac{1}{\lambda^2} + {(\frac{1}{\lambda})}^2 \\
+&&  &\frac{1}{\lambda^2}                                                                      && \\
 \\
 && I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
 && &=-E[-\frac{n}{\lambda^2} ] && \\
