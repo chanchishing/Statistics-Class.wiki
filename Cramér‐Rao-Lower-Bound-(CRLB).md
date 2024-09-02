@@ -77,3 +77,23 @@ $$
 &&  &= \cfrac{\lambda^2}{n}  &&  \\
 \end{alignat*}
 $$
+
+#### Finding CRLB of $\hat{\lambda}$ of exponential using Fisher Information Property 3 of above
+
+$$
+\begin{alignat*}{4}
+&& f(x;\lambda) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
+&& ln\ f(x;\lambda) &= ln (\lambda e^{-\lambda x}  ) && \\
+&& &= ln (\lambda) + ln( e^{-\lambda x}  ) && \\
+&& &= ln (\lambda) + {-\lambda x} && \\
+&& \frac {\partial} {\partial \lambda} ln\ f(x;\lambda) &= \frac {\partial} {\partial \lambda} (ln (\lambda) + {-\lambda x}) && \\
+\\
+&& I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
+&& &=-E[-\frac{n}{\lambda^2} ] && \\
+&& &= \frac{n}{\lambda^2}  &&\ \ \ \ There\ is\ no\ X_i\ in\ the\ expectation,\ n\ and\ \lambda\ are\ constant\\
+\\
+&& The\ \lambda\ CRLB\ of\ an\ exponential\ &= \frac{[\tau^{'}(\lambda)]^2} {I_n(\lambda)}&& \\
+&&  &= \cfrac {\ 1\ } {\ \cfrac{n}{\lambda^2}\ } &&\ \ \ \ \because \tau(\lambda) =(\lambda),\ \therefore [\tau^{'}(\lambda)]^2=1 \\
+&&  &= \cfrac{\lambda^2}{n}  &&  \\
+\end{alignat*}
+$$
