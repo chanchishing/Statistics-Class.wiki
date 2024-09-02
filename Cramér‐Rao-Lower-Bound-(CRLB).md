@@ -70,6 +70,10 @@ $$
 \\
 && I_n(\lambda) &=-E[\frac{\partial^2}{\partial \lambda^2} ln \space f(\overrightarrow{x};\lambda)] && \ \ \ \ 2nd\ property\ of\ CRLB\ of\ the\ above\\
 && &=-E[-\frac{n}{\lambda^2} ] && \\
-&& &= \frac{n}{\lambda^2}  && There\ is\ no\ X_i\ in\ the\ expectation,\ n\ and\ \lambda\ are\ constant\\
+&& &= \frac{n}{\lambda^2}  &&\ \ \ \ There\ is\ no\ X_i\ in\ the\ expectation,\ n\ and\ \lambda\ are\ constant\\
+\\
+&& The\ \lambda\ CRLB\ of\ an\ exponential\ &= \frac{[\tau^{'}(\lambda)]^2} {I_n(\lambda)}&& \\
+&&  &= \frac {1} {\frac{n}{\lambda^2}} &&\ \ \ \ \because \tau(\lambda) =(\lambda),\ \therefore [\tau^{'}(\lambda)]^2=1 \\
+&&  &  &&  \\
 \end{alignat*}
 $$
