@@ -1,4 +1,4 @@
-<article work in progress>
+... article work in progress ...
 
 ### Convergence in Probability
 
