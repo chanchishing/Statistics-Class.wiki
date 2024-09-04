@@ -1,12 +1,9 @@
-Ah, I see you’ve thrown in a **\( Y_n \)** instead of an **\( X_n \)**! 😎 No worries, we’re still in the same neighborhood of convergence. Let’s dive into this one, too!
+### Convergence in Probability
 
-### Complete Solution
 
-Alright, here’s our new convergence contender:
-
-\[
+$$
 \lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0
-\]
+$$
 
 It’s like déjà vu, but with a twist. 🍭 Let’s break it down:
 
