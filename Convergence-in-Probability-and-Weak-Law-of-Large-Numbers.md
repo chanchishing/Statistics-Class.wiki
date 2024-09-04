@@ -2,16 +2,17 @@
 
 ### Convergence in Probability
 
+A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$ if the below is satisfied for any $\epsilon > 0 $
 
 $$
 \lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0
 $$
 
-It’s like déjà vu, but with a twist. 🍭 Let’s break it down:
+The above limit expression can be interpret as :
 
-1. **Random Variables**: This time, we have a sequence of random variables \( Y_n \) that’s trying to cozy up to another random variable \( X \) as \( n \) (our time or trial index) marches towards infinity.
+1. **Random Variables**: We have a sequence of random variables $Y_n$ that’s cozy up to another random variable $X$ as $n$ (no. of trails/samples) approaches toward infinity.
 
-2. **The Epsilon Game (Again!)**: Just like before, \( |Y_n - X| > \epsilon \) measures how far \( Y_n \) is from \( X \), with \( \epsilon \) being our tiny ruler. If this inequality is true, it means \( Y_n \) and \( X \) are more than \( \epsilon \) units apart.
+2. **The Epsilon ($\epsilon$)**: $|Y_n - X| > \epsilon$ measures how far $Y_n$ is from $X$, thought $\epsilon$ as a tiny ruler. If this inequality is true, it means $Y_n$ and $X$ are $\epsilon$ units or more apart.
 
 3. **Probability of Being Far**: \( P(|Y_n - X| > \epsilon) \) gives us the probability that \( Y_n \) is further than \( \epsilon \) away from \( X \). In other words, it’s the chance that \( Y_n \) and \( X \) aren't close friends.
 
