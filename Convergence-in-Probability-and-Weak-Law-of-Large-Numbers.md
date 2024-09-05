@@ -1,6 +1,12 @@
 ### Convergence in Probability
 
-A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$, which shares the same support, if the below is satisfied for any $\epsilon > 0 $
+A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$, which shares the same support
+
+$$
+Y_n \overset{P}{\to} X
+$$
+
+If the below is satisfied for any $\epsilon > 0 $
 
 $$
 \lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0
