@@ -2,7 +2,7 @@
 
 ### Convergence in Probability
 
-A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$ if the below is satisfied for any $\epsilon > 0 $
+A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$, which shares the same support, if the below is satisfied for any $\epsilon > 0 $
 
 $$
 \lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0
@@ -33,11 +33,11 @@ $$
 \lim_{n \to \infty} P\left(\left|\frac{1}{n}\sum_{i=1}^{n} X_i - \mu \right| > \epsilon\right) = 0 \quad \text{for any } \epsilon > 0.
 $$
 
-* In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average \( \frac{1}{n} \sum_{i=1}^{n} X_i \) is far from the true mean \( \mu \) (by more than \( \epsilon \)) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as \( n \) increases.
+* In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average $\frac{1}{n} \sum_{i=1}^{n} X_i$ is far from the true mean $\mu$ (by more than $\epsilon$) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as $n$ increases.
 
 2. **Connecting to Convergence in Probability**:
-    - Notice something familiar here? The WLLN is actually a specific case of convergence in probability! 🎉
-    - If we let \( Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i \), then the WLLN says:
+    - The WLLN is actually a specific case of convergence in probability!
+    - If we let $Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
 
     \[
     \lim_{n \to \infty} P(|Y_n - \mu| > \epsilon) = 0 \quad \text{for any } \epsilon > 0.
