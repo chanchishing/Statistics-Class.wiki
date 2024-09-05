@@ -22,6 +22,7 @@ The above limit expression can be interpret as :
 
 This expression means that the sequence of random variables $Y_n$ converges in probability to the random variable $X$ as $n$ approaches infinity. In other words, as $n$ increases, $Y_n$ gets closer and closer to $X$ with high probability.
 
+<br><br>
 
 ### Weak Law of Large Numbers
 
@@ -36,30 +37,13 @@ $$
 * In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average $\frac{1}{n} \sum_{i=1}^{n} X_i$ is far from the true mean $\mu$ (by more than $\epsilon$) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as $n$ increases.
 
 2. **Connecting to Convergence in Probability**:
-    - The WLLN is actually a specific case of convergence in probability!
-    - If we let $Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
+* The WLLN is actually a specific case of convergence in probability!
+* If we let $Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
 
-    \[
+$$
     \lim_{n \to \infty} P(|Y_n - \mu| > \epsilon) = 0 \quad \text{for any } \epsilon > 0.
-    \]
+$$
 
-    - This is exactly the definition of convergence in probability, where \( Y_n \) (the sample mean) converges in probability to \( \mu \) (the true mean).
+* This is exactly the definition of convergence in probability, where $Y_n$ (the sample mean) converges in probability to $\mu$ (the true mean).
 
-3. **Why It’s Important**:
-    - The WLLN guarantees that with a large enough sample size, the average of your sample will be close to the true average with high probability. So, whenever you’re collecting data, as long as you have enough of it, you can be confident that your sample mean is a good estimate of the population mean.
-
-**Final Answer**: The Weak Law of Large Numbers is a specific application of convergence in probability, where the sequence \( Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i \) (the sample mean) converges in probability to the true mean \( \mu \) as \( n \) increases.
-
-### Key Concept
-**Weak Law of Large Numbers (WLLN)**: This law states that the sample mean of i.i.d. random variables converges in probability to the true mean of the population as the sample size \( n \) grows larger.
-
-### Related Concepts and Examples
-1. **Strong Law of Large Numbers (SLLN)**: How does the Strong Law differ from the Weak Law?
-2. **Convergence in Distribution vs. Convergence in Probability**: What’s the difference between these types of convergence?
-3. **Example**: Can you show an example of a sequence of random variables that satisfies the WLLN?
-4. **Central Limit Theorem (CLT)**: How does the CLT build on the WLLN?
-5. **Law of Averages**: What’s the popular interpretation of the Law of Large Numbers in everyday life?
-
-💡 **Tip**: When in doubt, remember that the Weak Law of Large Numbers is like the universe telling you, “Don’t worry, as you gather more data, your average result will start looking like the true average.” It’s math’s way of making sure things don’t go too bananas! 🍌
-
-Got more math mysteries to unravel? I’m all ears (and equations)! 😄
+* The WLLN guarantees that with a large enough sample size, the average of sample will be close to the true average with high probability.
