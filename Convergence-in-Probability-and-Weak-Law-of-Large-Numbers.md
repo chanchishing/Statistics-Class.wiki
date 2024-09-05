@@ -26,14 +26,14 @@ This expression means that the sequence of random variables $Y_n$ converges in p
 ### Weak Law of Large Numbers
 
 1. **Weak Law of Large Numbers (WLLN)**:
-   - The WLLN tells us that as we take larger and larger samples, the sample average (mean) of those random variables will converge in probability to the true expected value (mean) of the underlying distribution.
-   - Mathematically, if $\{X_1, X_2, \dots, X_n\}$ are independent and identically distributed (i.i.d.) random variables with expected value $\mu = \mathbb{E}[X_i]$, then:
+* The WLLN tells us that as we take larger and larger samples, the sample average (mean) of those random variables will converge in probability to the true expected value (mean) of the underlying distribution.
+* Mathematically, if $\{X_1, X_2, \dots, X_n\}$ are independent and identically distributed (i.i.d.) random variables with expected value $\mu = \mathbb{E}[X_i]$, then:
 
 $$
 \lim_{n \to \infty} P\left(\left|\frac{1}{n}\sum_{i=1}^{n} X_i - \mu \right| > \epsilon\right) = 0 \quad \text{for any } \epsilon > 0.
 $$
 
-    - In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average \( \frac{1}{n} \sum_{i=1}^{n} X_i \) is far from the true mean \( \mu \) (by more than \( \epsilon \)) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as \( n \) increases.
+* In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average \( \frac{1}{n} \sum_{i=1}^{n} X_i \) is far from the true mean \( \mu \) (by more than \( \epsilon \)) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as \( n \) increases.
 
 2. **Connecting to Convergence in Probability**:
     - Notice something familiar here? The WLLN is actually a specific case of convergence in probability! 🎉
