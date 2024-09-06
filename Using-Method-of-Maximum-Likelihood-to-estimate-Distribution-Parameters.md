@@ -62,3 +62,9 @@ $$
 $$
 \lim_{n \to \infty} E[\widehat{\theta_n}] = \theta
 $$
+
+* $\widehat{\theta_n}$ is asymptotically efficient
+
+$$
+\lim_{n \to \infty} \frac {CRLB_\theta} {Var[\widehat{\theta_n}]} = 1
+$$
