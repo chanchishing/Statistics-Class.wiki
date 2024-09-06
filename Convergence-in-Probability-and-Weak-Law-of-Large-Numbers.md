@@ -1,30 +1,30 @@
 ### Convergence in Probability
 
-A sequence of random variables $Y_n$ is said to be converge in probability to a random variable $X$, which shares the same support
+A sequence of random variables $X_n$ is said to be converge in probability to a random variable $X$, written as
 
 $$
-Y_n \overset{P}{\to} X
+X_n \overset{P}{\to} X
 $$
 
 If the below is satisfied for any $\epsilon > 0 $
 
 $$
-\lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0
+\lim_{n \to \infty} P(|X_n - X| > \epsilon) = 0
 $$
 
 The above limit expression can be interpret as :
 
-1. **Random Variables**: We have a sequence of random variables $Y_n$ that’s cozy up to another random variable $X$ as $n$ (no. of trails/samples) approaches toward infinity.
+1. **Random Variables**: We have a sequence of random variables $X_n$ that’s cozy up to another random variable $X$ as $n$ (no. of trails/samples) approaches toward infinity.
 
-2. **The Epsilon ($\epsilon$)**: $|Y_n - X| > \epsilon$ measures how far $Y_n$ is from $X$, think $\epsilon$ as a tiny ruler. If this inequality is true, it means $Y_n$ and $X$ are $\epsilon$ units or more apart.
+2. **The Epsilon ($\epsilon$)**: $|X_n - X| > \epsilon$ measures how far $X_n$ is from $X$, think $\epsilon$ as a tiny ruler. If this inequality is true, it means $X_n$ and $X$ are $\epsilon$ units or more apart.
 
-3. **Probability of Being Far**: $P(|Y_n - X| > \epsilon)$ gives the the probability that $Y_n$ is further than $\epsilon$ away from $X$. In other words, it’s the chance that $Y_n$ and $X$ aren't close to each other.
+3. **Probability of Being Far**: $P(|X_n - X| > \epsilon)$ gives the the probability that $X_n$ is further than $\epsilon$ away from $X$. In other words, it’s the chance that $X_n$ and $X$ aren't close to each other.
 
 4. **As $n$ Grows...**: The limit $lim_{n \to \infty}$ is to look at what happens as $n$ grows super large—like, infinity and beyond!
 
-5. **Convergence in Probability**: The whole expression, $\lim_{n \to \infty} P(|Y_n - X| > \epsilon) = 0$, means that as $n$ gets bigger, the probability that $Y_n$ is far from $X$ (by more than $\epsilon$ shrinks down to zero. i.e. $Y_n$ is getting closer and closer to $X$ with increasing probability as $n$ increases. It’s like they’re very close.
+5. **Convergence in Probability**: The whole expression, $\lim_{n \to \infty} P(|X_n - X| > \epsilon) = 0$, means that as $n$ gets bigger, the probability that $X_n$ is far from $X$ (by more than $\epsilon$ shrinks down to zero. i.e. $X_n$ is getting closer and closer to $X$ with increasing probability as $n$ increases. It’s like they’re very close.
 
-This expression means that the sequence of random variables $Y_n$ converges in probability to the random variable $X$ as $n$ approaches infinity. In other words, as $n$ increases, $Y_n$ gets closer and closer to $X$ with high probability.
+This expression means that the sequence of random variables $X_n$ converges in probability to the random variable $X$ as $n$ approaches infinity. In other words, as $n$ increases, $X_n$ gets closer and closer to $X$ with high probability.
 
 <br><br>
 
@@ -42,13 +42,13 @@ $$
 
 2. **Connecting to Convergence in Probability**:
 * The WLLN is actually a specific case of convergence in probability!
-* If we let $Y_n = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
+* If we let $\overline{X_n} = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
 
 $$
-    \lim_{n \to \infty} P(|Y_n - \mu| > \epsilon) = 0 \quad \text{for any } \epsilon > 0.
+    \lim_{n \to \infty} P(|\overline{X_n} - \mu| > \epsilon) = 0 \quad \text{for any } \epsilon > 0.
 $$
 
-* This is exactly the definition of convergence in probability, where $Y_n$ (the sample mean) converges in probability to $\mu$ (the true mean).
+* This is exactly the definition of convergence in probability, where $\overline{X_n}$ (the sample mean) converges in probability to $\mu$ (the true mean).
 
 * The WLLN guarantees that with a large enough sample size, the average of sample will be close to the true average with high probability.
 
@@ -61,9 +61,9 @@ $$
 
 ### Convergence in Distribution
 
-**Convergence in Distribution** focusing on the overall shape or distribution of $Y_n$ as $n$ increases, rather than how close $Y_n$ is to $X$ for individual outcomes.
+**Convergence in Distribution** focusing on the overall shape or distribution of $X_n$ as $n$ increases, rather than how close $X_n$ is to $X$ for individual outcomes.
 
-Formally, $Y_n$ converges in distribution to $X$ if:
+Formally, $X_n$ converges in distribution to $X$ if:
 
 $$
 \lim_{n \to \infty} F_{X_n}(x) = F_X(x) \quad \text{for all points } x \text{ where } F_X \text{ is continuous}.
