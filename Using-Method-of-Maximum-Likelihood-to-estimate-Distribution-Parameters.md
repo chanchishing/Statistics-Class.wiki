@@ -56,3 +56,9 @@ $$
 $$
 \widehat{\theta_n} \overset{P}{\to} \theta
 $$
+
+* $\widehat{\theta_n}$ is is an **asymptotically unbiased estimator** of $\theta$
+
+$$
+lim E[\widehat{\theta_n}] = \theta
+$$
