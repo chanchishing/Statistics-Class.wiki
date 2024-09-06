@@ -49,10 +49,10 @@ $$
 
 ### Additional MLE properties when certain “regularity conditions” such as those needed for the CRLB are meet
 
-* $\hat{\theta_n}$ exists and unique
+* $\widehat{\theta_n}$ exists and unique
 
-* $\hat{\theta_n}$ is **_consistent_**, which means $\hat{theta_n} converge in probability to $\theta$
+* $\widehat{\theta_n}$ is **_consistent_**, which means $\widehat{\theta_n}$ converge in probability to $\theta$
 
 $$
-\hat{\theta_n} \rightarrow \theta
+\widehat{\theta_n} \overset{P}{\to} \theta
 $$
