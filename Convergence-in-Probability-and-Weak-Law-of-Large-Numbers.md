@@ -53,15 +53,15 @@ $$
 * The WLLN guarantees that with a large enough sample size, the average of sample will be close to the true average with high probability.
 
 
-
-
-
 <br><br>
-*** below work in progress ***
 
 ### Convergence in Distribution
 
-**Convergence in Distribution** focusing on the overall shape or distribution of $X_n$ as $n$ increases, rather than how close $X_n$ is to $X$ for individual outcomes.
+**Convergence in Distribution** focusing on the overall shape or distribution of $X_n$ as $n$ increases, rather than how close $X_n$ is to $X$ for individual outcomes.  Symbolically written as:
+
+$$
+X_n \overset{d}{\to} X
+$$
 
 Formally, $X_n$ converges in distribution to $X$ if:
 
