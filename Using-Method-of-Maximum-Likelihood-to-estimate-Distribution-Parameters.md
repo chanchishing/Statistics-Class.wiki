@@ -60,5 +60,5 @@ $$
 * $\widehat{\theta_n}$ is is an **asymptotically unbiased estimator** of $\theta$
 
 $$
-lim E[\widehat{\theta_n}] = \theta
+\lim_{n \to \infty} E[\widehat{\theta_n}] = \theta
 $$
