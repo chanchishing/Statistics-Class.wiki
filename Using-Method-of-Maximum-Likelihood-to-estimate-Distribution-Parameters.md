@@ -63,8 +63,15 @@ $$
 \lim_{n \to \infty} E[\widehat{\theta_n}] = \theta
 $$
 
-* $\widehat{\theta_n}$ is asymptotically efficient
+* $\widehat{\theta_n}$ is **asymptotically efficient**
 
 $$
 \lim_{n \to \infty} \frac {CRLB_\theta} {Var[\widehat{\theta_n}]} = 1
 $$
+
+* $\widehat{\theta_n}$ is **normal distributed** with mean $\theta$ and variance equal to the CRLB for estimators of $\theta$
+
+$$
+\widehat{\theta_n} \sim N(\theta,CRLB_{\theta})
+$$
+
