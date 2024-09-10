@@ -76,6 +76,6 @@ Equating $E[X^2]$ and $M_2$, and let the estimated value of $\alpha$ and $\beta$
 $$
 \frac{\hat\alpha}{\hat\beta^2} + (\frac{\\hat\alpha}{\hat\beta})^2=\frac {1} {n} \sum\limits_{i=1}^{n} X_i^2
 $$
-$$
+
 
 Now we have 2 equations for 2 unknown, it is possible to solve for $\hat\alpha$ and $\hat\beta$
