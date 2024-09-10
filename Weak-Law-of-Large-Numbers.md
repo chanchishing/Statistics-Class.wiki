@@ -1,7 +1,7 @@
 ### Weak Law of Large Numbers
 
 1. **Weak Law of Large Numbers (WLLN)**:
-* The WLLN tells us that as we take larger and larger samples, the sample average (mean) of those random variables will converge in probability to the true expected value (mean) of the underlying distribution.
+* The WLLN tells us that as we take larger and larger samples, the sample average (mean) of those random variables will [converge in probability](https://github.com/chanchishing/Statistics-Class/wiki/Convergence-in-Probability-and-Convergence-in-Distribution) to the true expected value (mean) of the underlying distribution.
 * Mathematically, if $\{X_1, X_2, \dots, X_n\}$ are independent and identically distributed (i.i.d.) random variables with expected value $\mu = \mathbb{E}[X_i]$, then:
 
 $$
