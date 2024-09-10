@@ -26,32 +26,6 @@ The above limit expression can be interpret as :
 
 This expression means that the sequence of random variables $X_n$ converges in probability to the random variable $X$ as $n$ approaches infinity. In other words, as $n$ increases, $X_n$ gets closer and closer to $X$ with high probability.
 
-<br><br>
-
-### Weak Law of Large Numbers
-
-1. **Weak Law of Large Numbers (WLLN)**:
-* The WLLN tells us that as we take larger and larger samples, the sample average (mean) of those random variables will converge in probability to the true expected value (mean) of the underlying distribution.
-* Mathematically, if $\{X_1, X_2, \dots, X_n\}$ are independent and identically distributed (i.i.d.) random variables with expected value $\mu = \mathbb{E}[X_i]$, then:
-
-$$
-\lim_{n \to \infty} P\left(\left|\frac{1}{n}\sum_{i=1}^{n} X_i - \mu \right| > \epsilon\right) = 0 \quad \text{for any } \epsilon > 0.
-$$
-
-* In simpler terms, as you collect more and more data (larger $n$), the probability that your sample average $\frac{1}{n} \sum_{i=1}^{n} X_i$ is far from the true mean $\mu$ (by more than $\epsilon$) goes to zero. This means the sample average becomes a very reliable estimate of the true mean as $n$ increases.
-
-2. **Connecting to Convergence in Probability**:
-* The WLLN is actually a specific case of convergence in probability!
-* If we let $\overline{X_n} = \frac{1}{n}\sum_{i=1}^{n} X_i$, then the WLLN says:
-
-$$
-    \lim_{n \to \infty} P(|\overline{X_n} - \mu| > \epsilon) = 0 \quad \text{for any } \epsilon > 0.
-$$
-
-* This is exactly the definition of convergence in probability, where $\overline{X_n}$ (the sample mean) converges in probability to $\mu$ (the true mean).
-
-* The WLLN guarantees that with a large enough sample size, the average of sample will be close to the true average with high probability.
-
 
 <br><br>
 
@@ -71,7 +45,7 @@ $$
 
 * **Translation**: As $n$ increases, the cumulative distribution function (CDF) of $X_n$, denoted by $F_{X_n}(x)$, gets closer and closer to the CDF of $X$, denoted by $F_X(x)$, at every point where $F_X$ is continuous.
 
-### Key Differences
+### Key Differences of Convergence in Probability and Convergence in Distribution
 
 **Convergence in Probability** is about getting closer to a specific value $X$ with high probability as $n$ increases. **Convergence in Distribution** is about the overall distribution of $X_n$ approaching the distribution of $X$ as $n$ increases.
 
