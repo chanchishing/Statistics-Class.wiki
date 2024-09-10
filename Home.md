@@ -29,3 +29,4 @@ Index
 * [Using Method of Maximum Likelihood to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters)
 * [Using Method of Moments Estimation to estimate Distribution Parameters](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Moments-Estimation-to-estimate-Distribution-Parameters)
 * [Variance and Covariance and their properties](https://github.com/chanchishing/Statistics-Class/wiki/Variance-and-Covariance-and-their-properties)
+* [Weak Law of Large Numbers](https://github.com/chanchishing/Statistics-Class/wiki/Weak-Law-of-Large-Numbers)
