@@ -23,6 +23,30 @@ The above is also a good approximation of $\mu_1-\mu_2$ when both $n_1 \ge 30$ a
 
 &nbsp;
 
+## Scenario 2
+* Suppose that $𝖷_{𝟣,𝟣}, 𝖷_{𝟣,𝟤}, ..., 𝖷_{𝟣,𝗇𝟣}$ is a random sample of size $𝗇_𝟣$ from the normal distribution with mean $\mu_1$ and variance $σ_1^2$.
+
+* Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
+
+* Suppose that **population/true variance $\sigma_1^2$ and $\sigma_2^2$ are known** and that the samples are independent.
+
+The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
+
+It can be shown that the distribution of difference of sample mean $\overline{X_1}-\overline{X_2}$ follows a Normal Distribution with parameters as below
+
+$$
+\overline{X_1}-\overline{X_2} \sim N(\mu_1-\mu_2,{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}})
+$$
+
+Therefore the Confidence Interval of $\mu_1-\mu_2$ is (if the given conditions are satisfied), with $z$ is determined by required confidence interval from standard normal table
+
+$$
+\overline{X_1}-\overline{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
+$$
+
+The above is also a good approximation of $\mu_1-\mu_2$ when both $n_1 \ge 30$ and $n_2 \ge 30$ when the underlying distribution is unknown and other scenario conditions are met.
+
+&nbsp;
 ## Scenario 3
 * Suppose that $𝖷_{𝟣,𝟣}, 𝖷_{𝟣,𝟤}, ..., 𝖷_{𝟣,𝗇𝟣}$ is a random sample of size $𝗇_𝟣$ from the normal distribution with mean $\mu_1$ and variance $σ_1^2$.
 * Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
@@ -52,7 +76,7 @@ $$
 \overline{X_1}-\overline{X_2} \pm t \sqrt{S_p^2(\frac {1}{n_1} + \frac {1}{n_2})}
 $$
 
-## Scenario 3
+## Scenario 4
 * Suppose that $𝖷_{𝟣,𝟣}, 𝖷_{𝟣,𝟤}, ..., 𝖷_{𝟣,𝗇𝟣}$ is a random sample of size $𝗇_𝟣$ from the normal distribution with mean $\mu_1$ and variance $σ_1^2$.
 * Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
 * Suppose that $\sigma_1^2$ and $\sigma_2^2$ are unknown and that the samples are independent.
