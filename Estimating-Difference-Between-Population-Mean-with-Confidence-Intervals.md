@@ -3,7 +3,7 @@
 
 * Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
 
-* Suppose that **population/true variance $\sigma_1^2$ and $\sigma_2^2$ are known** and that the samples are independent.
+* Suppose that **population/true variance $\sigma_1^2$ and $\sigma_2^2$ are KNOWN** and that the samples are independent.
 
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
 
@@ -27,7 +27,7 @@ $$
 
 * Suppose that $𝖷_{2,𝟣}, 𝖷_{2,𝟤}, ..., 𝖷_{2,𝗇2}$ is a random sample of size $𝗇_2$ from the normal distribution with mean $\mu_2$ and variance $σ_2^2$.
 
-* Suppose that **population/true variance $\sigma_1^2$ and $\sigma_2^2$ are known** and that the samples are independent.
+* Suppose that **population/true variance $\sigma_1^2$ and $\sigma_2^2$ are UNKNOWN** but the **sample variance $S_1$ and $S_2$ are KNOWN** and that the samples are independent.
 
 The difference between population mean ($\mu_1-\mu_2$) can be estimated by $\overline{X_1}-\overline{X_2}$.
 
