@@ -59,8 +59,29 @@ $$
 * Suppose that one or both sample sizes are small $n_1 \le 30$ and/or $n_2 \le 30$.
 * Suppose the true variances are not equal i.e. $\sigma_1^2 \ne \sigma_2^2$
 
-This scenario is hard to solve and an approx. solution can be found by using the Welch's Approximation as the degree of freedom of t statistics.
+This scenario is hard to solve and an approx. solution can be found by using the Welch's Approximation (formula not shown here) as the degree of freedom of t statistics.
 
 $$
 \overline{X_1}-\overline{X_2} \pm t \sqrt{\frac {S_1^2}{n_1}+\frac {S_2^2}{n_2}}
-$$ 
+$$
+
+In fact, we can use R built in function t.test() to conduct Welch test in R easily
+
+```R
+x<-rnorm(10)
+y<-rnorm(14)
+test_result=t.test(x,y,conf.lev=0.9)
+```
+
+```
+	Welch Two Sample t-test
+
+data:  x and y
+t = -0.19495, df = 17.935, p-value = 0.8476
+alternative hypothesis: true difference in means is not equal to 0
+90 percent confidence interval:
+ -0.8474998  0.6762333
+sample estimates:
+mean of x mean of y 
+0.1793707 0.2650039 
+```
