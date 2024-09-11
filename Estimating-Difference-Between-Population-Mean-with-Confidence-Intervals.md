@@ -59,4 +59,8 @@ $$
 * Suppose that one or both sample sizes are small $n_1 \le 30$ and/or $n_2 \le 30$.
 * Suppose the true variances are not equal i.e. $\sigma_1^2 \ne \sigma_2^2$
 
-This scenario is hard to solve and an approx. solution can be found by using the Welch's Approximation method. 
+This scenario is hard to solve and an approx. solution can be found by using the Welch's Approximation as the degree of freedom of t statistics.
+
+$$
+\overline{X_1}-\overline{X_2} \pm t \sqrt{\frac {S_1^2}{n_1}+\frac {S_2^2}{n_2}}
+$$ 
