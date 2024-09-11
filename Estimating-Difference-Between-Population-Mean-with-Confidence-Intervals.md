@@ -19,7 +19,6 @@ $$
 \overline{X_1}-\overline{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
 $$
 
-The above is also a good approximation of $\mu_1-\mu_2$ when both $n_1 \ge 30$ and $n_2 \ge 30$ when the underlying distribution is unknown and other scenario conditions are met.
 
 &nbsp;
 
