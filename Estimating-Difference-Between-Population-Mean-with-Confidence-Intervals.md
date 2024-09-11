@@ -65,12 +65,13 @@ $$
 \overline{X_1}-\overline{X_2} \pm t \sqrt{\frac {S_1^2}{n_1}+\frac {S_2^2}{n_2}}
 $$
 
-In fact, we can use R built in function t.test() to conduct Welch test in R easily
+In fact, we can use R built in function t.test() to conduct Welch test in R easily.  
+Below is sample code and result of generating 10 and 14 samples from standard normal and conduct Welch's test on them with confidence interval of 0.9.  The degree of freedom (17.935) of the result is the Welch's Approximation
 
 ```R
 x<-rnorm(10)
 y<-rnorm(14)
-test_result=t.test(x,y,conf.lev=0.9)
+t.test(x,y,conf.lev=0.9)
 ```
 
 ```
