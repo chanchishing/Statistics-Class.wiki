@@ -35,5 +35,5 @@ F_{lower\textunderscore tail,(n_1-1),(n_2-1)} \le \cfrac {\sigma_2^2} {\sigma_1^
 $$
 
 $$
-\cfrac {S_2^2 \cdot F_{lower\textunderscore tail,(n_1-1),(n_2-1)} } {S_1^2}  \le \cfrac{\sigma_1^2} {\sigma_2^2} \le \cfrac {S_2^2 \cdot F_{upper\textunderscore tail,(n_1-1),(n_2-1)} } {S_1^2} 
+\cfrac {S_2^2 \cdot F_{lower\textunderscore tail,(n_1-1),(n_2-1)} } {S_1^2}  \le \cfrac{\sigma_2^2} {\sigma_1^2} \le \cfrac {S_2^2 \cdot F_{upper\textunderscore tail,(n_1-1),(n_2-1)} } {S_1^2} 
 $$
