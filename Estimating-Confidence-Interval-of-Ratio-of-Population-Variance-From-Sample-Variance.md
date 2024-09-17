@@ -28,7 +28,7 @@ $$
 F(n_1-1,n_2-1)= \cfrac {\sigma_2^2} {\sigma_1^2} \cdot \cfrac{S_1^2} {S_2^2}
 $$
 
-We could then find the confidence interval of $\frac{\sigma_2^2} {\sigma_1^2}$ by solving the below inequality by looking up the $F$ distribution table with degree of freedom $n_1-1$ and $n_2-1$. (lower_tail, upper_tail are percentile values that satisfy the required confidence interval that we are looking for)
+We could then find the confidence interval of $\frac{\sigma_1^2} {\sigma_2^2}$ by solving the below inequality by looking up the $F$ distribution table with degree of freedom $n_1-1$ and $n_2-1$. (lower_tail, upper_tail are percentile values that satisfy the required confidence interval that we are looking for)
 
 $$
 F_{lower\textunderscore tail,(n_1-1),(n_2-1)} \le \cfrac {\sigma_2^2} {\sigma_1^2} \cdot \cfrac{S_1^2} {S_2^2} \le F_{upper\textunderscore tail,(n_1-1),(n_2-1)} 
