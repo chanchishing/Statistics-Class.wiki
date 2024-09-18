@@ -18,7 +18,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&&Cov[X,Y]&=E[(X-\mu_x)(X-\mu_y)] && \\
+&&Cov[X,Y]&=E[(X-\mu_x)(Y-\mu_y)] && \\
 \\
 && &=E[XY]-E[X]E[Y]  &&\\
 \\
