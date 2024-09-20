@@ -34,7 +34,7 @@ $$
 The below is a good approximation of $\mu_1-\mu_2$ when the underlying population variance of both are unknown.
 
 $$
-\overline{X_1}-\overline{X_2} \pm z \sqrt{\frac {\sigma_1^2}{n_1}+\frac {\sigma_2^2}{n_2}}
+\overline{X_1}-\overline{X_2} \pm z \sqrt{\frac {\S_1^2}{n_1}+\frac {\S_2^2}{n_2}}
 $$
 
 
