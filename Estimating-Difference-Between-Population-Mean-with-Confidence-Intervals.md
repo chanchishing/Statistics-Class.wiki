@@ -78,7 +78,7 @@ $$
 This scenario is hard to solve and an approx. solution can be found by **using the Welch's Approximation (formula not shown here) as the degree of freedom of $t$ statistics**.
 
 $$
-\overline{X_1}-\overline{X_2} \pm t_{df=welch\ approx} \sqrt{\frac {S_1^2}{n_1}+\frac {S_2^2}{n_2}}
+\overline{X_1}-\overline{X_2} \pm t_{df=Welch's\ approx} \sqrt{\frac {S_1^2}{n_1}+\frac {S_2^2}{n_2}}
 $$
 
 In fact, we can use R built in function `t.test()` to conduct Welch test in R easily.  
