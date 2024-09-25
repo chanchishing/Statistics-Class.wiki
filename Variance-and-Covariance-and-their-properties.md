@@ -22,7 +22,7 @@ $$
 \\
 && &=E[XY]-E[X]E[Y]  &&\\
 \\
-&&Cov[X,Y]&=\sum_x \sum_y P(X=x,Y=y)\ (x-\mu_x)(x-mu_y)&& (discrete)\\
+&&Cov[X,Y]&=\sum_x \sum_y P(X=x,Y=y)\ (x-\mu_x)(x-\mu_y)&& (discrete)\\
 \\
 && &=\int_{-\infty}^\infty \int_{-\infty}^\infty f_{xy}(x,y)\ (x-\mu_x)(y-\mu_y)\ dy\ dx && (continuous)\\
 \\
