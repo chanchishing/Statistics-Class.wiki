@@ -31,7 +31,7 @@ $$
 &nbsp;
 
 ## Chi-Squared Distribution and (Standard) Normal Distribution Relationship
-It can be shown that (by using Distribution _Transformation formula_) the square of stand normal is a $\chi^2$ distribution of degree of freedom 1 
+It can be shown that (by using Distribution _Transformation formula_) the square of standard normal is a $\chi^2$ distribution of degree of freedom 1 
 
 Let $X$ be Standard Normal and $Y$ is square of $X$
 
