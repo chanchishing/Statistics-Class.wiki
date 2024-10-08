@@ -1,5 +1,5 @@
 ## Type I and II error
-In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alternate hypothesis $H_1$ is the "abnormal" case that we wish to test if it is true by doing experiment (by taking samples/observation)
+In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alternate hypothesis $H_1$ is the "abnormal" case that we wish to proof. If we conclude $H_1$ is true, the test is positive.
 
 
 || Experiment Fail to reject $H_0$,<br> conclude $H_1$ is negative  | Experiment Reject $H_0$,<br> conclude $H_1$ is postive |
