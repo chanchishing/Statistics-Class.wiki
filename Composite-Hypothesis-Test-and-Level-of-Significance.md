@@ -6,6 +6,8 @@ Reference: [simple vs composite hypothesis](https://www.emathzone.com/tutorials/
 
 **Definition of Types of Error**
 
+In general, the null hypothesis $H_0$ is assume to be the "normal" case; the alternate hypothesis $H_1$ is the "abnormal" case that we wish to proof. If we conclude $H_1$ is true, the test is positive.
+
 || Experiment Fail to reject $H_0$,<br> conclude $H_1$ is negative  | Experiment Reject $H_0$,<br> conclude $H_1$ is postive |
 |--|----------------------|--------------|
 |$H_0$ is actually true|   No Error                   |  **Type I Error**<br>Conclusion is False Postive            |
