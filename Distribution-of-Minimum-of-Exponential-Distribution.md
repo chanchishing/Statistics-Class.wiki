@@ -1,8 +1,8 @@
 ## Distribution of minimum of Exponential Distribution
 
-Suppose $X_1, X_2, ,,, X_n$ are iid random samples from an expoential distribution with rate $\lambda$.
+Suppose $X_1, X_2, ,,, X_n$ are iid random samples from an exponential distribution with rate $\lambda$.
 
-By definition, the PDF and CDF of each $X_i$ are
+By definition, the PDF and CDF of each exponential $X_i$ are
 
 $$
 \begin{alignat*}{4}
@@ -26,6 +26,8 @@ Therefore by definition, the CDF of $Y_n$ is
 $$
 \begin{alignat*}{4}
 && F_{Y_n}(y) &= P(Y_n \le y) &&\ \ \ \ Definition\ of\ CDF \\
+&&  &= P(min(X_1,X_2,..,X_n)  \le y) &&\ \ \ \ plugin\ Y_n \\
+&&  &= 1- P(min(X_1,X_2,..,X_n)  \ge y) &&\ \ \ \ complement\ of\ P(min(X_1,X_2,..,X_n) \le y)\ is\ P(min(X_1,X_2,..,X_n) is \ge y) \\
 \end{alignat*}
 $$
 
