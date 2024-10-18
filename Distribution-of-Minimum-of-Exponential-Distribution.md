@@ -1,13 +1,31 @@
 ## Distribution of minimum of Exponential Distribution
 
 Suppose $X_1, X_2, ,,, X_n$ are iid random samples from an expoential distribution with rate $\lambda$.
-The PDF and CDF of each $X_i$ are
+
+By definition, the PDF and CDF of each $X_i$ are
 
 $$
 \begin{alignat*}{4}
 && f(x) &= \lambda e^{-\lambda x} &&\ \ \ \ PDF\ of\ exponential \\
 \\
-&& F(x) &= P(X_ \le x) &&\ \ \ \ CDF\ of\ exponential \\
+&& F_X(x) &= P(X_ \le x) &&\ \ \ \ CDF\ of\ exponential \\
 &&      &= 1 - e^{-\lambda x} && \\
 \end{alignat*}
 $$
+
+Let $Y_n$ be the distribution of the minimum of the $n$ samples of $X_i$, i.e.
+
+$$
+\begin{alignat*}{4}
+&& Y_n &= min(X_1,X_2,..,X_n) && \\
+\end{alignat*}
+$$
+
+Therefore by definition, the CDF of $Y_n$ is
+
+$$
+\begin{alignat*}{4}
+&& F_{Y_n}(y) &= P(Y_n \le y) &&\ \ \ \ Definition\ of\ CDF \\
+\end{alignat*}
+$$
+
