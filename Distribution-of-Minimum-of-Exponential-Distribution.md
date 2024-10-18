@@ -34,7 +34,6 @@ $$
 &&  &= 1- [1- P(X \le y)]^n  &&\ \ \ \ complement\ of\ P(X \ge y) \\
 &&  &= 1- [1- F_x(y)]^n  &&\ \ \ \ definition\ of\ F_x(x) \\
 &&  &= 1- [1- (1-e^{-\lambda y}) ]^n  &&\ \ \ \ \\
-&&  &= 1- [1- (1-e^{-\lambda y}) ]^n  &&\ \ \ \ \\
 &&  &= 1- [e^{-\lambda y}]^n  &&\ \ \ \ \\
 &&  &= 1- e^{-n\lambda y}  &&\ \ \ \ \\
 \end{alignat*}
