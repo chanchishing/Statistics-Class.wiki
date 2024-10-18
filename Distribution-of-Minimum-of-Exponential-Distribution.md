@@ -35,7 +35,7 @@ $$
 &&  &= 1- [1- F_x(y)]^n  &&\ \ \ \ definition\ of\ F_x(x) \\
 &&  &= 1- [1- (1-e^{-\lambda y}) ]^n  &&\ \ \ \ \\
 &&  &= 1- [e^{-\lambda y}]^n  &&\ \ \ \ \\
-&&  &= 1- e^{-n\lambda y}  &&\ \ \ \ \\
+&&  &= 1- e^{-(n\lambda) y}  &&\ \ \ \ Note:\ This\ is\ the\ CDF\ of\ a\ exponential\ with\ rate\ parameter\ n\lambda\\
 \end{alignat*}
 $$
 
