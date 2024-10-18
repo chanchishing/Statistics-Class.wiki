@@ -1,4 +1,4 @@
-## Distribution of minimum of Exponential Distribution
+## Distribution of Minimum of Samples of Exponential Distribution
 
 Suppose $X_1, X_2, ,,, X_n$ are iid random samples from an exponential distribution with rate $\lambda$.
 
