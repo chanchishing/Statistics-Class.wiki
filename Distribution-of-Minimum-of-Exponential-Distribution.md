@@ -28,7 +28,7 @@ $$
 && F_{Y_n}(y) &= P(Y_n \le y) &&\ \ \ \ Definition\ of\ CDF \\
 &&  &= P(min(X_1,X_2,\cdots ,X_n)  \le y) &&\ \ \ \ plugin\ Y_n \\
 &&  &= 1- P(min(X_1,X_2,\cdots ,X_n)  \ge y) &&\ \ \ \ complement\ of\ P(min(X_1,X_2,\cdots ,X_n) \le y)\ is\ P(min(X_1,X_2,\cdots ,X_n) \ge y) \\
-&&  &= 1- P(X_1 \ge y,X_2 \ge y, \cdots ,  X_n \ge y) &&\ \ \ \  \\
+&&  &= 1- P(X_1 \ge y,X_2 \ge y, \cdots ,  X_n \ge y) &&\ \ \ \min(X_1,X_2,\cdots ,X_n)\ means\ all\ X_i \ge y  \\
 \end{alignat*}
 $$
 
