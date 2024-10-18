@@ -21,14 +21,22 @@ $$
 \end{alignat*}
 $$
 
-Therefore by definition, the CDF of $Y_n$ is
+Therefore by definition, the CDF of $Y_n$, $F_{Y_n}(y)$ is
 
 $$
 \begin{alignat*}{4}
 && F_{Y_n}(y) &= P(Y_n \le y) &&\ \ \ \ Definition\ of\ CDF \\
 &&  &= P(min(X_1,X_2,\cdots ,X_n)  \le y) &&\ \ \ \ plugin\ Y_n \\
 &&  &= 1- P(min(X_1,X_2,\cdots ,X_n)  \ge y) &&\ \ \ \ complement\ of\ P(min(X_1,X_2,\cdots ,X_n) \le y)\ is\ P(min(X_1,X_2,\cdots ,X_n) \ge y) \\
-&&  &= 1- P(X_1 \ge y,X_2 \ge y, \cdots ,  X_n \ge y) &&\ \ \ \min(X_1,X_2,\cdots ,X_n)\ means\ all\ X_i \ge y  \\
+&&  &= 1- P(X_1 \ge y,X_2 \ge y, \cdots ,  X_n \ge y) &&\ \ \ \ min(X_1,X_2,\cdots ,X_n)\ means\ all\ X_i \ge y  \\
+&&  &= 1- P(X_1 \ge y) \cdot P(X_2 \ge y) \cdots \cdot P(X_n \ge y) &&\ \ \ \ X_i\ are\ independent \\
+&&  &= 1- [P(X \ge y)]^n  &&\ \ \ \ X_i\ are\ idendical \\
+&&  &= 1- [1- P(X \le y)]^n  &&\ \ \ \ complement\ of\ P(X \ge y) \\
+&&  &= 1- [1- F_x(y)]^n  &&\ \ \ \ definition\ of\ F_x(x) \\
+&&  &= 1- [1- (1-e^{-\lambda y}) ]^n  &&\ \ \ \ \\
+&&  &= 1- [1- (1-e^{-\lambda y}) ]^n  &&\ \ \ \ \\
+&&  &= 1- [e^{-\lambda y}]^n  &&\ \ \ \ \\
+&&  &= 1- e^{-n\lambda y}  &&\ \ \ \ \\
 \end{alignat*}
 $$
 
