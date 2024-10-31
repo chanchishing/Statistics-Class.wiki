@@ -19,9 +19,7 @@ $$
 
 Which of the above tests, each make use of a different statistics $stat_1,..,stat_t$, is the best test?
 
-Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_t$, the observation of these $n$ samples is $\vec{x}$. i.e. let $\vec{x}$ is to denotes the sample space of the $n$ observation of $X_1,X_2,..,X_n$
-
-$\\{X_1,X_2,\dots,X_n\\}$
+Let $X_1,X_2,..,X_n$ be $n$ iid random sample statistics drawn from a particular $stat_t$, the observation of these $n$ samples is $\vec{x}$. i.e. $\vec{x}$ = $\\{X_1,X_2,\dots,X_n\\}$
 
 Let $R_1,R_2,..R_i$ to denotes the rejection region (rejection space) of $H_0$ of each test using $stat_1,stat_2,..,stat_t$ respectively. 
 
