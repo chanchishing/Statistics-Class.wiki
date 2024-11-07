@@ -6,7 +6,7 @@ $H_0: \theta  \in \Theta_0$
 
 $H_1: \theta  \in \Theta-\Theta_0$
 
-The Power Function of the hypothesis is the probability of rejecting $H_0$ for taking of a certain value of $\theta$ in $\Theta$, we often denote Power Function as $\gamma(\theta)$
+The **Power Function of the hypothesis is the probability of rejecting $H_0$ for taking of a certain value of $\theta$ in $\Theta$**, we often denote Power Function as $\gamma(\theta)$
 
 $$
 \gamma(\theta)=P(\text{Reject }H_0;\theta)
