@@ -170,11 +170,11 @@ Do we know anything about $\overline{X}$ of exponential distribution ?  We know:
 
 $$
 \begin{alignat*}{3}
-\overline{X} &= \Gamma(n,n\lambda_0) &  && \\
-2n\lambda_0 \overline{X} &= \Gamma(n,\frac {n\lambda_0}{2n\lambda_0})  &  && \\
-2n\lambda_0 \overline{X} &= \Gamma(n,\frac {1}{2})  &  && \\
-2n\lambda_0 \overline{X} &= \Gamma(\frac{2n}{2},\frac {1}{2})  &  && \\
-2n\lambda_0 \overline{X} &= \chi^2(2n) &  && \\
+\overline{X} &\sim \Gamma(n,n\lambda_0) &  && \\
+2n\lambda_0 \overline{X} &\sim \Gamma(n,\frac {n\lambda_0}{2n\lambda_0})  &  && \\
+2n\lambda_0 \overline{X} &\sim \Gamma(n,\frac {1}{2})  &  && \\
+2n\lambda_0 \overline{X} &\sim \Gamma(\frac{2n}{2},\frac {1}{2})  &  && \\
+2n\lambda_0 \overline{X} &\sim \chi^2(2n) &  && \\
 \end{alignat*}
 $$
 
@@ -192,8 +192,8 @@ The critical value $c_5$ can be resolved by lookup the quantile from a $\chi^2$ 
 
 $$
 \begin{alignat*}{1}
-2n\lambda_0 c5=\chi^2_{1-\alpha,2n}\\
-c5 = \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
+2n\lambda_0 c_5=\chi^2_{1-\alpha,2n}\\
+c_5 = \frac{\chi^2_{1-\alpha,2n}} {2n\lambda_0}
 \end{alignat*}
 $$
 
