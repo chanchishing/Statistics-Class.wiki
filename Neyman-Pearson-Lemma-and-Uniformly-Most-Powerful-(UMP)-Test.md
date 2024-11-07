@@ -298,4 +298,4 @@ $$
 
 This is because $\lambda$ cannot be greater than $\lambda_0$ **AND** smaller than $\lambda_0$.  We cannot simplify the $(*)$ inequality further in Neyman Pearson test.  So the UMP test for  $\lambda \ne \lambda_0$ does not exist. (There is no test **Uniformly** to test the condition $H_1: \lambda \ne \lambda_0$ for exponential).  
 
-There exists some distribution that the UMP test **may** exist for $H_1: \theta \ne \theta_0$ if its pdf gives the Neyman Pearson ratio of best test would not flip the direction of the inequality no matter $\theta \gt \theta_0$ **and** $\theta \lt \theta_0$.
+There exists some distribution that the UMP best test **may** exist for $H_1: \theta \ne \theta_0$ if its pdf gives the Neyman Pearson ratio of best test would not flip the direction of the inequality no matter $\theta \gt \theta_0$ **and** $\theta \lt \theta_0$.
