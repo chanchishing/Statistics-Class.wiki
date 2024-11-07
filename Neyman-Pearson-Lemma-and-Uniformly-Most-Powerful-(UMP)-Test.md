@@ -148,13 +148,13 @@ e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le c_1 && \space n, \lam
 \end{alignat*}
 $$
 
-So Neyman Pearson Lemma give the below test, but can we express $\sum \limits_{i=1}^{n} x_i$ in terms of a known distribution ?
+So Neyman Pearson Lemma give the below test, but can we express $\sum_{i=1}^n x_i$ in terms of a known distribution ?
 
 $$
 \alpha =P( \sum \limits_{i=1}^{n} x_i \le c_3; \lambda_0)
 $$
 
-What if we divide both side of the inequality by $n$ (Noting that, $\overline{X} = \frac{1}{n} \sum \limits_{i=1}^{n} x_i $) ? 
+What if we divide both side of the inequality by $n$ (Noting that, $\overline{X} = \frac{1}{n} \sum_{i=1}^{n} x_i $) ? 
 
 $$
 \begin{alignat*}{2}
