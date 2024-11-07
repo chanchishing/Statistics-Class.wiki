@@ -142,8 +142,8 @@ e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le {\Big{(}\frac {\lambd
 e^{-(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i} & \le c_1 && \space n, \lambda_0, \lambda_1 \text{ are constant, the right hand side is another constant, let it be $c_1$}\\
 -(\lambda_0-\lambda_1)\sum \limits_{i=1}^{n} x_i & \le c_2 && \text{take log on both sides, $log(c_1)$ is another constant, let it be $c_2$}\\
 \sum \limits_{i=1}^{n} x_i & \le c_3 && \text{....$(\*)$}\\
- &  && \text{Since $\lambda_1 \gt \lambda_0$, divide both sides by $-(\lambda_0-\lambda_1)$ won't flip the sign of inequality,}\\
- &  && \text{and the right hand side become a new constant again}\\
+ &  && \text{Since $\lambda_1 \gt \lambda_0$, $-(\lambda_0-\lambda_1)$ is +ve, divide both sides by $-(\lambda_0-\lambda_1)$ won't flip the direction of inequality,}\\
+ &  && \text{and the right hand side become a new constant } c_3\\
 \end{alignat*}
 $$
 
