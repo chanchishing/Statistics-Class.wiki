@@ -52,7 +52,7 @@ $$
 &nbsp;
 
 ## Relationship between Sample/Population Variance of Normal Distribution and Chi-Squared Distribution 
-Let $X_1,X_2,...X_n$ are $n$ independent samples from a Normal Distribution of mean and variance $\mu$ and $\sigma^2$. And $S_1,S_2,...,S_n$ are sample variance of $X_1,X_2,...X_n$.   
+Let $X_1,X_2,...X_n$ are $n$ independent samples from a Normal Distribution of mean and variance $\mu$ and $\sigma^2$. And $S_1^2,S_2^2,...,S_n^2$ are sample variance of $X_1,X_2,...X_n$.   
 
 $$
 Let\space X_1,X_2,...X_n\stackrel{iid}{\sim} N(\mu,\sigma^2)
@@ -62,6 +62,7 @@ It can be shown that the distribution $\frac {(n-1)S^2} {\sigma^2}$ is a $\chi^2
 
 $$
 \frac {(n-1)S^2} {\sigma^2}\sim \chi^2(n-1)
+\frac {\sum (x_i -\bar{x})^2} {\sigma^2}\sim \chi^2(n-1)
 $$
 
 &nbsp;
