@@ -62,7 +62,10 @@ It can be shown that the distribution $\frac {(n-1)S^2} {\sigma^2}$ is a $\chi^2
 
 $$
 \frac {(n-1)S^2} {\sigma^2}\sim \chi^2(n-1)
-\frac {\sum (x_i -\bar{x})^2} {\sigma^2}\sim \chi^2(n-1)
+$$
+
+$$
+\frac {\sum (x_i -\overline{x})^2} {\sigma^2}\sim \chi^2(n-1) \because S^2=\frac{\sum (x_i -\overline{x})^2}{(n-1)}
 $$
 
 &nbsp;
