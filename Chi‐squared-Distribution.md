@@ -61,11 +61,10 @@ $$
 It can be shown that the distribution $\frac {(n-1)S^2} {\sigma^2}$ is a $\chi^2$ distribution with $(n-1)$ degree of freedom. i.e.
 
 $$
-\frac {(n-1)S^2} {\sigma^2}\sim \chi^2(n-1)
-$$
-
-$$
-\frac {\sum (x_i -\overline{x})^2} {\sigma^2}\sim \chi^2(n-1) \because S^2=\frac{\sum (x_i -\overline{x})^2}{(n-1)}
+\begin{alignat*}{4}
+&&\frac {(n-1)S^2} {\sigma^2}& \sim \chi^2(n-1) && \\
+&&\frac {\sum (x_i -\overline{x})^2} {\sigma^2}& \sim \chi^2(n-1) &&\because S^2=\frac{\sum (x_i -\overline{x})^2}{(n-1)} \\
+\end{alignat*}
 $$
 
 &nbsp;
